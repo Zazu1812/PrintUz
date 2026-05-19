@@ -1,0 +1,337 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Table name="Список" id="1">
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<EnableStartDrag>true</EnableStartDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="3"/>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="4"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="5">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="6"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="8">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="11">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="Selection">СписокВыбор</Event>
+			</Events>
+			<ChildItems>
+				<LabelField name="СписокНомер" id="23">
+					<DataPath>Список.Номер</DataPath>
+					<ContextMenu name="СписокНомерКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="СписокНомерРасширеннаяПодсказка" id="25"/>
+				</LabelField>
+				<LabelField name="СписокДата" id="26">
+					<DataPath>Список.Дата</DataPath>
+					<ContextMenu name="СписокДатаКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="СписокДатаРасширеннаяПодсказка" id="28"/>
+				</LabelField>
+				<LabelField name="СписокВидДокумента" id="32">
+					<DataPath>Список.ВидДокумента</DataPath>
+					<ContextMenu name="СписокВидДокументаКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="СписокВидДокументаРасширеннаяПодсказка" id="34"/>
+				</LabelField>
+				<LabelField name="СписокВидОперации" id="44">
+					<DataPath>Список.ВидОперации</DataPath>
+					<ContextMenu name="СписокВидОперацииКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="СписокВидОперацииРасширеннаяПодсказка" id="46"/>
+				</LabelField>
+				<LabelField name="СписокОрганизация" id="38">
+					<DataPath>Список.Организация</DataPath>
+					<ContextMenu name="СписокОрганизацияКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="СписокОрганизацияРасширеннаяПодсказка" id="40"/>
+				</LabelField>
+				<LabelField name="СписокКонтрагент" id="17">
+					<DataPath>Список.Контрагент</DataPath>
+					<ContextMenu name="СписокКонтрагентКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="СписокКонтрагентРасширеннаяПодсказка" id="19"/>
+				</LabelField>
+				<LabelField name="СписокТорговаяТочка" id="20">
+					<DataPath>Список.ТорговаяТочка</DataPath>
+					<ContextMenu name="СписокТорговаяТочкаКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="СписокТорговаяТочкаРасширеннаяПодсказка" id="22"/>
+				</LabelField>
+				<LabelField name="СписокСумма" id="35">
+					<DataPath>Список.Сумма</DataPath>
+					<ContextMenu name="СписокСуммаКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="СписокСуммаРасширеннаяПодсказка" id="37"/>
+				</LabelField>
+				<LabelField name="СписокВалюта" id="47">
+					<DataPath>Список.Валюта</DataPath>
+					<ContextMenu name="СписокВалютаКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="СписокВалютаРасширеннаяПодсказка" id="49"/>
+				</LabelField>
+				<LabelField name="СписокКомментарий" id="14">
+					<DataPath>Список.Комментарий</DataPath>
+					<ContextMenu name="СписокКомментарийКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="СписокКомментарийРасширеннаяПодсказка" id="16"/>
+				</LabelField>
+				<LabelField name="СписокОтветственный" id="41">
+					<DataPath>Список.Ответственный</DataPath>
+					<ContextMenu name="СписокОтветственныйКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="СписокОтветственныйРасширеннаяПодсказка" id="43"/>
+				</LabelField>
+				<LabelField name="СписокСсылка" id="29">
+					<DataPath>Список.Ссылка</DataPath>
+					<ContextMenu name="СписокСсылкаКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="СписокСсылкаРасширеннаяПодсказка" id="31"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>false</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ЗаказПокупателя.Контрагент КАК Контрагент,
+	ЗаказПокупателя.ТорговаяТочка КАК ТорговаяТочка,
+	ЗаказПокупателя.Комментарий КАК Комментарий,
+	ЗаказПокупателя.Номер КАК Номер,
+	ЗаказПокупателя.Дата КАК Дата,
+	"Заказ покупателя" КАК ВидДокумента,
+	ЗаказПокупателя.Ссылка КАК Ссылка,
+	ЗаказПокупателя.СуммаДокумента КАК Сумма,
+	ЗаказПокупателя.Организация КАК Организация,
+	ЗаказПокупателя.Ответственный КАК Ответственный,
+	ЗаказПокупателя.ВалютаДокумента КАК Валюта,
+	NULL КАК ВидОперации
+ИЗ
+	Документ.ЗаказПокупателя КАК ЗаказПокупателя
+ГДЕ
+	ЗаказПокупателя.Контрагент = &amp;Контрагент
+	И ЗаказПокупателя.ТорговаяТочка = &amp;ТорговаяТочка
+	И (ЗаказПокупателя.Организация = &amp;Организация
+			ИЛИ &amp;Организация = &amp;ПустаяОрганизация)
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	РеализацияТоваровУслуг.Контрагент,
+	РеализацияТоваровУслуг.ТорговаяТочка,
+	РеализацияТоваровУслуг.Комментарий,
+	РеализацияТоваровУслуг.Номер,
+	РеализацияТоваровУслуг.Дата,
+	"Реализация товаров",
+	РеализацияТоваровУслуг.Ссылка,
+	РеализацияТоваровУслуг.СуммаДокумента,
+	РеализацияТоваровУслуг.Организация,
+	РеализацияТоваровУслуг.Ответственный,
+	РеализацияТоваровУслуг.ВалютаДокумента,
+	РеализацияТоваровУслуг.ВидОперации
+ИЗ
+	Документ.РеализацияТоваровУслуг КАК РеализацияТоваровУслуг
+ГДЕ
+	РеализацияТоваровУслуг.Контрагент = &amp;Контрагент
+	И РеализацияТоваровУслуг.ТорговаяТочка = &amp;ТорговаяТочка
+	И (РеализацияТоваровУслуг.Организация = &amp;Организация
+			ИЛИ &amp;Организация = &amp;ПустаяОрганизация)
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	Событие.Контрагент,
+	NULL,
+	Событие.Комментарий,
+	Событие.Номер,
+	Событие.Дата,
+	"Событие",
+	Событие.Ссылка,
+	0,
+	NULL,
+	Событие.Ответственный,
+	NULL,
+	Событие.ВидСобытия
+ИЗ
+	Документ.Событие КАК Событие
+ГДЕ
+	Событие.Контрагент = &amp;Контрагент
+	И (Событие.Организация = &amp;Организация
+			ИЛИ &amp;Организация = &amp;ПустаяОрганизация)
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ПлатежноеПоручениеВходящее.Контрагент,
+	NULL,
+	ПлатежноеПоручениеВходящее.Комментарий,
+	ПлатежноеПоручениеВходящее.Номер,
+	ПлатежноеПоручениеВходящее.Дата,
+	"Платежное поручение входящее",
+	ПлатежноеПоручениеВходящее.Ссылка,
+	ПлатежноеПоручениеВходящее.СуммаДокумента,
+	ПлатежноеПоручениеВходящее.Организация,
+	ПлатежноеПоручениеВходящее.Ответственный,
+	ПлатежноеПоручениеВходящее.ВалютаДокумента,
+	ПлатежноеПоручениеВходящее.ВидОперации
+ИЗ
+	Документ.ПлатежноеПоручениеВходящее КАК ПлатежноеПоручениеВходящее
+ГДЕ
+	ПлатежноеПоручениеВходящее.Контрагент = &amp;Контрагент
+	И (ПлатежноеПоручениеВходящее.Организация = &amp;Организация
+			ИЛИ &amp;Организация = &amp;ПустаяОрганизация)
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ОтчетОРозничныхПродажах.Контрагент,
+	ОтчетОРозничныхПродажах.ТорговаяТочка,
+	ОтчетОРозничныхПродажах.Комментарий,
+	ОтчетОРозничныхПродажах.Номер,
+	ОтчетОРозничныхПродажах.Дата,
+	"Розничные продажи",
+	ОтчетОРозничныхПродажах.Ссылка,
+	ОтчетОРозничныхПродажах.СуммаДокумента,
+	ОтчетОРозничныхПродажах.Организация,
+	ОтчетОРозничныхПродажах.Ответственный,
+	ОтчетОРозничныхПродажах.ВалютаДокумента,
+	ОтчетОРозничныхПродажах.ВидОперации
+ИЗ
+	Документ.ОтчетОРозничныхПродажах КАК ОтчетОРозничныхПродажах
+ГДЕ
+	ОтчетОРозничныхПродажах.Контрагент = &amp;Контрагент
+	И ОтчетОРозничныхПродажах.ТорговаяТочка = &amp;ТорговаяТочка
+	И (ОтчетОРозничныхПродажах.Организация = &amp;Организация
+			ИЛИ &amp;Организация = &amp;ПустаяОрганизация)
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ВозвратТоваровОтПокупателя.Контрагент,
+	ВозвратТоваровОтПокупателя.ТорговаяТочка,
+	ВозвратТоваровОтПокупателя.Комментарий,
+	ВозвратТоваровОтПокупателя.Номер,
+	ВозвратТоваровОтПокупателя.Дата,
+	"Возврат от покупателя",
+	ВозвратТоваровОтПокупателя.Ссылка,
+	ВозвратТоваровОтПокупателя.СуммаДокумента,
+	ВозвратТоваровОтПокупателя.Организация,
+	ВозвратТоваровОтПокупателя.Ответственный,
+	ВозвратТоваровОтПокупателя.ВалютаДокумента,
+	ВозвратТоваровОтПокупателя.ВидОперации
+ИЗ
+	Документ.ВозвратТоваровОтПокупателя КАК ВозвратТоваровОтПокупателя
+ГДЕ
+	ВозвратТоваровОтПокупателя.Контрагент = &amp;Контрагент
+	И ВозвратТоваровОтПокупателя.ТорговаяТочка = &amp;ТорговаяТочка
+	И (ВозвратТоваровОтПокупателя.Организация = &amp;Организация
+			ИЛИ &amp;Организация = &amp;ПустаяОрганизация)
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	ПлатежныйОрдерПоступлениеДенежныхСредств.Контрагент,
+	NULL,
+	ПлатежныйОрдерПоступлениеДенежныхСредств.Комментарий,
+	ПлатежныйОрдерПоступлениеДенежныхСредств.Номер,
+	ПлатежныйОрдерПоступлениеДенежныхСредств.Дата,
+	"Платежное ордер входящий",
+	ПлатежныйОрдерПоступлениеДенежныхСредств.Ссылка,
+	ПлатежныйОрдерПоступлениеДенежныхСредств.СуммаДокумента,
+	ПлатежныйОрдерПоступлениеДенежныхСредств.Организация,
+	ПлатежныйОрдерПоступлениеДенежныхСредств.Ответственный,
+	ПлатежныйОрдерПоступлениеДенежныхСредств.ВалютаДокумента,
+	ПлатежныйОрдерПоступлениеДенежныхСредств.ВидОперации
+ИЗ
+	Документ.ПлатежныйОрдерПоступлениеДенежныхСредств КАК ПлатежныйОрдерПоступлениеДенежныхСредств
+ГДЕ
+	ПлатежныйОрдерПоступлениеДенежныхСредств.Контрагент = &amp;Контрагент
+	И (ПлатежныйОрдерПоступлениеДенежныхСредств.Организация = &amp;Организация
+			ИЛИ &amp;Организация = &amp;ПустаяОрганизация)
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	Дефектура_к.Контрагент,
+	NULL,
+	NULL,
+	NULL,
+	Дефектура_к.Период,
+	"Дефектура",
+	NULL,
+	Дефектура_к.Количество,
+	Дефектура_к.Подразделение.Владелец,
+	Дефектура_к.Ответственный,
+	NULL,
+	NULL
+ИЗ
+	РегистрСведений.Дефектура_к КАК Дефектура_к
+ГДЕ
+	(Дефектура_к.Подразделение.Владелец = &amp;Организация
+			ИЛИ &amp;Организация = &amp;ПустаяОрганизация)
+	И Дефектура_к.Контрагент = &amp;Контрагент
+
+УПОРЯДОЧИТЬ ПО
+	Дата</QueryText>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+	</Attributes>
+</Form>

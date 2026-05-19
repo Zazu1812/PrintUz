@@ -1,0 +1,635 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ГруппаСтраницыФормы" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы формы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы формы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>None</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыФормыРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<Page name="ГруппаСтраница1" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница1</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница1</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраница1РасширеннаяПодсказка" id="4"/>
+					<ChildItems>
+						<InputField name="Оператор" id="16">
+							<DataPath>Оператор</DataPath>
+							<ContextMenu name="ОператорКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ОператорРасширеннаяПодсказка" id="18"/>
+							<Events>
+								<Event name="OnChange">ОператорПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраница2" id="14">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница2</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница2</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраница2РасширеннаяПодсказка" id="15"/>
+					<ChildItems>
+						<InputField name="Оранизация" id="5">
+							<DataPath>Оранизация</DataPath>
+							<ContextMenu name="ОранизацияКонтекстноеМеню" id="6"/>
+							<ExtendedTooltip name="ОранизацияРасширеннаяПодсказка" id="7"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраница3" id="29">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница3</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница3</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраница3РасширеннаяПодсказка" id="30"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаДанныеДляРегистрацииEdocs" id="31">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа данные для регистрации edocs</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа данные для регистрации edocs</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДанныеДляРегистрацииEdocsРасширеннаяПодсказка" id="32"/>
+							<ChildItems>
+								<InputField name="Email" id="40">
+									<DataPath>Email</DataPath>
+									<ContextMenu name="EmailКонтекстноеМеню" id="41"/>
+									<ExtendedTooltip name="EmailРасширеннаяПодсказка" id="42"/>
+								</InputField>
+								<InputField name="МобильныйНомерТелефона" id="43">
+									<DataPath>МобильныйНомерТелефона</DataPath>
+									<ContextMenu name="МобильныйНомерТелефонаКонтекстноеМеню" id="44"/>
+									<ExtendedTooltip name="МобильныйНомерТелефонаРасширеннаяПодсказка" id="45"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаДанныеДляРегистрацииDidox" id="61">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа данные для регистрации didox</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа данные для регистрации edocs</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДанныеДляРегистрацииDidoxРасширеннаяПодсказка" id="62"/>
+							<ChildItems>
+								<InputField name="EmailDidox" id="63">
+									<DataPath>Email</DataPath>
+									<ContextMenu name="EmailDidoxКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="EmailDidoxРасширеннаяПодсказка" id="65"/>
+								</InputField>
+								<InputField name="МобильныйНомерТелефонаDidox" id="66">
+									<DataPath>МобильныйНомерТелефона</DataPath>
+									<ContextMenu name="МобильныйНомерТелефонаDidoxКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="МобильныйНомерТелефонаDidoxРасширеннаяПодсказка" id="68"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаДанныеДляРегистрацииNetDOC" id="80">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа данные для регистрации NetDOC</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа данные для регистрации edocs</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДанныеДляРегистрацииNetDOCРасширеннаяПодсказка" id="81"/>
+							<ChildItems>
+								<InputField name="Логин" id="88">
+									<DataPath>Логин</DataPath>
+									<ContextMenu name="ЛогинКонтекстноеМеню" id="89"/>
+									<ExtendedTooltip name="ЛогинРасширеннаяПодсказка" id="90"/>
+								</InputField>
+								<InputField name="Пароль" id="91">
+									<DataPath>Пароль</DataPath>
+									<ContextMenu name="ПарольКонтекстноеМеню" id="92"/>
+									<ExtendedTooltip name="ПарольРасширеннаяПодсказка" id="93"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаДанныеДляРегистрацииBDM" id="94">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа данные для регистрации BDM</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа данные для регистрации edocs</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДанныеДляРегистрацииBDMРасширеннаяПодсказка" id="95"/>
+							<ChildItems>
+								<InputField name="ЛогинBDM" id="96">
+									<DataPath>Логин</DataPath>
+									<ContextMenu name="ЛогинBDMКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="ЛогинBDMРасширеннаяПодсказка" id="98"/>
+								</InputField>
+								<InputField name="ПарольBDM" id="99">
+									<DataPath>Пароль</DataPath>
+									<ContextMenu name="ПарольBDMКонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="ПарольBDMРасширеннаяПодсказка" id="101"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПубличнаяОферта" id="56">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа публичная оферта</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа публичная оферта</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаПубличнаяОфертаРасширеннаяПодсказка" id="57"/>
+							<ChildItems>
+								<CheckBoxField name="СогласенСПубличнойОфертой" id="46">
+									<DataPath>СогласенСПубличнойОфертой</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="СогласенСПубличнойОфертойКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="СогласенСПубличнойОфертойРасширеннаяПодсказка" id="48"/>
+								</CheckBoxField>
+								<LabelDecoration name="ДекорацияСсылкаНаПубличнуюОферту" id="58">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Публичная оферта</v8:content>
+										</v8:item>
+									</Title>
+									<Hyperlink>true</Hyperlink>
+									<ContextMenu name="ДекорацияСсылкаНаПубличнуюОфертуКонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="ДекорацияСсылкаНаПубличнуюОфертуРасширеннаяПодсказка" id="60"/>
+									<Events>
+										<Event name="Click">ДекорацияСсылкаНаПубличнуюОфертуНажатие</Event>
+									</Events>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаДанныеДляРегистрацииExDocs" id="104">
+							<Visible>false</Visible>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа данные для регистрации ExDocs</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа данные для регистрации ExDocs</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДанныеДляРегистрацииExDocsРасширеннаяПодсказка" id="105"/>
+							<ChildItems>
+								<InputField name="ЛогинExDocs" id="106">
+									<DataPath>Логин</DataPath>
+									<ContextMenu name="ЛогинExDocsКонтекстноеМеню" id="107"/>
+									<ExtendedTooltip name="ЛогинExDocsРасширеннаяПодсказка" id="108"/>
+								</InputField>
+								<InputField name="ПарольExDocs" id="109">
+									<DataPath>Пароль</DataPath>
+									<ContextMenu name="ПарольExDocsКонтекстноеМеню" id="110"/>
+									<ExtendedTooltip name="ПарольExDocsРасширеннаяПодсказка" id="111"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаДлительнаяОперация" id="19">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница длительная операция</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница длительная операция</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаДлительнаяОперацияРасширеннаяПодсказка" id="20"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаДлительнаяОперация" id="24">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа длительная операция</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа длительная операция</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаДлительнаяОперацияРасширеннаяПодсказка" id="25"/>
+							<ChildItems>
+								<PictureDecoration name="КартинкаДлительнаяОперация" id="21">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Картинка длительная операция</v8:content>
+										</v8:item>
+									</Title>
+									<Picture>
+										<xr:Ref>CommonPicture.uzbled_ДлительнаяОперация</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</Picture>
+									<FileDragMode>AsFile</FileDragMode>
+									<ContextMenu name="КартинкаДлительнаяОперацияКонтекстноеМеню" id="22"/>
+									<ExtendedTooltip name="КартинкаДлительнаяОперацияРасширеннаяПодсказка" id="23"/>
+								</PictureDecoration>
+								<LabelDecoration name="НадписьДлительнаяОперация" id="26">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Подождите...</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьДлительнаяОперацияКонтекстноеМеню" id="27"/>
+									<ExtendedTooltip name="НадписьДлительнаяОперацияРасширеннаяПодсказка" id="28"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаУспешнаяРегистрацияАвторизация" id="33">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница успешная регистрация авторизация</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница успешная регистрация авторизация</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаУспешнаяРегистрацияАвторизацияРасширеннаяПодсказка" id="34"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаУспешнаяРегистрацияАвторизация" id="38">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа успешная регистрация авторизация</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа успешная регистрация авторизация</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаУспешнаяРегистрацияАвторизацияРасширеннаяПодсказка" id="39"/>
+							<ChildItems>
+								<LabelDecoration name="ДекорацияУспешнаяРегистрацияАвторизация" id="35">
+									<TextColor>web:Seagreen</TextColor>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Учетная запись успешно создана!</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияУспешнаяРегистрацияАвторизацияКонтекстноеМеню" id="36"/>
+									<ExtendedTooltip name="ДекорацияУспешнаяРегистрацияАвторизацияРасширеннаяПодсказка" id="37"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаОшибка" id="49">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница ошибка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница ошибка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаОшибкаРасширеннаяПодсказка" id="50"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаОшибка" id="51">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа ошибка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа ошибка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаОшибкаРасширеннаяПодсказка" id="52"/>
+							<ChildItems>
+								<LabelDecoration name="НадписьОшибка" id="53">
+									<TextColor>style:SpecialTextColor</TextColor>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Текст ошибки</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="НадписьОшибкаКонтекстноеМеню" id="54"/>
+									<ExtendedTooltip name="НадписьОшибкаРасширеннаяПодсказка" id="55"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="ГруппаКоманды" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа команды</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа команды</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКомандыРасширеннаяПодсказка" id="9"/>
+			<ChildItems>
+				<Button name="КомандаНазад" id="10">
+					<Type>UsualButton</Type>
+					<Representation>Picture</Representation>
+					<Width>8</Width>
+					<CommandName>Form.Command.КомандаНазад</CommandName>
+					<Picture>
+						<xr:Ref>StdPicture.MoveLeft</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="КомандаНазадРасширеннаяПодсказка" id="11"/>
+				</Button>
+				<Button name="КомандаДалее" id="12">
+					<Type>UsualButton</Type>
+					<Representation>Picture</Representation>
+					<DefaultButton>true</DefaultButton>
+					<Width>8</Width>
+					<CommandName>Form.Command.КомандаДалее</CommandName>
+					<Picture>
+						<xr:Ref>StdPicture.MoveRight</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<ExtendedTooltip name="КомандаДалееРасширеннаяПодсказка" id="13"/>
+				</Button>
+				<Button name="КомандаГотово" id="102">
+					<Type>UsualButton</Type>
+					<Visible>false</Visible>
+					<CommandName>Form.Command.КомандаГотово</CommandName>
+					<ExtendedTooltip name="КомандаГотовоРасширеннаяПодсказка" id="103"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Оранизация" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оранизация</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Оператор" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оператор</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.uzbled_ОператорыЭДО</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Email" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Email</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="МобильныйНомерТелефона" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Мобильный номер телефона</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СогласенСПубличнойОфертой" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Согласен с публичной офертой</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Логин" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Логин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Пароль" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пароль</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="КомандаДалее" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Далее</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда далее</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаДалее</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="КомандаНазад" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Назад</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда назад</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаНазад</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="КомандаГотово" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Готово</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Команда готово</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаГотово</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

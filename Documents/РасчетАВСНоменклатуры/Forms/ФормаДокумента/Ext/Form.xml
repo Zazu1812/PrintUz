@@ -1,0 +1,243 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="МенеджерыЗаполнитьТЧ" id="15">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЗаполнитьТЧ</CommandName>
+				<ExtendedTooltip name="МенеджерыЗаполнитьТЧРасширеннаяПодсказка" id="84"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="ГруппаНомерДата" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="85"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="86"/>
+				</InputField>
+				<InputField name="Дата" id="3">
+					<DataPath>Объект.Date</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>от</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="87"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПараметры" id="106">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа параметры</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа параметры</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПараметрыРасширеннаяПодсказка" id="107"/>
+			<ChildItems>
+				<InputField name="СуммаПродаж" id="74">
+					<DataPath>Объект.СуммаПродаж</DataPath>
+					<ContextMenu name="СуммаПродажКонтекстноеМеню" id="75"/>
+					<ExtendedTooltip name="СуммаПродажРасширеннаяПодсказка" id="88"/>
+				</InputField>
+				<CheckBoxField name="БезСтопЛиста" id="111">
+					<DataPath>Объект.БезСтопЛиста</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="БезСтопЛистаКонтекстноеМеню" id="112"/>
+					<ExtendedTooltip name="БезСтопЛистаРасширеннаяПодсказка" id="113"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="СписокНоменклатуры" id="5">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Номенклатура</DataPath>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СписокНоменклатурыКонтекстноеМеню" id="6">
+				<ChildItems>
+					<Button name="СписокНоменклатурыКонтекстноеМенюНайти" id="123">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.СписокНоменклатуры.StandardCommand.Find</CommandName>
+						<ExtendedTooltip name="СписокНоменклатурыКонтекстноеМенюНайтиРасширеннаяПодсказка" id="124"/>
+					</Button>
+					<Button name="СписокНоменклатурыКонтекстноеМенюОтменитьПоиск" id="125">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.СписокНоменклатуры.StandardCommand.CancelSearch</CommandName>
+						<ExtendedTooltip name="СписокНоменклатурыКонтекстноеМенюОтменитьПоискРасширеннаяПодсказка" id="126"/>
+					</Button>
+					<Button name="СписокНоменклатурыКонтекстноеМенюСортироватьСписокПоВозрастанию" id="127">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.СписокНоменклатуры.StandardCommand.SortListAsc</CommandName>
+						<ExtendedTooltip name="СписокНоменклатурыКонтекстноеМенюСортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="128"/>
+					</Button>
+					<Button name="СписокНоменклатурыКонтекстноеМенюСортироватьСписокПоУбыванию" id="129">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.СписокНоменклатуры.StandardCommand.SortListDesc</CommandName>
+						<ExtendedTooltip name="СписокНоменклатурыКонтекстноеМенюСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="130"/>
+					</Button>
+					<Button name="СписокНоменклатурыКонтекстноеМенюВывестиСписок" id="131">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.СписокНоменклатуры.StandardCommand.OutputList</CommandName>
+						<ExtendedTooltip name="СписокНоменклатурыКонтекстноеМенюВывестиСписокРасширеннаяПодсказка" id="132"/>
+					</Button>
+				</ChildItems>
+			</ContextMenu>
+			<AutoCommandBar name="СписокНоменклатурыКоманднаяПанель" id="7"/>
+			<ExtendedTooltip name="СписокНоменклатурыРасширеннаяПодсказка" id="89"/>
+			<SearchStringAddition name="СписокНоменклатурыСтрокаПоиска" id="90">
+				<AdditionSource>
+					<Item>СписокНоменклатуры</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокНоменклатурыСтрокаПоискаКонтекстноеМеню" id="91"/>
+				<ExtendedTooltip name="СписокНоменклатурыСтрокаПоискаРасширеннаяПодсказка" id="92"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокНоменклатурыСостояниеПросмотра" id="93">
+				<AdditionSource>
+					<Item>СписокНоменклатуры</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокНоменклатурыСостояниеПросмотраКонтекстноеМеню" id="94"/>
+				<ExtendedTooltip name="СписокНоменклатурыСостояниеПросмотраРасширеннаяПодсказка" id="95"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокНоменклатурыУправлениеПоиском" id="96">
+				<AdditionSource>
+					<Item>СписокНоменклатуры</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокНоменклатурыУправлениеПоискомКонтекстноеМеню" id="97"/>
+				<ExtendedTooltip name="СписокНоменклатурыУправлениеПоискомРасширеннаяПодсказка" id="98"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="НомерСтроки" id="72">
+					<DataPath>Объект.Номенклатура.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерСтрокиКонтекстноеМеню" id="73"/>
+					<ExtendedTooltip name="НомерСтрокиРасширеннаяПодсказка" id="99"/>
+				</LabelField>
+				<InputField name="Номенклатура" id="68">
+					<DataPath>Объект.Номенклатура.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НоменклатураКонтекстноеМеню" id="69"/>
+					<ExtendedTooltip name="НоменклатураРасширеннаяПодсказка" id="100"/>
+				</InputField>
+				<LabelField name="Артикул" id="114">
+					<DataPath>Объект.Номенклатура.Номенклатура.Артикул</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="АртикулКонтекстноеМеню" id="115"/>
+					<ExtendedTooltip name="АртикулРасширеннаяПодсказка" id="116"/>
+				</LabelField>
+				<LabelField name="Производитель" id="117">
+					<DataPath>Объект.Номенклатура.Номенклатура.Производитель</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПроизводительКонтекстноеМеню" id="118"/>
+					<ExtendedTooltip name="ПроизводительРасширеннаяПодсказка" id="119"/>
+				</LabelField>
+				<LabelField name="Ликвидность" id="120">
+					<DataPath>Объект.Номенклатура.Номенклатура.Ликвидность</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЛиквидностьКонтекстноеМеню" id="121"/>
+					<ExtendedTooltip name="ЛиквидностьРасширеннаяПодсказка" id="122"/>
+				</LabelField>
+				<InputField name="ДатаПервойПокупки" id="108">
+					<DataPath>Объект.Номенклатура.ДатаПервойПокупки</DataPath>
+					<HorizontalAlign>Center</HorizontalAlign>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаПервойПокупкиКонтекстноеМеню" id="109"/>
+					<ExtendedTooltip name="ДатаПервойПокупкиРасширеннаяПодсказка" id="110"/>
+				</InputField>
+				<InputField name="Продажи" id="70">
+					<DataPath>Объект.Номенклатура.Продажи</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПродажиКонтекстноеМеню" id="71"/>
+					<ExtendedTooltip name="ПродажиРасширеннаяПодсказка" id="105"/>
+				</InputField>
+				<InputField name="РитмичностьПокупок" id="76">
+					<DataPath>Объект.Номенклатура.РитмичностьПокупок</DataPath>
+					<HorizontalAlign>Center</HorizontalAlign>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РитмичностьПокупокКонтекстноеМеню" id="77"/>
+					<ExtendedTooltip name="РитмичностьПокупокРасширеннаяПодсказка" id="104"/>
+				</InputField>
+				<InputField name="КатегорияАВС" id="80">
+					<DataPath>Объект.Номенклатура.КатегорияАВС</DataPath>
+					<HorizontalAlign>Center</HorizontalAlign>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КатегорияАВСКонтекстноеМеню" id="81"/>
+					<ExtendedTooltip name="КатегорияАВСРасширеннаяПодсказка" id="101"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.РасчетАВСНоменклатуры</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьТЧ" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассчитать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить ТЧ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьТЧ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

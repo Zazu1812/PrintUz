@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="" id="-1"/>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Описание" id="7">
+			<DataPath>Объект.Описание</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОписаниеКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ОписаниеРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="Вид" id="10">
+			<DataPath>Объект.Вид</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВидКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ВидРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="ИмяФайла" id="13">
+			<DataPath>Объект.ИмяФайла</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ИмяФайлаКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ИмяФайлаРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="Версия" id="16">
+			<DataPath>Объект.Версия</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВерсияКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ВерсияРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="Идентификатор" id="19">
+			<DataPath>Объект.Идентификатор</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ИдентификаторКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="ИдентификаторРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="ВерсияAPI" id="22">
+			<DataPath>Объект.ВерсияAPI</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВерсияAPIКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="ВерсияAPIРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<Table name="Модели" id="25">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Модели</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="МоделиКонтекстноеМеню" id="26"/>
+			<AutoCommandBar name="МоделиКоманднаяПанель" id="27"/>
+			<ExtendedTooltip name="МоделиРасширеннаяПодсказка" id="28"/>
+			<SearchStringAddition name="МоделиСтрокаПоиска" id="29">
+				<AdditionSource>
+					<Item>Модели</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="МоделиСтрокаПоискаКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="МоделиСтрокаПоискаРасширеннаяПодсказка" id="31"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="МоделиСостояниеПросмотра" id="32">
+				<AdditionSource>
+					<Item>Модели</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="МоделиСостояниеПросмотраКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="МоделиСостояниеПросмотраРасширеннаяПодсказка" id="34"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="МоделиУправлениеПоиском" id="35">
+				<AdditionSource>
+					<Item>Модели</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="МоделиУправлениеПоискомКонтекстноеМеню" id="36"/>
+				<ExtendedTooltip name="МоделиУправлениеПоискомРасширеннаяПодсказка" id="37"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="МоделиНомерСтроки" id="38">
+					<DataPath>Объект.Модели.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МоделиНомерСтрокиКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="МоделиНомерСтрокиРасширеннаяПодсказка" id="40"/>
+				</LabelField>
+				<InputField name="МоделиМодель" id="41">
+					<DataPath>Объект.Модели.Модель</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МоделиМодельКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="МоделиМодельРасширеннаяПодсказка" id="43"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ОбработкиОбслуживанияТО</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

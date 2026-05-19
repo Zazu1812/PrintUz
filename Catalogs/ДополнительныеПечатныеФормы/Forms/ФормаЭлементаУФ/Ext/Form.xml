@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="" id="-1"/>
+	<ChildItems>
+		<InputField name="Наименование" id="1">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<Table name="Принадлежность" id="4">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Принадлежность</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ПринадлежностьКонтекстноеМеню" id="5"/>
+			<AutoCommandBar name="ПринадлежностьКоманднаяПанель" id="6"/>
+			<ExtendedTooltip name="ПринадлежностьРасширеннаяПодсказка" id="7"/>
+			<SearchStringAddition name="ПринадлежностьСтрокаПоиска" id="8">
+				<AdditionSource>
+					<Item>Принадлежность</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПринадлежностьСтрокаПоискаКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="ПринадлежностьСтрокаПоискаРасширеннаяПодсказка" id="10"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПринадлежностьСостояниеПросмотра" id="11">
+				<AdditionSource>
+					<Item>Принадлежность</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПринадлежностьСостояниеПросмотраКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="ПринадлежностьСостояниеПросмотраРасширеннаяПодсказка" id="13"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПринадлежностьУправлениеПоиском" id="14">
+				<AdditionSource>
+					<Item>Принадлежность</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПринадлежностьУправлениеПоискомКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="ПринадлежностьУправлениеПоискомРасширеннаяПодсказка" id="16"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ПринадлежностьНомерСтроки" id="17">
+					<DataPath>Объект.Принадлежность.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПринадлежностьНомерСтрокиКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ПринадлежностьНомерСтрокиРасширеннаяПодсказка" id="19"/>
+				</LabelField>
+				<InputField name="ПринадлежностьПредставлениеОбъекта" id="20">
+					<DataPath>Объект.Принадлежность.ПредставлениеОбъекта</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПринадлежностьПредставлениеОбъектаКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ПринадлежностьПредставлениеОбъектаРасширеннаяПодсказка" id="22"/>
+				</InputField>
+				<InputField name="ПринадлежностьСсылкаОбъекта" id="23">
+					<DataPath>Объект.Принадлежность.СсылкаОбъекта</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПринадлежностьСсылкаОбъектаКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ПринадлежностьСсылкаОбъектаРасширеннаяПодсказка" id="25"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ДополнительныеПечатныеФормы</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

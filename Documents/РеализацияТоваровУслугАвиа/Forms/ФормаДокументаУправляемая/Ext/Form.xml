@@ -1,0 +1,1047 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="405">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="406"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаДата" id="407">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДатаРасширеннаяПодсказка" id="408"/>
+					<ChildItems>
+						<InputField name="Номер" id="1">
+							<DataPath>Объект.Number</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+						</InputField>
+						<InputField name="Дата" id="4">
+							<DataPath>Объект.Date</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+						</InputField>
+						<InputField name="НомерБилета" id="88">
+							<DataPath>Объект.НомерБилета</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НомерБилетаКонтекстноеМеню" id="89"/>
+							<ExtendedTooltip name="НомерБилетаРасширеннаяПодсказка" id="90"/>
+						</InputField>
+						<CheckBoxField name="ОтражатьВБухгалтерскомУчете" id="40">
+							<DataPath>Объект.ОтражатьВБухгалтерскомУчете</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ОтражатьВБухгалтерскомУчетеКонтекстноеМеню" id="41"/>
+							<ExtendedTooltip name="ОтражатьВБухгалтерскомУчетеРасширеннаяПодсказка" id="42"/>
+						</CheckBoxField>
+						<CheckBoxField name="ОтражатьВУправленческомУчете" id="43">
+							<DataPath>Объект.ОтражатьВУправленческомУчете</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ОтражатьВУправленческомУчетеКонтекстноеМеню" id="44"/>
+							<ExtendedTooltip name="ОтражатьВУправленческомУчетеРасширеннаяПодсказка" id="45"/>
+						</CheckBoxField>
+						<InputField name="Организация" id="34">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="36"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаОбщая" id="409">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа общая</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа общая</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаОбщаяРасширеннаяПодсказка" id="410"/>
+					<ChildItems>
+						<UsualGroup name="Группа1Столбец" id="411">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 столбец</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 столбец</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1СтолбецРасширеннаяПодсказка" id="412"/>
+							<ChildItems>
+								<InputField name="Контрагент" id="25">
+									<DataPath>Объект.Контрагент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КонтрагентКонтекстноеМеню" id="26"/>
+									<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="27"/>
+								</InputField>
+								<InputField name="ФизЛицо" id="127">
+									<DataPath>Объект.ФизЛицо</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ФизЛицоКонтекстноеМеню" id="128"/>
+									<ExtendedTooltip name="ФизЛицоРасширеннаяПодсказка" id="129"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа2Столбец" id="413">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа2 столбец</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа2 столбец</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа2СтолбецРасширеннаяПодсказка" id="414"/>
+							<ChildItems>
+								<InputField name="Склад" id="49">
+									<DataPath>Объект.Склад</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СкладКонтекстноеМеню" id="50"/>
+									<ExtendedTooltip name="СкладРасширеннаяПодсказка" id="51"/>
+								</InputField>
+								<InputField name="ДоговорКонтрагента" id="19">
+									<DataPath>Объект.ДоговорКонтрагента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДоговорКонтрагентаКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="ДоговорКонтрагентаРасширеннаяПодсказка" id="21"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<InputField name="ВидОплатыЧекаККМ" id="91">
+					<DataPath>Объект.ВидОплатыЧекаККМ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ВидОплатыЧекаККМКонтекстноеМеню" id="92"/>
+					<ExtendedTooltip name="ВидОплатыЧекаККМРасширеннаяПодсказка" id="93"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="136">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="137"/>
+			<ChildItems>
+				<Page name="ГруппаТовары" id="138">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Товары</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаТоварыРасширеннаяПодсказка" id="139"/>
+					<ChildItems>
+						<Table name="Товары" id="140">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Товары</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ТоварыКонтекстноеМеню" id="141"/>
+							<AutoCommandBar name="ТоварыКоманднаяПанель" id="142"/>
+							<ExtendedTooltip name="ТоварыРасширеннаяПодсказка" id="143"/>
+							<SearchStringAddition name="ТоварыСтрокаПоиска" id="144">
+								<AdditionSource>
+									<Item>Товары</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварыСтрокаПоискаКонтекстноеМеню" id="145"/>
+								<ExtendedTooltip name="ТоварыСтрокаПоискаРасширеннаяПодсказка" id="146"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ТоварыСостояниеПросмотра" id="147">
+								<AdditionSource>
+									<Item>Товары</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварыСостояниеПросмотраКонтекстноеМеню" id="148"/>
+								<ExtendedTooltip name="ТоварыСостояниеПросмотраРасширеннаяПодсказка" id="149"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ТоварыУправлениеПоиском" id="150">
+								<AdditionSource>
+									<Item>Товары</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ТоварыУправлениеПоискомКонтекстноеМеню" id="151"/>
+								<ExtendedTooltip name="ТоварыУправлениеПоискомРасширеннаяПодсказка" id="152"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ТоварыНомерСтроки" id="153">
+									<DataPath>Объект.Товары.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыНомерСтрокиКонтекстноеМеню" id="154"/>
+									<ExtendedTooltip name="ТоварыНомерСтрокиРасширеннаяПодсказка" id="155"/>
+								</LabelField>
+								<InputField name="ТоварыЕдиницаИзмерения" id="156">
+									<DataPath>Объект.Товары.ЕдиницаИзмерения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыЕдиницаИзмеренияКонтекстноеМеню" id="157"/>
+									<ExtendedTooltip name="ТоварыЕдиницаИзмеренияРасширеннаяПодсказка" id="158"/>
+								</InputField>
+								<InputField name="ТоварыКоличество" id="159">
+									<DataPath>Объект.Товары.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыКоличествоКонтекстноеМеню" id="160"/>
+									<ExtendedTooltip name="ТоварыКоличествоРасширеннаяПодсказка" id="161"/>
+								</InputField>
+								<InputField name="ТоварыКоличествоМест" id="162">
+									<DataPath>Объект.Товары.КоличествоМест</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыКоличествоМестКонтекстноеМеню" id="163"/>
+									<ExtendedTooltip name="ТоварыКоличествоМестРасширеннаяПодсказка" id="164"/>
+								</InputField>
+								<InputField name="ТоварыКоэффициент" id="165">
+									<DataPath>Объект.Товары.Коэффициент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыКоэффициентКонтекстноеМеню" id="166"/>
+									<ExtendedTooltip name="ТоварыКоэффициентРасширеннаяПодсказка" id="167"/>
+								</InputField>
+								<InputField name="ТоварыНоменклатура" id="168">
+									<DataPath>Объект.Товары.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыНоменклатураКонтекстноеМеню" id="169"/>
+									<ExtendedTooltip name="ТоварыНоменклатураРасширеннаяПодсказка" id="170"/>
+								</InputField>
+								<InputField name="ТоварыЦена" id="171">
+									<DataPath>Объект.Товары.Цена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыЦенаКонтекстноеМеню" id="172"/>
+									<ExtendedTooltip name="ТоварыЦенаРасширеннаяПодсказка" id="173"/>
+								</InputField>
+								<InputField name="ТоварыСумма" id="174">
+									<DataPath>Объект.Товары.Сумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСуммаКонтекстноеМеню" id="175"/>
+									<ExtendedTooltip name="ТоварыСуммаРасширеннаяПодсказка" id="176"/>
+								</InputField>
+								<InputField name="ТоварыСтавкаНДС" id="177">
+									<DataPath>Объект.Товары.СтавкаНДС</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСтавкаНДСКонтекстноеМеню" id="178"/>
+									<ExtendedTooltip name="ТоварыСтавкаНДСРасширеннаяПодсказка" id="179"/>
+								</InputField>
+								<InputField name="ТоварыСуммаНДС" id="180">
+									<DataPath>Объект.Товары.СуммаНДС</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСуммаНДСКонтекстноеМеню" id="181"/>
+									<ExtendedTooltip name="ТоварыСуммаНДСРасширеннаяПодсказка" id="182"/>
+								</InputField>
+								<InputField name="ТоварыНомерГТД" id="183">
+									<DataPath>Объект.Товары.НомерГТД</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыНомерГТДКонтекстноеМеню" id="184"/>
+									<ExtendedTooltip name="ТоварыНомерГТДРасширеннаяПодсказка" id="185"/>
+								</InputField>
+								<InputField name="ТоварыСтранаПроисхождения" id="186">
+									<DataPath>Объект.Товары.СтранаПроисхождения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСтранаПроисхожденияКонтекстноеМеню" id="187"/>
+									<ExtendedTooltip name="ТоварыСтранаПроисхожденияРасширеннаяПодсказка" id="188"/>
+								</InputField>
+								<InputField name="ТоварыСчетУчетаБУ" id="189">
+									<DataPath>Объект.Товары.СчетУчетаБУ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСчетУчетаБУКонтекстноеМеню" id="190"/>
+									<ExtendedTooltip name="ТоварыСчетУчетаБУРасширеннаяПодсказка" id="191"/>
+								</InputField>
+								<InputField name="ТоварыПереданныеСчетУчетаБУ" id="192">
+									<DataPath>Объект.Товары.ПереданныеСчетУчетаБУ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыПереданныеСчетУчетаБУКонтекстноеМеню" id="193"/>
+									<ExtendedTooltip name="ТоварыПереданныеСчетУчетаБУРасширеннаяПодсказка" id="194"/>
+								</InputField>
+								<InputField name="ТоварыСчетУчетаНДСПоРеализации" id="195">
+									<DataPath>Объект.Товары.СчетУчетаНДСПоРеализации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСчетУчетаНДСПоРеализацииКонтекстноеМеню" id="196"/>
+									<ExtendedTooltip name="ТоварыСчетУчетаНДСПоРеализацииРасширеннаяПодсказка" id="197"/>
+								</InputField>
+								<InputField name="ТоварыСчетДоходовБУ" id="198">
+									<DataPath>Объект.Товары.СчетДоходовБУ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСчетДоходовБУКонтекстноеМеню" id="199"/>
+									<ExtendedTooltip name="ТоварыСчетДоходовБУРасширеннаяПодсказка" id="200"/>
+								</InputField>
+								<InputField name="ТоварыСчетРасходовБУ" id="201">
+									<DataPath>Объект.Товары.СчетРасходовБУ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСчетРасходовБУКонтекстноеМеню" id="202"/>
+									<ExtendedTooltip name="ТоварыСчетРасходовБУРасширеннаяПодсказка" id="203"/>
+								</InputField>
+								<InputField name="ТоварыСубконто1" id="204">
+									<DataPath>Объект.Товары.Субконто1</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСубконто1КонтекстноеМеню" id="205"/>
+									<ExtendedTooltip name="ТоварыСубконто1РасширеннаяПодсказка" id="206"/>
+								</InputField>
+								<InputField name="ТоварыСубконто2" id="207">
+									<DataPath>Объект.Товары.Субконто2</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСубконто2КонтекстноеМеню" id="208"/>
+									<ExtendedTooltip name="ТоварыСубконто2РасширеннаяПодсказка" id="209"/>
+								</InputField>
+								<InputField name="ТоварыСубконто3" id="210">
+									<DataPath>Объект.Товары.Субконто3</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСубконто3КонтекстноеМеню" id="211"/>
+									<ExtendedTooltip name="ТоварыСубконто3РасширеннаяПодсказка" id="212"/>
+								</InputField>
+								<InputField name="ТоварыСпособСписанияОстаткаТоваров" id="213">
+									<DataPath>Объект.Товары.СпособСписанияОстаткаТоваров</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСпособСписанияОстаткаТоваровКонтекстноеМеню" id="214"/>
+									<ExtendedTooltip name="ТоварыСпособСписанияОстаткаТоваровРасширеннаяПодсказка" id="215"/>
+								</InputField>
+								<InputField name="ТоварыОстаток" id="216">
+									<DataPath>Объект.Товары.Остаток</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыОстатокКонтекстноеМеню" id="217"/>
+									<ExtendedTooltip name="ТоварыОстатокРасширеннаяПодсказка" id="218"/>
+								</InputField>
+								<InputField name="ТоварыПроцентАвтоматическихСкидок" id="219">
+									<DataPath>Объект.Товары.ПроцентАвтоматическихСкидок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыПроцентАвтоматическихСкидокКонтекстноеМеню" id="220"/>
+									<ExtendedTooltip name="ТоварыПроцентАвтоматическихСкидокРасширеннаяПодсказка" id="221"/>
+								</InputField>
+								<InputField name="ТоварыСуммаСкидки" id="222">
+									<DataPath>Объект.Товары.СуммаСкидки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСуммаСкидкиКонтекстноеМеню" id="223"/>
+									<ExtendedTooltip name="ТоварыСуммаСкидкиРасширеннаяПодсказка" id="224"/>
+								</InputField>
+								<InputField name="ТоварыСтавкаАкциза" id="225">
+									<DataPath>Объект.Товары.СтавкаАкциза</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСтавкаАкцизаКонтекстноеМеню" id="226"/>
+									<ExtendedTooltip name="ТоварыСтавкаАкцизаРасширеннаяПодсказка" id="227"/>
+								</InputField>
+								<InputField name="ТоварыСуммаАкциза" id="228">
+									<DataPath>Объект.Товары.СуммаАкциза</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСуммаАкцизаКонтекстноеМеню" id="229"/>
+									<ExtendedTooltip name="ТоварыСуммаАкцизаРасширеннаяПодсказка" id="230"/>
+								</InputField>
+								<InputField name="ТоварыСерияНоменклатуры" id="231">
+									<DataPath>Объект.Товары.СерияНоменклатуры</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ТоварыСерияНоменклатурыКонтекстноеМеню" id="232"/>
+									<ExtendedTooltip name="ТоварыСерияНоменклатурыРасширеннаяПодсказка" id="233"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаУслуги" id="234">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Услуги</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаУслугиРасширеннаяПодсказка" id="235"/>
+					<ChildItems>
+						<Table name="Услуги" id="236">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Услуги</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="УслугиКонтекстноеМеню" id="237"/>
+							<AutoCommandBar name="УслугиКоманднаяПанель" id="238"/>
+							<ExtendedTooltip name="УслугиРасширеннаяПодсказка" id="239"/>
+							<SearchStringAddition name="УслугиСтрокаПоиска" id="240">
+								<AdditionSource>
+									<Item>Услуги</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="УслугиСтрокаПоискаКонтекстноеМеню" id="241"/>
+								<ExtendedTooltip name="УслугиСтрокаПоискаРасширеннаяПодсказка" id="242"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="УслугиСостояниеПросмотра" id="243">
+								<AdditionSource>
+									<Item>Услуги</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="УслугиСостояниеПросмотраКонтекстноеМеню" id="244"/>
+								<ExtendedTooltip name="УслугиСостояниеПросмотраРасширеннаяПодсказка" id="245"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="УслугиУправлениеПоиском" id="246">
+								<AdditionSource>
+									<Item>Услуги</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="УслугиУправлениеПоискомКонтекстноеМеню" id="247"/>
+								<ExtendedTooltip name="УслугиУправлениеПоискомРасширеннаяПодсказка" id="248"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="УслугиНомерСтроки" id="249">
+									<DataPath>Объект.Услуги.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиНомерСтрокиКонтекстноеМеню" id="250"/>
+									<ExtendedTooltip name="УслугиНомерСтрокиРасширеннаяПодсказка" id="251"/>
+								</LabelField>
+								<InputField name="УслугиСодержание" id="252">
+									<DataPath>Объект.Услуги.Содержание</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиСодержаниеКонтекстноеМеню" id="253"/>
+									<ExtendedTooltip name="УслугиСодержаниеРасширеннаяПодсказка" id="254"/>
+								</InputField>
+								<InputField name="УслугиКоличество" id="255">
+									<DataPath>Объект.Услуги.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиКоличествоКонтекстноеМеню" id="256"/>
+									<ExtendedTooltip name="УслугиКоличествоРасширеннаяПодсказка" id="257"/>
+								</InputField>
+								<InputField name="УслугиЦена" id="258">
+									<DataPath>Объект.Услуги.Цена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиЦенаКонтекстноеМеню" id="259"/>
+									<ExtendedTooltip name="УслугиЦенаРасширеннаяПодсказка" id="260"/>
+								</InputField>
+								<InputField name="УслугиСумма" id="261">
+									<DataPath>Объект.Услуги.Сумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиСуммаКонтекстноеМеню" id="262"/>
+									<ExtendedTooltip name="УслугиСуммаРасширеннаяПодсказка" id="263"/>
+								</InputField>
+								<InputField name="УслугиСтавкаНДС" id="264">
+									<DataPath>Объект.Услуги.СтавкаНДС</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиСтавкаНДСКонтекстноеМеню" id="265"/>
+									<ExtendedTooltip name="УслугиСтавкаНДСРасширеннаяПодсказка" id="266"/>
+								</InputField>
+								<InputField name="УслугиСуммаНДС" id="267">
+									<DataPath>Объект.Услуги.СуммаНДС</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиСуммаНДСКонтекстноеМеню" id="268"/>
+									<ExtendedTooltip name="УслугиСуммаНДСРасширеннаяПодсказка" id="269"/>
+								</InputField>
+								<InputField name="УслугиНоменклатура" id="270">
+									<DataPath>Объект.Услуги.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиНоменклатураКонтекстноеМеню" id="271"/>
+									<ExtendedTooltip name="УслугиНоменклатураРасширеннаяПодсказка" id="272"/>
+								</InputField>
+								<InputField name="УслугиСчетУчетаНДСПоРеализации" id="273">
+									<DataPath>Объект.Услуги.СчетУчетаНДСПоРеализации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиСчетУчетаНДСПоРеализацииКонтекстноеМеню" id="274"/>
+									<ExtendedTooltip name="УслугиСчетУчетаНДСПоРеализацииРасширеннаяПодсказка" id="275"/>
+								</InputField>
+								<InputField name="УслугиСчетДоходовБУ" id="276">
+									<DataPath>Объект.Услуги.СчетДоходовБУ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиСчетДоходовБУКонтекстноеМеню" id="277"/>
+									<ExtendedTooltip name="УслугиСчетДоходовБУРасширеннаяПодсказка" id="278"/>
+								</InputField>
+								<InputField name="УслугиСчетРасходовБУ" id="279">
+									<DataPath>Объект.Услуги.СчетРасходовБУ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиСчетРасходовБУКонтекстноеМеню" id="280"/>
+									<ExtendedTooltip name="УслугиСчетРасходовБУРасширеннаяПодсказка" id="281"/>
+								</InputField>
+								<InputField name="УслугиСубконто1" id="282">
+									<DataPath>Объект.Услуги.Субконто1</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиСубконто1КонтекстноеМеню" id="283"/>
+									<ExtendedTooltip name="УслугиСубконто1РасширеннаяПодсказка" id="284"/>
+								</InputField>
+								<InputField name="УслугиСубконто3" id="285">
+									<DataPath>Объект.Услуги.Субконто3</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиСубконто3КонтекстноеМеню" id="286"/>
+									<ExtendedTooltip name="УслугиСубконто3РасширеннаяПодсказка" id="287"/>
+								</InputField>
+								<InputField name="УслугиСубконто2" id="288">
+									<DataPath>Объект.Услуги.Субконто2</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиСубконто2КонтекстноеМеню" id="289"/>
+									<ExtendedTooltip name="УслугиСубконто2РасширеннаяПодсказка" id="290"/>
+								</InputField>
+								<InputField name="УслугиСтавкаАкциза" id="291">
+									<DataPath>Объект.Услуги.СтавкаАкциза</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиСтавкаАкцизаКонтекстноеМеню" id="292"/>
+									<ExtendedTooltip name="УслугиСтавкаАкцизаРасширеннаяПодсказка" id="293"/>
+								</InputField>
+								<InputField name="УслугиСуммаАкциза" id="294">
+									<DataPath>Объект.Услуги.СуммаАкциза</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиСуммаАкцизаКонтекстноеМеню" id="295"/>
+									<ExtendedTooltip name="УслугиСуммаАкцизаРасширеннаяПодсказка" id="296"/>
+								</InputField>
+								<InputField name="УслугиСуммаСкидки" id="297">
+									<DataPath>Объект.Услуги.СуммаСкидки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиСуммаСкидкиКонтекстноеМеню" id="298"/>
+									<ExtendedTooltip name="УслугиСуммаСкидкиРасширеннаяПодсказка" id="299"/>
+								</InputField>
+								<InputField name="УслугиПроцентАвтоматическихСкидок" id="300">
+									<DataPath>Объект.Услуги.ПроцентАвтоматическихСкидок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УслугиПроцентАвтоматическихСкидокКонтекстноеМеню" id="301"/>
+									<ExtendedTooltip name="УслугиПроцентАвтоматическихСкидокРасширеннаяПодсказка" id="302"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаАгентскиеУслуги" id="303">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Агентские услуги</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаАгентскиеУслугиРасширеннаяПодсказка" id="304"/>
+					<ChildItems>
+						<Table name="АгентскиеУслуги" id="305">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.АгентскиеУслуги</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="АгентскиеУслугиКонтекстноеМеню" id="306"/>
+							<AutoCommandBar name="АгентскиеУслугиКоманднаяПанель" id="307"/>
+							<ExtendedTooltip name="АгентскиеУслугиРасширеннаяПодсказка" id="308"/>
+							<SearchStringAddition name="АгентскиеУслугиСтрокаПоиска" id="309">
+								<AdditionSource>
+									<Item>АгентскиеУслуги</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="АгентскиеУслугиСтрокаПоискаКонтекстноеМеню" id="310"/>
+								<ExtendedTooltip name="АгентскиеУслугиСтрокаПоискаРасширеннаяПодсказка" id="311"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="АгентскиеУслугиСостояниеПросмотра" id="312">
+								<AdditionSource>
+									<Item>АгентскиеУслуги</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="АгентскиеУслугиСостояниеПросмотраКонтекстноеМеню" id="313"/>
+								<ExtendedTooltip name="АгентскиеУслугиСостояниеПросмотраРасширеннаяПодсказка" id="314"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="АгентскиеУслугиУправлениеПоиском" id="315">
+								<AdditionSource>
+									<Item>АгентскиеУслуги</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="АгентскиеУслугиУправлениеПоискомКонтекстноеМеню" id="316"/>
+								<ExtendedTooltip name="АгентскиеУслугиУправлениеПоискомРасширеннаяПодсказка" id="317"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="АгентскиеУслугиНомерСтроки" id="318">
+									<DataPath>Объект.АгентскиеУслуги.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиНомерСтрокиКонтекстноеМеню" id="319"/>
+									<ExtendedTooltip name="АгентскиеУслугиНомерСтрокиРасширеннаяПодсказка" id="320"/>
+								</LabelField>
+								<InputField name="АгентскиеУслугиСодержание" id="321">
+									<DataPath>Объект.АгентскиеУслуги.Содержание</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиСодержаниеКонтекстноеМеню" id="322"/>
+									<ExtendedTooltip name="АгентскиеУслугиСодержаниеРасширеннаяПодсказка" id="323"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиКоличество" id="324">
+									<DataPath>Объект.АгентскиеУслуги.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиКоличествоКонтекстноеМеню" id="325"/>
+									<ExtendedTooltip name="АгентскиеУслугиКоличествоРасширеннаяПодсказка" id="326"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиЦена" id="327">
+									<DataPath>Объект.АгентскиеУслуги.Цена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиЦенаКонтекстноеМеню" id="328"/>
+									<ExtendedTooltip name="АгентскиеУслугиЦенаРасширеннаяПодсказка" id="329"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиЦенаУЕ" id="330">
+									<DataPath>Объект.АгентскиеУслуги.ЦенаУЕ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиЦенаУЕКонтекстноеМеню" id="331"/>
+									<ExtendedTooltip name="АгентскиеУслугиЦенаУЕРасширеннаяПодсказка" id="332"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиСумма" id="333">
+									<DataPath>Объект.АгентскиеУслуги.Сумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиСуммаКонтекстноеМеню" id="334"/>
+									<ExtendedTooltip name="АгентскиеУслугиСуммаРасширеннаяПодсказка" id="335"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиСтавкаНДС" id="336">
+									<DataPath>Объект.АгентскиеУслуги.СтавкаНДС</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиСтавкаНДСКонтекстноеМеню" id="337"/>
+									<ExtendedTooltip name="АгентскиеУслугиСтавкаНДСРасширеннаяПодсказка" id="338"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиСуммаНДС" id="339">
+									<DataPath>Объект.АгентскиеУслуги.СуммаНДС</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиСуммаНДСКонтекстноеМеню" id="340"/>
+									<ExtendedTooltip name="АгентскиеУслугиСуммаНДСРасширеннаяПодсказка" id="341"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиНоменклатура" id="342">
+									<DataPath>Объект.АгентскиеУслуги.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиНоменклатураКонтекстноеМеню" id="343"/>
+									<ExtendedTooltip name="АгентскиеУслугиНоменклатураРасширеннаяПодсказка" id="344"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиКонтрагент" id="345">
+									<DataPath>Объект.АгентскиеУслуги.Контрагент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиКонтрагентКонтекстноеМеню" id="346"/>
+									<ExtendedTooltip name="АгентскиеУслугиКонтрагентРасширеннаяПодсказка" id="347"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиДоговорКонтрагента" id="348">
+									<DataPath>Объект.АгентскиеУслуги.ДоговорКонтрагента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиДоговорКонтрагентаКонтекстноеМеню" id="349"/>
+									<ExtendedTooltip name="АгентскиеУслугиДоговорКонтрагентаРасширеннаяПодсказка" id="350"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиСчетРасчетов" id="351">
+									<DataPath>Объект.АгентскиеУслуги.СчетРасчетов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиСчетРасчетовКонтекстноеМеню" id="352"/>
+									<ExtendedTooltip name="АгентскиеУслугиСчетРасчетовРасширеннаяПодсказка" id="353"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиСчетАвансов" id="354">
+									<DataPath>Объект.АгентскиеУслуги.СчетАвансов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиСчетАвансовКонтекстноеМеню" id="355"/>
+									<ExtendedTooltip name="АгентскиеУслугиСчетАвансовРасширеннаяПодсказка" id="356"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиСуммаСкидки" id="357">
+									<DataPath>Объект.АгентскиеУслуги.СуммаСкидки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиСуммаСкидкиКонтекстноеМеню" id="358"/>
+									<ExtendedTooltip name="АгентскиеУслугиСуммаСкидкиРасширеннаяПодсказка" id="359"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиПроцентАвтоматическихСкидок" id="360">
+									<DataPath>Объект.АгентскиеУслуги.ПроцентАвтоматическихСкидок</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиПроцентАвтоматическихСкидокКонтекстноеМеню" id="361"/>
+									<ExtendedTooltip name="АгентскиеУслугиПроцентАвтоматическихСкидокРасширеннаяПодсказка" id="362"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиСуммаКомиссии" id="363">
+									<DataPath>Объект.АгентскиеУслуги.СуммаКомиссии</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиСуммаКомиссииКонтекстноеМеню" id="364"/>
+									<ExtendedTooltip name="АгентскиеУслугиСуммаКомиссииРасширеннаяПодсказка" id="365"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиСуммаКомиссииАгента" id="366">
+									<DataPath>Объект.АгентскиеУслуги.СуммаКомиссииАгента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиСуммаКомиссииАгентаКонтекстноеМеню" id="367"/>
+									<ExtendedTooltip name="АгентскиеУслугиСуммаКомиссииАгентаРасширеннаяПодсказка" id="368"/>
+								</InputField>
+								<InputField name="АгентскиеУслугиПроцентКомиссии" id="369">
+									<DataPath>Объект.АгентскиеУслуги.ПроцентКомиссии</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="АгентскиеУслугиПроцентКомиссииКонтекстноеМеню" id="370"/>
+									<ExtendedTooltip name="АгентскиеУслугиПроцентКомиссииРасширеннаяПодсказка" id="371"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаОплата" id="372">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Оплата</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаОплатаРасширеннаяПодсказка" id="373"/>
+					<ChildItems>
+						<Table name="Оплата" id="374">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Оплата</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ОплатаКонтекстноеМеню" id="375"/>
+							<AutoCommandBar name="ОплатаКоманднаяПанель" id="376"/>
+							<ExtendedTooltip name="ОплатаРасширеннаяПодсказка" id="377"/>
+							<SearchStringAddition name="ОплатаСтрокаПоиска" id="378">
+								<AdditionSource>
+									<Item>Оплата</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОплатаСтрокаПоискаКонтекстноеМеню" id="379"/>
+								<ExtendedTooltip name="ОплатаСтрокаПоискаРасширеннаяПодсказка" id="380"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ОплатаСостояниеПросмотра" id="381">
+								<AdditionSource>
+									<Item>Оплата</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОплатаСостояниеПросмотраКонтекстноеМеню" id="382"/>
+								<ExtendedTooltip name="ОплатаСостояниеПросмотраРасширеннаяПодсказка" id="383"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ОплатаУправлениеПоиском" id="384">
+								<AdditionSource>
+									<Item>Оплата</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ОплатаУправлениеПоискомКонтекстноеМеню" id="385"/>
+								<ExtendedTooltip name="ОплатаУправлениеПоискомРасширеннаяПодсказка" id="386"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ОплатаНомерСтроки" id="387">
+									<DataPath>Объект.Оплата.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОплатаНомерСтрокиКонтекстноеМеню" id="388"/>
+									<ExtendedTooltip name="ОплатаНомерСтрокиРасширеннаяПодсказка" id="389"/>
+								</LabelField>
+								<InputField name="ОплатаВидОплаты" id="390">
+									<DataPath>Объект.Оплата.ВидОплаты</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОплатаВидОплатыКонтекстноеМеню" id="391"/>
+									<ExtendedTooltip name="ОплатаВидОплатыРасширеннаяПодсказка" id="392"/>
+								</InputField>
+								<InputField name="ОплатаКонтрагент" id="393">
+									<DataPath>Объект.Оплата.Контрагент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОплатаКонтрагентКонтекстноеМеню" id="394"/>
+									<ExtendedTooltip name="ОплатаКонтрагентРасширеннаяПодсказка" id="395"/>
+								</InputField>
+								<InputField name="ОплатаДоговорКонтрагента" id="396">
+									<DataPath>Объект.Оплата.ДоговорКонтрагента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОплатаДоговорКонтрагентаКонтекстноеМеню" id="397"/>
+									<ExtendedTooltip name="ОплатаДоговорКонтрагентаРасширеннаяПодсказка" id="398"/>
+								</InputField>
+								<InputField name="ОплатаСчетУчетаРасчетов" id="399">
+									<DataPath>Объект.Оплата.СчетУчетаРасчетов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОплатаСчетУчетаРасчетовКонтекстноеМеню" id="400"/>
+									<ExtendedTooltip name="ОплатаСчетУчетаРасчетовРасширеннаяПодсказка" id="401"/>
+								</InputField>
+								<InputField name="ОплатаСуммаОплаты" id="402">
+									<DataPath>Объект.Оплата.СуммаОплаты</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОплатаСуммаОплатыКонтекстноеМеню" id="403"/>
+									<ExtendedTooltip name="ОплатаСуммаОплатыРасширеннаяПодсказка" id="404"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСчета" id="415">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Счета учёта расчётов</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа счета</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ExtendedTooltip name="ГруппаСчетаРасширеннаяПодсказка" id="416"/>
+					<ChildItems>
+						<UsualGroup name="Группа1Столбец1" id="417">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 столбец1</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 столбец1</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1Столбец1РасширеннаяПодсказка" id="418"/>
+							<ChildItems>
+								<InputField name="СчетУчетаРасчетовСКонтрагентом" id="70">
+									<DataPath>Объект.СчетУчетаРасчетовСКонтрагентом</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СчетУчетаРасчетовСКонтрагентомКонтекстноеМеню" id="71"/>
+									<ExtendedTooltip name="СчетУчетаРасчетовСКонтрагентомРасширеннаяПодсказка" id="72"/>
+								</InputField>
+								<InputField name="СчетУчетаРасчетовПоАвансам" id="67">
+									<DataPath>Объект.СчетУчетаРасчетовПоАвансам</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СчетУчетаРасчетовПоАвансамКонтекстноеМеню" id="68"/>
+									<ExtendedTooltip name="СчетУчетаРасчетовПоАвансамРасширеннаяПодсказка" id="69"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа1Столбец2" id="419">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 столбец2</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 столбец2</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1Столбец2РасширеннаяПодсказка" id="420"/>
+							<ChildItems>
+								<InputField name="СубконтоДт1" id="94">
+									<DataPath>Объект.СубконтоДт1</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СубконтоДт1КонтекстноеМеню" id="95"/>
+									<ExtendedTooltip name="СубконтоДт1РасширеннаяПодсказка" id="96"/>
+								</InputField>
+								<InputField name="СубконтоДт2" id="97">
+									<DataPath>Объект.СубконтоДт2</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СубконтоДт2КонтекстноеМеню" id="98"/>
+									<ExtendedTooltip name="СубконтоДт2РасширеннаяПодсказка" id="99"/>
+								</InputField>
+								<InputField name="СубконтоДт3" id="100">
+									<DataPath>Объект.СубконтоДт3</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СубконтоДт3КонтекстноеМеню" id="101"/>
+									<ExtendedTooltip name="СубконтоДт3РасширеннаяПодсказка" id="102"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаДополнительно" id="421">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительно</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дополнительно</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ExtendedTooltip name="ГруппаДополнительноРасширеннаяПодсказка" id="422"/>
+					<ChildItems>
+						<UsualGroup name="Группа1Столбец3" id="423">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 столбец3</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 столбец3</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1Столбец3РасширеннаяПодсказка" id="424"/>
+							<ChildItems>
+								<InputField name="Грузополучатель" id="16">
+									<DataPath>Объект.Грузополучатель</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ГрузополучательКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="ГрузополучательРасширеннаяПодсказка" id="18"/>
+								</InputField>
+								<InputField name="Ответственный" id="37">
+									<DataPath>Объект.Ответственный</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОтветственныйКонтекстноеМеню" id="38"/>
+									<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="39"/>
+								</InputField>
+								<InputField name="ПодразделениеОрганизации" id="79">
+									<DataPath>Объект.ПодразделениеОрганизации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПодразделениеОрганизацииКонтекстноеМеню" id="80"/>
+									<ExtendedTooltip name="ПодразделениеОрганизацииРасширеннаяПодсказка" id="81"/>
+								</InputField>
+								<InputField name="Проект" id="82">
+									<DataPath>Объект.Проект</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПроектКонтекстноеМеню" id="83"/>
+									<ExtendedTooltip name="ПроектРасширеннаяПодсказка" id="84"/>
+								</InputField>
+								<InputField name="Сделка" id="46">
+									<DataPath>Объект.Сделка</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СделкаКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="СделкаРасширеннаяПодсказка" id="48"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа2Столбец3" id="425">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа2 столбец3</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа2 столбец3</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа2Столбец3РасширеннаяПодсказка" id="426"/>
+							<ChildItems>
+								<InputField name="КонтрагентКомиссии" id="109">
+									<DataPath>Объект.КонтрагентКомиссии</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КонтрагентКомиссииКонтекстноеМеню" id="110"/>
+									<ExtendedTooltip name="КонтрагентКомиссииРасширеннаяПодсказка" id="111"/>
+								</InputField>
+								<InputField name="ДоговорКомиссии" id="112">
+									<DataPath>Объект.ДоговорКомиссии</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДоговорКомиссииКонтекстноеМеню" id="113"/>
+									<ExtendedTooltip name="ДоговорКомиссииРасширеннаяПодсказка" id="114"/>
+								</InputField>
+								<InputField name="СчетУчетаКомиссииДт" id="115">
+									<DataPath>Объект.СчетУчетаКомиссииДт</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СчетУчетаКомиссииДтКонтекстноеМеню" id="116"/>
+									<ExtendedTooltip name="СчетУчетаКомиссииДтРасширеннаяПодсказка" id="117"/>
+								</InputField>
+								<InputField name="СчетУчетаКомиссииКт" id="118">
+									<DataPath>Объект.СчетУчетаКомиссииКт</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СчетУчетаКомиссииКтКонтекстноеМеню" id="119"/>
+									<ExtendedTooltip name="СчетУчетаКомиссииКтРасширеннаяПодсказка" id="120"/>
+								</InputField>
+								<InputField name="СубконтоКомиссии" id="121">
+									<DataPath>Объект.СубконтоКомиссии</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СубконтоКомиссииКонтекстноеМеню" id="122"/>
+									<ExtendedTooltip name="СубконтоКомиссииРасширеннаяПодсказка" id="123"/>
+								</InputField>
+								<InputField name="СчетУчетаКомиссииАгента" id="130">
+									<DataPath>Объект.СчетУчетаКомиссииАгента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СчетУчетаКомиссииАгентаКонтекстноеМеню" id="131"/>
+									<ExtendedTooltip name="СчетУчетаКомиссииАгентаРасширеннаяПодсказка" id="132"/>
+								</InputField>
+								<InputField name="СубконтоКомиссииАгента" id="133">
+									<DataPath>Объект.СубконтоКомиссииАгента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СубконтоКомиссииАгентаКонтекстноеМеню" id="134"/>
+									<ExtendedTooltip name="СубконтоКомиссииАгентаРасширеннаяПодсказка" id="135"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<InputField name="СуммаСкидкиОбщая" id="106">
+			<DataPath>Объект.СуммаСкидкиОбщая</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="СуммаСкидкиОбщаяКонтекстноеМеню" id="107"/>
+			<ExtendedTooltip name="СуммаСкидкиОбщаяРасширеннаяПодсказка" id="108"/>
+		</InputField>
+		<InputField name="ПроцентСкидки" id="103">
+			<DataPath>Объект.ПроцентСкидки</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПроцентСкидкиКонтекстноеМеню" id="104"/>
+			<ExtendedTooltip name="ПроцентСкидкиРасширеннаяПодсказка" id="105"/>
+		</InputField>
+		<InputField name="Комментарий" id="22">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="24"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.РеализацияТоваровУслугАвиа</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

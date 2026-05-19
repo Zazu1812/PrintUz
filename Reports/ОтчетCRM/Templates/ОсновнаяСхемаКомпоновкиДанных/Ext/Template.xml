@@ -1,0 +1,1293 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоДней</dataPath>
+			<field>КоличествоДней</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дней</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПоследнийДокумент</dataPath>
+			<field>ПоследнийДокумент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Последний документ</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Контрагент</dataPath>
+			<field>Контрагент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контрагент</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Агент</dataPath>
+			<field>Агент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Представитель</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КонтактноеЛицо</dataPath>
+			<field>КонтактноеЛицо</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Контактное лицо</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОсновнойМенеджер</dataPath>
+			<field>ОсновнойМенеджер</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Менеджер</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Адрес</dataPath>
+			<field>Адрес</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Email</dataPath>
+			<field>Email</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Email</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Телефон</dataPath>
+			<field>Телефон</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Телефон</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Дата</dataPath>
+			<field>Дата</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ТипСобытия</dataPath>
+			<field>ТипСобытия</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тип события</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидСобытия</dataPath>
+			<field>ВидСобытия</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид события</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПотенциальныйКлиент</dataPath>
+			<field>ПотенциальныйКлиент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Потенциальный клиент</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоДнейРеализации</dataPath>
+			<field>КоличествоДнейРеализации</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дней реализ.</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаРеализации</dataPath>
+			<field>ДатаРеализации</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дата реализации</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>РегулярностьЗакупок</dataPath>
+			<field>РегулярностьЗакупок</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Регул-ть закупок</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Организация</dataPath>
+			<field>Организация</field>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	Контрагенты.Ссылка КАК Ссылка
+ПОМЕСТИТЬ ВТ_ВсеКонтрагенты
+ИЗ
+	Справочник.Контрагенты КАК Контрагенты
+ГДЕ
+	НЕ Контрагенты.ЭтоГруппа
+	И НЕ Контрагенты.ОтказалсяОтСотрудничества
+{ГДЕ
+	Контрагенты.Ссылка.* КАК Контрагент}
+
+ИНДЕКСИРОВАТЬ ПО
+	Ссылка
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	МАКСИМУМ(ЗаказПокупателя.Дата) КАК Дата,
+	ВТ_ВсеКонтрагенты.Ссылка КАК Ссылка,
+	ЗаказПокупателя.Организация КАК Организация
+ПОМЕСТИТЬ ВТ
+ИЗ
+	ВТ_ВсеКонтрагенты КАК ВТ_ВсеКонтрагенты
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ЗаказПокупателя КАК ЗаказПокупателя
+		ПО ВТ_ВсеКонтрагенты.Ссылка = ЗаказПокупателя.Контрагент
+			И (ЗаказПокупателя.Проведен)
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ВсеКонтрагенты.Ссылка,
+	ЗаказПокупателя.Организация
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	МАКСИМУМ(РеализацияТоваровУслуг.Дата),
+	ВТ_ВсеКонтрагенты.Ссылка,
+	РеализацияТоваровУслуг.Организация
+ИЗ
+	ВТ_ВсеКонтрагенты КАК ВТ_ВсеКонтрагенты
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.РеализацияТоваровУслуг КАК РеализацияТоваровУслуг
+		ПО ВТ_ВсеКонтрагенты.Ссылка = РеализацияТоваровУслуг.Контрагент
+			И (РеализацияТоваровУслуг.Проведен)
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ВсеКонтрагенты.Ссылка,
+	РеализацияТоваровУслуг.Организация
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	МАКСИМУМ(Событие.Дата),
+	ВТ_ВсеКонтрагенты.Ссылка,
+	Событие.Организация
+ИЗ
+	ВТ_ВсеКонтрагенты КАК ВТ_ВсеКонтрагенты
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.Событие КАК Событие
+		ПО (ВТ_ВсеКонтрагенты.Ссылка = Событие.Контрагент
+				ИЛИ ВТ_ВсеКонтрагенты.Ссылка = Событие.ПотенциальныйКлиент.Контрагент)
+			И (Событие.Проведен)
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ВсеКонтрагенты.Ссылка,
+	Событие.Организация
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	МАКСИМУМ(КоммерческоеПредложение.Дата),
+	ВТ_ВсеКонтрагенты.Ссылка,
+	КоммерческоеПредложение.Организация
+ИЗ
+	ВТ_ВсеКонтрагенты КАК ВТ_ВсеКонтрагенты
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.КоммерческоеПредложение КАК КоммерческоеПредложение
+		ПО ВТ_ВсеКонтрагенты.Ссылка = КоммерческоеПредложение.Контрагент
+			И (КоммерческоеПредложение.Проведен)
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ВсеКонтрагенты.Ссылка,
+	КоммерческоеПредложение.Организация
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	МАКСИМУМ(ОтчетОРозничныхПродажах.Дата),
+	ВТ_ВсеКонтрагенты.Ссылка,
+	ОтчетОРозничныхПродажах.Организация
+ИЗ
+	ВТ_ВсеКонтрагенты КАК ВТ_ВсеКонтрагенты
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ОтчетОРозничныхПродажах КАК ОтчетОРозничныхПродажах
+		ПО ВТ_ВсеКонтрагенты.Ссылка = ОтчетОРозничныхПродажах.Контрагент
+			И (ОтчетОРозничныхПродажах.Проведен)
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ВсеКонтрагенты.Ссылка,
+	ОтчетОРозничныхПродажах.Организация
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	МАКСИМУМ(ЗаявкаНаПроизводство_ПР.Дата),
+	ВТ_ВсеКонтрагенты.Ссылка,
+	ЗаявкаНаПроизводство_ПР.Организация
+ИЗ
+	ВТ_ВсеКонтрагенты КАК ВТ_ВсеКонтрагенты
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ЗаявкаНаПроизводство_ПР КАК ЗаявкаНаПроизводство_ПР
+		ПО ВТ_ВсеКонтрагенты.Ссылка = ЗаявкаНаПроизводство_ПР.Контрагент
+			И (ЗаявкаНаПроизводство_ПР.Проведен)
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ВсеКонтрагенты.Ссылка,
+	ЗаявкаНаПроизводство_ПР.Организация
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	МАКСИМУМ(ЗаявкаНаПроизводство.Дата),
+	ВТ_ВсеКонтрагенты.Ссылка,
+	ЗаявкаНаПроизводство.Организация
+ИЗ
+	ВТ_ВсеКонтрагенты КАК ВТ_ВсеКонтрагенты
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ЗаявкаНаПроизводство КАК ЗаявкаНаПроизводство
+		ПО ВТ_ВсеКонтрагенты.Ссылка = ЗаявкаНаПроизводство.Контрагент
+			И (ЗаявкаНаПроизводство.Проведен)
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ВсеКонтрагенты.Ссылка,
+	ЗаявкаНаПроизводство.Организация
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	МАКСИМУМ(ЗаявкаЦифровая_ПР.Дата),
+	ВТ_ВсеКонтрагенты.Ссылка,
+	ЗаявкаЦифровая_ПР.Организация
+ИЗ
+	ВТ_ВсеКонтрагенты КАК ВТ_ВсеКонтрагенты
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ЗаявкаЦифровая_ПР КАК ЗаявкаЦифровая_ПР
+		ПО ВТ_ВсеКонтрагенты.Ссылка = ЗаявкаЦифровая_ПР.Контрагент
+			И (ЗаявкаЦифровая_ПР.Проведен)
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ВсеКонтрагенты.Ссылка,
+	ЗаявкаЦифровая_ПР.Организация
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	МАКСИМУМ(ВТ.Дата) КАК Дата,
+	ВТ.Ссылка КАК Ссылка,
+	ВТ.Организация КАК Организация
+ПОМЕСТИТЬ ВТ2
+ИЗ
+	ВТ КАК ВТ
+
+СГРУППИРОВАТЬ ПО
+	ВТ.Ссылка,
+	ВТ.Организация
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	МАКСИМУМ(ВТ2.Дата) КАК Дата,
+	ВТ2.Ссылка КАК Ссылка,
+	ЕСТЬNULL(ЗаказПокупателя.Ссылка, ЕСТЬNULL(РеализацияТоваровУслуг.Ссылка, ЕСТЬNULL(Событие.Ссылка, ЕСТЬNULL(КоммерческоеПредложение.Ссылка, ЕСТЬNULL(ОтчетОРозничныхПродажах.Ссылка, ЕСТЬNULL(ЗаявкаНаПроизводство_ПР.Ссылка, ЕСТЬNULL(ЗаявкаНаПроизводство.Ссылка, ЗаявкаЦифровая_ПР.Ссылка))))))) КАК ПоследнийДокумент,
+	ВТ2.Организация КАК Организация
+ПОМЕСТИТЬ ВТ_ПоследнееДействие
+ИЗ
+	ВТ2 КАК ВТ2
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ЗаказПокупателя КАК ЗаказПокупателя
+		ПО ВТ2.Дата = ЗаказПокупателя.Дата
+			И ВТ2.Ссылка = ЗаказПокупателя.Контрагент
+			И ВТ2.Организация = ЗаказПокупателя.Организация
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.РеализацияТоваровУслуг КАК РеализацияТоваровУслуг
+		ПО ВТ2.Дата = РеализацияТоваровУслуг.Дата
+			И ВТ2.Ссылка = РеализацияТоваровУслуг.Контрагент
+			И ВТ2.Организация = РеализацияТоваровУслуг.Организация
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.Событие КАК Событие
+		ПО ВТ2.Дата = Событие.Дата
+			И (ВТ2.Ссылка = Событие.Контрагент
+				ИЛИ ВТ2.Ссылка = Событие.ПотенциальныйКлиент.Контрагент)
+			И ВТ2.Организация = Событие.Организация
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.КоммерческоеПредложение КАК КоммерческоеПредложение
+		ПО ВТ2.Дата = КоммерческоеПредложение.Дата
+			И ВТ2.Ссылка = КоммерческоеПредложение.Контрагент
+			И ВТ2.Организация = КоммерческоеПредложение.Организация
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ОтчетОРозничныхПродажах КАК ОтчетОРозничныхПродажах
+		ПО ВТ2.Дата = ОтчетОРозничныхПродажах.Дата
+			И ВТ2.Ссылка = ОтчетОРозничныхПродажах.Контрагент
+			И ВТ2.Организация = ОтчетОРозничныхПродажах.Организация
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ЗаявкаНаПроизводство_ПР КАК ЗаявкаНаПроизводство_ПР
+		ПО ВТ2.Дата = ЗаявкаНаПроизводство_ПР.Дата
+			И ВТ2.Ссылка = ЗаявкаНаПроизводство_ПР.Контрагент
+			И ВТ2.Организация = ЗаявкаНаПроизводство_ПР.Организация
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ЗаявкаНаПроизводство КАК ЗаявкаНаПроизводство
+		ПО ВТ2.Дата = ЗаявкаНаПроизводство.Дата
+			И ВТ2.Ссылка = ЗаявкаНаПроизводство.Контрагент
+			И ВТ2.Организация = ЗаявкаНаПроизводство.Организация
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ЗаявкаЦифровая_ПР КАК ЗаявкаЦифровая_ПР
+		ПО ВТ2.Дата = ЗаявкаЦифровая_ПР.Дата
+			И ВТ2.Ссылка = ЗаявкаЦифровая_ПР.Контрагент
+			И ВТ2.Организация = ЗаявкаЦифровая_ПР.Организация
+
+СГРУППИРОВАТЬ ПО
+	ВТ2.Ссылка,
+	ВТ2.Организация,
+	ЕСТЬNULL(ЗаказПокупателя.Ссылка, ЕСТЬNULL(РеализацияТоваровУслуг.Ссылка, ЕСТЬNULL(Событие.Ссылка, ЕСТЬNULL(КоммерческоеПредложение.Ссылка, ЕСТЬNULL(ОтчетОРозничныхПродажах.Ссылка, ЕСТЬNULL(ЗаявкаНаПроизводство_ПР.Ссылка, ЕСТЬNULL(ЗаявкаНаПроизводство.Ссылка, ЗаявкаЦифровая_ПР.Ссылка)))))))
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	МАКСИМУМ(КонтактнаяИнформацияEmail.Представление) КАК Email,
+	МАКСИМУМ(КонтактнаяИнформацияАдрес.Представление) КАК Адрес,
+	МАКСИМУМ(КонтактнаяИнформацияТелефон.Представление) КАК Телефон,
+	ВТ_ВсеКонтрагенты.Ссылка.ОсновноеКонтактноеЛицо КАК КонтактноеЛицо,
+	ВТ_ВсеКонтрагенты.Ссылка КАК Контрагент,
+	ВТ_ВсеКонтрагенты.Ссылка.ОсновнойМенеджерПокупателя КАК ОсновнойМенеджер,
+	ВТ_ВсеКонтрагенты.Ссылка.Агент КАК Агент,
+	МАКСИМУМ(ВТ_ПоследнееДействие.Дата) КАК Дата,
+	МАКСИМУМ(ВТ_ПоследнееДействие.ПоследнийДокумент) КАК ПоследнийДокумент,
+	МАКСИМУМ(РАЗНОСТЬДАТ(ВТ_ПоследнееДействие.Дата, &amp;ТекущаяДата, ДЕНЬ)) КАК КоличествоДней,
+	ПРЕДСТАВЛЕНИЕ(ВЫРАЗИТЬ(ВТ_ПоследнееДействие.ПоследнийДокумент КАК Документ.Событие).ВидСобытия) КАК ВидСобытия,
+	ПРЕДСТАВЛЕНИЕ(ВЫРАЗИТЬ(ВТ_ПоследнееДействие.ПоследнийДокумент КАК Документ.Событие).ТипСобытия) КАК ТипСобытия,
+	МАКСИМУМ(РАЗНОСТЬДАТ(ВложенныйРеализация.ДатаРеализации, &amp;ТекущаяДата, ДЕНЬ)) КАК КоличествоДнейРеализации,
+	МАКСИМУМ(ВТ_ВсеКонтрагенты.Ссылка.РегулярностьЗакупок) КАК РегулярностьЗакупок,
+	ВТ_ПоследнееДействие.Организация КАК Организация
+ИЗ
+	ВТ_ВсеКонтрагенты КАК ВТ_ВсеКонтрагенты
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.КонтактнаяИнформация КАК КонтактнаяИнформацияАдрес
+		ПО ВТ_ВсеКонтрагенты.Ссылка = КонтактнаяИнформацияАдрес.Объект
+			И (КонтактнаяИнформацияАдрес.Вид = ЗНАЧЕНИЕ(Справочник.ВидыКонтактнойИнформации.ЮрАдресКонтрагента))
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.КонтактнаяИнформация КАК КонтактнаяИнформацияТелефон
+		ПО ВТ_ВсеКонтрагенты.Ссылка = КонтактнаяИнформацияТелефон.Объект
+			И (КонтактнаяИнформацияТелефон.Вид = ЗНАЧЕНИЕ(Справочник.ВидыКонтактнойИнформации.ТелефонКонтрагента))
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.КонтактнаяИнформация КАК КонтактнаяИнформацияEmail
+		ПО ВТ_ВсеКонтрагенты.Ссылка = КонтактнаяИнформацияEmail.Объект
+			И (КонтактнаяИнформацияEmail.Вид = ЗНАЧЕНИЕ(Справочник.ВидыКонтактнойИнформации.EmailКонтрагента))
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_ПоследнееДействие КАК ВТ_ПоследнееДействие
+		ПО ВТ_ВсеКонтрагенты.Ссылка = ВТ_ПоследнееДействие.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			МАКСИМУМ(ВложенныйЗапрос.ДатаРеализации) КАК ДатаРеализации,
+			ВложенныйЗапрос.Контрагент КАК Контрагент,
+			ВложенныйЗапрос.Организация КАК Организация
+		ИЗ
+			(ВЫБРАТЬ
+				МАКСИМУМ(ОтчетОРозничныхПродажах.Дата) КАК ДатаРеализации,
+				ОтчетОРозничныхПродажах.Контрагент КАК Контрагент,
+				ВТ.Организация КАК Организация
+			ИЗ
+				ВТ КАК ВТ
+					ВНУТРЕННЕЕ СОЕДИНЕНИЕ Документ.ОтчетОРозничныхПродажах КАК ОтчетОРозничныхПродажах
+					ПО ВТ.Дата = ОтчетОРозничныхПродажах.Дата
+						И ВТ.Ссылка = ОтчетОРозничныхПродажах.Контрагент
+						И ВТ.Организация = ОтчетОРозничныхПродажах.Организация
+			
+			СГРУППИРОВАТЬ ПО
+				ОтчетОРозничныхПродажах.Контрагент,
+				ВТ.Организация
+			
+			ОБЪЕДИНИТЬ ВСЕ
+			
+			ВЫБРАТЬ
+				МАКСИМУМ(РеализацияТоваровУслуг.Дата),
+				РеализацияТоваровУслуг.Контрагент,
+				ВТ.Организация
+			ИЗ
+				ВТ КАК ВТ
+					ВНУТРЕННЕЕ СОЕДИНЕНИЕ Документ.РеализацияТоваровУслуг КАК РеализацияТоваровУслуг
+					ПО ВТ.Дата = РеализацияТоваровУслуг.Дата
+						И ВТ.Ссылка = РеализацияТоваровУслуг.Контрагент
+						И ВТ.Организация = РеализацияТоваровУслуг.Организация
+			
+			СГРУППИРОВАТЬ ПО
+				РеализацияТоваровУслуг.Контрагент,
+				ВТ.Организация) КАК ВложенныйЗапрос
+		
+		СГРУППИРОВАТЬ ПО
+			ВложенныйЗапрос.Контрагент,
+			ВложенныйЗапрос.Организация) КАК ВложенныйРеализация
+		ПО ВТ_ВсеКонтрагенты.Ссылка = ВложенныйРеализация.Контрагент
+			И (ВложенныйРеализация.Организация = ВТ_ПоследнееДействие.Организация)
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ВсеКонтрагенты.Ссылка,
+	ВТ_ПоследнееДействие.Организация,
+	ВТ_ВсеКонтрагенты.Ссылка.Агент,
+	ВТ_ВсеКонтрагенты.Ссылка.ОсновнойМенеджерПокупателя,
+	ВТ_ВсеКонтрагенты.Ссылка.ОсновноеКонтактноеЛицо,
+	ПРЕДСТАВЛЕНИЕ(ВЫРАЗИТЬ(ВТ_ПоследнееДействие.ПоследнийДокумент КАК Документ.Событие).ВидСобытия),
+	ПРЕДСТАВЛЕНИЕ(ВЫРАЗИТЬ(ВТ_ПоследнееДействие.ПоследнийДокумент КАК Документ.Событие).ТипСобытия)
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	Событие.АдресЭлектроннойПочты,
+	ВложенныйЗапрос.ПотенциальныйКлиент.Регион.Представление,
+	ВложенныйЗапрос.ПотенциальныйКлиент.Телефон,
+	ВложенныйЗапрос.ПотенциальныйКлиент.КонтактноеЛицо,
+	ВложенныйЗапрос.ПотенциальныйКлиент,
+	Событие.Ответственный,
+	Событие.Ответственный,
+	ВложенныйЗапрос.Дата,
+	Событие.Ссылка,
+	РАЗНОСТЬДАТ(ВложенныйЗапрос.Дата, &amp;ТекущаяДата, ДЕНЬ),
+	ПРЕДСТАВЛЕНИЕ(Событие.ВидСобытия),
+	ПРЕДСТАВЛЕНИЕ(Событие.ТипСобытия),
+	NULL,
+	NULL,
+	Событие.Организация
+ИЗ
+	(ВЫБРАТЬ
+		Событие.ПотенциальныйКлиент.ГоловнойКонтрагент КАК ПотенциальныйКлиент,
+		МАКСИМУМ(Событие.Дата) КАК Дата,
+		Событие.Организация КАК Организация
+	ИЗ
+		Документ.Событие КАК Событие
+	ГДЕ
+		Событие.Проведен
+		И Событие.Контрагент = ЗНАЧЕНИЕ(Справочник.Контрагенты.ПустаяСсылка)
+		И Событие.ПотенциальныйКлиент.Контрагент = ЗНАЧЕНИЕ(Справочник.Контрагенты.ПустаяСсылка)
+		И Событие.ПотенциальныйКлиент &lt;&gt; ЗНАЧЕНИЕ(Справочник.ПотенциальныеКлиенты.ПустаяСсылка)
+	
+	СГРУППИРОВАТЬ ПО
+		Событие.ПотенциальныйКлиент.ГоловнойКонтрагент,
+		Событие.Организация) КАК ВложенныйЗапрос
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ Документ.Событие КАК Событие
+		ПО ВложенныйЗапрос.Дата = Событие.Дата
+			И ВложенныйЗапрос.Организация = Событие.Организация
+			И ВложенныйЗапрос.ПотенциальныйКлиент = Событие.ПотенциальныйКлиент</query>
+	</dataSet>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных2</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Подразделение</dataPath>
+			<field>Подразделение</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Партнер</dataPath>
+			<field>Партнер</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Агент</dataPath>
+			<field>Агент</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Агент</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Номенклатура</dataPath>
+			<field>Номенклатура</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ТорговаяТочка</dataPath>
+			<field>ТорговаяТочка</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СерияНоменклатуры</dataPath>
+			<field>СерияНоменклатуры</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Организация</dataPath>
+			<field>Организация</field>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Контрагент</dataPath>
+			<field>Контрагент</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Проект</dataPath>
+			<field>Проект</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Ликвидность</dataPath>
+			<field>Ликвидность</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДоговорКонтрагента</dataPath>
+			<field>ДоговорКонтрагента</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДокументПродажи</dataPath>
+			<field>ДокументПродажи</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ЗаказПокупателя</dataPath>
+			<field>ЗаказПокупателя</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоКлиентов</dataPath>
+			<field>КоличествоКлиентов</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество клиентов</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СуммаРеализаций</dataPath>
+			<field>СуммаРеализаций</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сумма реализаций</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СреднийЧек</dataPath>
+			<field>СреднийЧек</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Средний чек</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЧДЦ=</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КоличествоРеализацийОдногоКлиента</dataPath>
+			<field>КоличествоРеализацийОдногоКлиента</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Количество реализаций одного клиента</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+			<appearance>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>Формат</dcscor:parameter>
+					<dcscor:value xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЧДЦ=2</v8:content>
+						</v8:item>
+					</dcscor:value>
+				</dcscor:item>
+			</appearance>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОсновнойМенеджер</dataPath>
+			<field>ОсновнойМенеджер</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основной менеджер</v8:content>
+				</v8:item>
+			</title>
+			<role>
+				<dcscom:dimension>true</dcscom:dimension>
+			</role>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	КОЛИЧЕСТВО(РАЗЛИЧНЫЕ ПродажиОбороты.Контрагент) КАК КоличествоКлиентов,
+	"Количество клиентов" КАК Показатель,
+	ПродажиОбороты.Подразделение КАК Подразделение,
+	ПродажиОбороты.Номенклатура КАК Номенклатура,
+	NULL КАК КоличествоРеализаций,
+	NULL КАК СуммаРеализаций,
+	NULL КАК КоличествоПозиций,
+	NULL КАК КоличествоТоваров,
+	ПродажиОбороты.Контрагент.Агент КАК Агент,
+	ПродажиОбороты.Контрагент.ОсновнойМенеджерПокупателя КАК ОсновнойМенеджер,
+	ПродажиОбороты.Организация КАК Организация
+ПОМЕСТИТЬ ВТ_ОбщийЗапрос
+ИЗ
+	РегистрНакопления.Продажи.Обороты(&amp;НачалоПериода, &amp;КонецПериода, , Контрагент &lt;&gt; ЗНАЧЕНИЕ(Справочник.Контрагенты.ПустаяСсылка)) КАК ПродажиОбороты
+
+СГРУППИРОВАТЬ ПО
+	ПродажиОбороты.Подразделение,
+	ПродажиОбороты.Номенклатура,
+	ПродажиОбороты.Контрагент.Агент,
+	ПродажиОбороты.Контрагент.ОсновнойМенеджерПокупателя,
+	ПродажиОбороты.Организация
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	NULL,
+	"Количество реализаций",
+	ПродажиОбороты.Подразделение,
+	ПродажиОбороты.Номенклатура,
+	КОЛИЧЕСТВО(РАЗЛИЧНЫЕ ПродажиОбороты.ДокументПродажи),
+	NULL,
+	NULL,
+	NULL,
+	ПродажиОбороты.Контрагент.Агент,
+	ПродажиОбороты.Контрагент.ОсновнойМенеджерПокупателя,
+	ПродажиОбороты.Организация
+ИЗ
+	РегистрНакопления.Продажи.Обороты(
+			&amp;НачалоПериода,
+			&amp;КонецПериода,
+			,
+			Контрагент &lt;&gt; ЗНАЧЕНИЕ(Справочник.Контрагенты.ПустаяСсылка)
+				И НЕ ДокументПродажи ССЫЛКА Документ.ВозвратТоваровОтПокупателя) КАК ПродажиОбороты
+
+СГРУППИРОВАТЬ ПО
+	ПродажиОбороты.Подразделение,
+	ПродажиОбороты.Номенклатура,
+	ПродажиОбороты.Контрагент.Агент,
+	ПродажиОбороты.Контрагент.ОсновнойМенеджерПокупателя,
+	ПродажиОбороты.Организация
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	NULL,
+	"Сумма реализаций",
+	ПродажиОбороты.Подразделение,
+	ПродажиОбороты.Номенклатура,
+	NULL,
+	СУММА(ЕСТЬNULL(ПродажиОбороты.СуммаОборот, 0)),
+	NULL,
+	NULL,
+	ПродажиОбороты.Контрагент.Агент,
+	ПродажиОбороты.Контрагент.ОсновнойМенеджерПокупателя,
+	ПродажиОбороты.Организация
+ИЗ
+	РегистрНакопления.Продажи.Обороты(&amp;НачалоПериода, &amp;КонецПериода, , ) КАК ПродажиОбороты
+
+СГРУППИРОВАТЬ ПО
+	ПродажиОбороты.Подразделение,
+	ПродажиОбороты.Номенклатура,
+	ПродажиОбороты.Контрагент.Агент,
+	ПродажиОбороты.Контрагент.ОсновнойМенеджерПокупателя,
+	ПродажиОбороты.Организация
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	NULL,
+	"Количество позиций",
+	ПродажиОбороты.Подразделение,
+	NULL,
+	NULL,
+	NULL,
+	КОЛИЧЕСТВО(ПродажиОбороты.Номенклатура),
+	NULL,
+	ПродажиОбороты.Контрагент.Агент,
+	ПродажиОбороты.Контрагент.ОсновнойМенеджерПокупателя,
+	ПродажиОбороты.Организация
+ИЗ
+	РегистрНакопления.Продажи.Обороты(
+			&amp;НачалоПериода,
+			&amp;КонецПериода,
+			Запись,
+			НЕ ДокументПродажи ССЫЛКА Документ.ВозвратТоваровОтПокупателя
+				И НЕ Номенклатура.Услуга) КАК ПродажиОбороты
+
+СГРУППИРОВАТЬ ПО
+	ПродажиОбороты.Подразделение,
+	ПродажиОбороты.Контрагент.Агент,
+	ПродажиОбороты.Контрагент.ОсновнойМенеджерПокупателя,
+	ПродажиОбороты.Организация
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	NULL,
+	"Количество товаров",
+	ПродажиОбороты.Подразделение,
+	ПродажиОбороты.Номенклатура,
+	NULL,
+	NULL,
+	NULL,
+	СУММА(ЕСТЬNULL(ПродажиОбороты.КоличествоОборот, 0)),
+	ПродажиОбороты.Контрагент.Агент,
+	ПродажиОбороты.Контрагент.ОсновнойМенеджерПокупателя,
+	ПродажиОбороты.Организация
+ИЗ
+	РегистрНакопления.Продажи.Обороты(&amp;НачалоПериода, &amp;КонецПериода, , ) КАК ПродажиОбороты
+
+СГРУППИРОВАТЬ ПО
+	ПродажиОбороты.Подразделение,
+	ПродажиОбороты.Номенклатура,
+	ПродажиОбороты.Контрагент.Агент,
+	ПродажиОбороты.Контрагент.ОсновнойМенеджерПокупателя,
+	ПродажиОбороты.Организация
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	ВТ_ОбщийЗапрос.Показатель КАК Показатель,
+	СУММА(ЕСТЬNULL(ВТ_ОбщийЗапрос.КоличествоКлиентов, 0)) КАК КоличествоКлиентов,
+	СУММА(ЕСТЬNULL(ВТ_ОбщийЗапрос.СуммаРеализаций, 0)) КАК СуммаРеализаций,
+	СУММА(ЕСТЬNULL(ВТ_ОбщийЗапрос.КоличествоПозиций, 0)) КАК КоличествоПозиций,
+	СУММА(ЕСТЬNULL(ВТ_ОбщийЗапрос.КоличествоРеализаций, 0)) КАК КоличествоРеализаций,
+	СУММА(ЕСТЬNULL(ВТ_ОбщийЗапрос.КоличествоТоваров, 0)) КАК КоличествоТоваров,
+	ВТ_ОбщийЗапрос.Агент КАК Агент,
+	ВТ_ОбщийЗапрос.ОсновнойМенеджер КАК ОсновнойМенеджер,
+	ВТ_ОбщийЗапрос.Организация КАК Организация
+ПОМЕСТИТЬ ВТ_Итоговый
+ИЗ
+	ВТ_ОбщийЗапрос КАК ВТ_ОбщийЗапрос
+
+СГРУППИРОВАТЬ ПО
+	ВТ_ОбщийЗапрос.Показатель,
+	ВТ_ОбщийЗапрос.Агент,
+	ВТ_ОбщийЗапрос.ОсновнойМенеджер,
+	ВТ_ОбщийЗапрос.Организация
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	ВТ_Итоговый.КоличествоКлиентов КАК КоличествоКлиентов,
+	ВТ_Итоговый.СуммаРеализаций КАК СуммаРеализаций,
+	NULL КАК СреднийЧек,
+	NULL КАК КоличествоРеализацийОдногоКлиента,
+	ВТ_Итоговый.Агент КАК Агент,
+	ВТ_Итоговый.ОсновнойМенеджер КАК ОсновнойМенеджер,
+	ВТ_Итоговый.Организация КАК Организация
+ПОМЕСТИТЬ ВТ_Результат
+ИЗ
+	ВТ_Итоговый КАК ВТ_Итоговый
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	NULL,
+	NULL,
+	ВЫБОР
+		КОГДА ВТ_Итоговый.КоличествоРеализаций = 0
+			ТОГДА 0
+		ИНАЧЕ ВТ_Итоговый.СуммаРеализаций / ВТ_Итоговый.КоличествоРеализаций
+	КОНЕЦ,
+	NULL,
+	ВТ_Итоговый.Агент,
+	ВТ_Итоговый.ОсновнойМенеджер,
+	NULL
+ИЗ
+	ВТ_Итоговый КАК ВТ_Итоговый
+
+ОБЪЕДИНИТЬ ВСЕ
+
+ВЫБРАТЬ
+	NULL,
+	NULL,
+	NULL,
+	ВЫБОР
+		КОГДА ВТ_Итоговый.КоличествоКлиентов = 0
+			ТОГДА 0
+		ИНАЧЕ ВТ_Итоговый.КоличествоРеализаций / ВТ_Итоговый.КоличествоКлиентов
+	КОНЕЦ,
+	ВТ_Итоговый.Агент,
+	ВТ_Итоговый.ОсновнойМенеджер,
+	NULL
+ИЗ
+	ВТ_Итоговый КАК ВТ_Итоговый
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ РАЗРЕШЕННЫЕ
+	ВТ_Результат.КоличествоКлиентов КАК КоличествоКлиентов,
+	ВТ_Результат.СуммаРеализаций КАК СуммаРеализаций,
+	ВТ_Результат.СреднийЧек КАК СреднийЧек,
+	ВТ_Результат.КоличествоРеализацийОдногоКлиента КАК КоличествоРеализацийОдногоКлиента,
+	ВТ_Результат.Агент КАК Агент,
+	ВТ_Результат.ОсновнойМенеджер КАК ОсновнойМенеджер,
+	ВТ_Результат.Организация КАК Организация
+ИЗ
+	ВТ_Результат КАК ВТ_Результат</query>
+	</dataSet>
+	<dataSetLink>
+		<sourceDataSet>НаборДанных1</sourceDataSet>
+		<destinationDataSet>НаборДанных2</destinationDataSet>
+		<sourceExpression>Агент</sourceExpression>
+		<destinationExpression>Агент</destinationExpression>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>НаборДанных1</sourceDataSet>
+		<destinationDataSet>НаборДанных2</destinationDataSet>
+		<sourceExpression>ОсновнойМенеджер</sourceExpression>
+		<destinationExpression>ОсновнойМенеджер</destinationExpression>
+	</dataSetLink>
+	<dataSetLink>
+		<sourceDataSet>НаборДанных1</sourceDataSet>
+		<destinationDataSet>НаборДанных2</destinationDataSet>
+		<sourceExpression>Организация</sourceExpression>
+		<destinationExpression>Организация</destinationExpression>
+	</dataSetLink>
+	<calculatedField>
+		<dataPath>ВидСобытия</dataPath>
+		<expression>ПодСтрока(ВидСобытия, 1, 999) + " - " + ПодСтрока(ТипСобытия, 1, 999)</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Вид события</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:string</v8:Type>
+			<v8:StringQualifiers>
+				<v8:Length>0</v8:Length>
+				<v8:AllowedLength>Variable</v8:AllowedLength>
+			</v8:StringQualifiers>
+		</valueType>
+	</calculatedField>
+	<calculatedField>
+		<dataPath>ОтклонениеРегулярности</dataPath>
+		<expression>РегулярностьЗакупок - КоличествоДнейРеализации</expression>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Запас дней</v8:content>
+			</v8:item>
+		</title>
+		<appearance>
+			<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+				<dcscor:use>false</dcscor:use>
+				<dcscor:parameter>ВыделятьОтрицательные</dcscor:parameter>
+				<dcscor:value xsi:type="xs:boolean">true</dcscor:value>
+			</dcscor:item>
+		</appearance>
+	</calculatedField>
+	<totalField>
+		<dataPath>КоличествоКлиентов</dataPath>
+		<expression>Сумма(КоличествоКлиентов)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>КоличествоРеализацийОдногоКлиента</dataPath>
+		<expression>Среднее(КоличествоРеализацийОдногоКлиента)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>СреднийЧек</dataPath>
+		<expression>Среднее(СреднийЧек)</expression>
+	</totalField>
+	<totalField>
+		<dataPath>СуммаРеализаций</dataPath>
+		<expression>Сумма(СуммаРеализаций)</expression>
+	</totalField>
+	<parameter>
+		<name>ТекущаяДата</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Текущая дата</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+	</parameter>
+	<parameter>
+		<name>НачалоПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Начало периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>НачалоПериода(&amp;ТекущаяДата, "Месяц")</expression>
+	</parameter>
+	<parameter>
+		<name>КонецПериода</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Конец периода</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<expression>КонецПериода(&amp;ТекущаяДата, "День")</expression>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СистемныеПоля.НомерПоПорядку</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Контрагент</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Контрагент.ИНН</dcsset:field>
+					<dcsset:lwsTitle>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ИНН</v8:content>
+						</v8:item>
+					</dcsset:lwsTitle>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Организация</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоДней</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоДнейРеализации</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>РегулярностьЗакупок</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОтклонениеРегулярности</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ПоследнийДокумент</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ВидСобытия</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ОсновнойМенеджер</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Агент</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КонтактноеЛицо</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Телефон</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Адрес</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Email</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоКлиентов</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>КоличествоРеализацийОдногоКлиента</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СуммаРеализаций</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>СреднийЧек</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:filter>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Контрагент</dcsset:left>
+					<dcsset:comparisonType>InListByHierarchy</dcsset:comparisonType>
+					<dcsset:right xsi:type="v8:ValueListType">
+						<v8:valueType/>
+						<v8:lastId xsi:type="xs:decimal">-1</v8:lastId>
+					</dcsset:right>
+					<dcsset:userSettingID>fd24de8d-fab9-433b-b822-ea55f2fada0a</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">ОсновнойМенеджер</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>182cf72a-8da6-4b14-861a-b11deac22bf6</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Агент</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>65d8cbfd-a18d-459f-8560-0704d81b9943</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Организация</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>73e092ba-676c-46c3-a400-182500e961a5</dcsset:userSettingID>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:FilterItemComparison">
+					<dcsset:use>false</dcsset:use>
+					<dcsset:left xsi:type="dcscor:Field">Подразделение</dcsset:left>
+					<dcsset:comparisonType>Equal</dcsset:comparisonType>
+					<dcsset:userSettingID>1c508878-1f5e-4e13-b183-e9e3984e0c8e</dcsset:userSettingID>
+				</dcsset:item>
+			</dcsset:filter>
+			<dcsset:order>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>КоличествоДней</dcsset:field>
+					<dcsset:orderType>Desc</dcsset:orderType>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:OrderItemField">
+					<dcsset:field>Контрагент</dcsset:field>
+					<dcsset:orderType>Asc</dcsset:orderType>
+				</dcsset:item>
+			</dcsset:order>
+			<dcsset:conditionalAppearance>
+				<dcsset:item>
+					<dcsset:selection/>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">КоличествоДней</dcsset:left>
+							<dcsset:comparisonType>LessOrEqual</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:decimal">30</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#339966</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection/>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemGroup">
+							<dcsset:groupType>AndGroup</dcsset:groupType>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">КоличествоДней</dcsset:left>
+								<dcsset:comparisonType>Greater</dcsset:comparisonType>
+								<dcsset:right xsi:type="xs:decimal">30</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">КоличествоДней</dcsset:left>
+								<dcsset:comparisonType>LessOrEqual</dcsset:comparisonType>
+								<dcsset:right xsi:type="xs:decimal">90</dcsset:right>
+							</dcsset:item>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#3366FF</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection/>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">КоличествоДней</dcsset:left>
+							<dcsset:comparisonType>Greater</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:decimal">90</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#FF0000</dcscor:value>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+				<dcsset:item>
+					<dcsset:selection>
+						<dcsset:item>
+							<dcsset:field>ОтклонениеРегулярности</dcsset:field>
+						</dcsset:item>
+					</dcsset:selection>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">ОтклонениеРегулярности</dcsset:left>
+							<dcsset:comparisonType>Less</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:decimal">0</dcsset:right>
+						</dcsset:item>
+					</dcsset:filter>
+					<dcsset:appearance>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>ЦветТекста</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Color">#C75000</dcscor:value>
+						</dcscor:item>
+						<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+							<dcscor:parameter>Шрифт</dcscor:parameter>
+							<dcscor:value xsi:type="v8ui:Font" ref="sys:DefaultGUIFont" bold="true" italic="true" underline="false" strikeout="false" kind="WindowsFont"/>
+						</dcscor:item>
+					</dcsset:appearance>
+				</dcsset:item>
+			</dcsset:conditionalAppearance>
+			<dcsset:outputParameters>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>РасположениеРеквизитов</dcscor:parameter>
+					<dcscor:value xsi:type="dcsset:DataCompositionAttributesPlacement">Separately</dcscor:value>
+				</dcscor:item>
+			</dcsset:outputParameters>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:groupItems>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>ОсновнойМенеджер</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Агент</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+				</dcsset:groupItems>
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ОсновнойМенеджер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Агент</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоКлиентов</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоРеализацийОдногоКлиента</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СуммаРеализаций</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СреднийЧек</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+			</dcsset:item>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>СистемныеПоля.НомерПоПорядку</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Контрагент</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Контрагент.ИНН</dcsset:field>
+						<dcsset:lwsTitle>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>ИНН</v8:content>
+							</v8:item>
+						</dcsset:lwsTitle>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Организация</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоДней</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КоличествоДнейРеализации</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>РегулярностьЗакупок</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ОтклонениеРегулярности</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ПоследнийДокумент</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ВидСобытия</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>ОсновнойМенеджер</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Агент</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>КонтактноеЛицо</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Телефон</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Адрес</dcsset:field>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:SelectedItemField">
+						<dcsset:field>Email</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

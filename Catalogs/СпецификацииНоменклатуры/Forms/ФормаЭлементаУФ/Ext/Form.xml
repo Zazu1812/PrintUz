@@ -1,0 +1,229 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="" id="-1"/>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Владелец" id="7">
+			<DataPath>Объект.Owner</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВладелецКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="Родитель" id="10">
+			<DataPath>Объект.Parent</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="РодительКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="РодительРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="Количество" id="13">
+			<DataPath>Объект.Количество</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КоличествоКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="КоличествоРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<Pages name="Страницы" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="17"/>
+			<ChildItems>
+				<Page name="ГруппаИсходныеКомплектующие" id="18">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Исходные комплектующие</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаИсходныеКомплектующиеРасширеннаяПодсказка" id="19"/>
+					<ChildItems>
+						<Table name="ИсходныеКомплектующие" id="20">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ИсходныеКомплектующие</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ИсходныеКомплектующиеКонтекстноеМеню" id="21"/>
+							<AutoCommandBar name="ИсходныеКомплектующиеКоманднаяПанель" id="22"/>
+							<ExtendedTooltip name="ИсходныеКомплектующиеРасширеннаяПодсказка" id="23"/>
+							<SearchStringAddition name="ИсходныеКомплектующиеСтрокаПоиска" id="24">
+								<AdditionSource>
+									<Item>ИсходныеКомплектующие</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ИсходныеКомплектующиеСтрокаПоискаКонтекстноеМеню" id="25"/>
+								<ExtendedTooltip name="ИсходныеКомплектующиеСтрокаПоискаРасширеннаяПодсказка" id="26"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ИсходныеКомплектующиеСостояниеПросмотра" id="27">
+								<AdditionSource>
+									<Item>ИсходныеКомплектующие</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ИсходныеКомплектующиеСостояниеПросмотраКонтекстноеМеню" id="28"/>
+								<ExtendedTooltip name="ИсходныеКомплектующиеСостояниеПросмотраРасширеннаяПодсказка" id="29"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ИсходныеКомплектующиеУправлениеПоиском" id="30">
+								<AdditionSource>
+									<Item>ИсходныеКомплектующие</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ИсходныеКомплектующиеУправлениеПоискомКонтекстноеМеню" id="31"/>
+								<ExtendedTooltip name="ИсходныеКомплектующиеУправлениеПоискомРасширеннаяПодсказка" id="32"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ИсходныеКомплектующиеНомерСтроки" id="33">
+									<DataPath>Объект.ИсходныеКомплектующие.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ИсходныеКомплектующиеНомерСтрокиКонтекстноеМеню" id="34"/>
+									<ExtendedTooltip name="ИсходныеКомплектующиеНомерСтрокиРасширеннаяПодсказка" id="35"/>
+								</LabelField>
+								<InputField name="ИсходныеКомплектующиеНоменклатура" id="36">
+									<DataPath>Объект.ИсходныеКомплектующие.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ИсходныеКомплектующиеНоменклатураКонтекстноеМеню" id="37"/>
+									<ExtendedTooltip name="ИсходныеКомплектующиеНоменклатураРасширеннаяПодсказка" id="38"/>
+								</InputField>
+								<InputField name="ИсходныеКомплектующиеКоличество" id="39">
+									<DataPath>Объект.ИсходныеКомплектующие.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ИсходныеКомплектующиеКоличествоКонтекстноеМеню" id="40"/>
+									<ExtendedTooltip name="ИсходныеКомплектующиеКоличествоРасширеннаяПодсказка" id="41"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаВозвратныеОтходы" id="42">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Возвратные отходы</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаВозвратныеОтходыРасширеннаяПодсказка" id="43"/>
+					<ChildItems>
+						<Table name="ВозвратныеОтходы" id="44">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ВозвратныеОтходы</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ВозвратныеОтходыКонтекстноеМеню" id="45"/>
+							<AutoCommandBar name="ВозвратныеОтходыКоманднаяПанель" id="46"/>
+							<ExtendedTooltip name="ВозвратныеОтходыРасширеннаяПодсказка" id="47"/>
+							<SearchStringAddition name="ВозвратныеОтходыСтрокаПоиска" id="48">
+								<AdditionSource>
+									<Item>ВозвратныеОтходы</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВозвратныеОтходыСтрокаПоискаКонтекстноеМеню" id="49"/>
+								<ExtendedTooltip name="ВозвратныеОтходыСтрокаПоискаРасширеннаяПодсказка" id="50"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ВозвратныеОтходыСостояниеПросмотра" id="51">
+								<AdditionSource>
+									<Item>ВозвратныеОтходы</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ВозвратныеОтходыСостояниеПросмотраКонтекстноеМеню" id="52"/>
+								<ExtendedTooltip name="ВозвратныеОтходыСостояниеПросмотраРасширеннаяПодсказка" id="53"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ВозвратныеОтходыУправлениеПоиском" id="54">
+								<AdditionSource>
+									<Item>ВозвратныеОтходы</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ВозвратныеОтходыУправлениеПоискомКонтекстноеМеню" id="55"/>
+								<ExtendedTooltip name="ВозвратныеОтходыУправлениеПоискомРасширеннаяПодсказка" id="56"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ВозвратныеОтходыНомерСтроки" id="57">
+									<DataPath>Объект.ВозвратныеОтходы.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВозвратныеОтходыНомерСтрокиКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="ВозвратныеОтходыНомерСтрокиРасширеннаяПодсказка" id="59"/>
+								</LabelField>
+								<InputField name="ВозвратныеОтходыНоменклатура" id="60">
+									<DataPath>Объект.ВозвратныеОтходы.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВозвратныеОтходыНоменклатураКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="ВозвратныеОтходыНоменклатураРасширеннаяПодсказка" id="62"/>
+								</InputField>
+								<InputField name="ВозвратныеОтходыКоличество" id="63">
+									<DataPath>Объект.ВозвратныеОтходы.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВозвратныеОтходыКоличествоКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="ВозвратныеОтходыКоличествоРасширеннаяПодсказка" id="65"/>
+								</InputField>
+								<InputField name="ВозвратныеОтходыЕдиницаИзмерения" id="66">
+									<DataPath>Объект.ВозвратныеОтходы.ЕдиницаИзмерения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВозвратныеОтходыЕдиницаИзмеренияКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="ВозвратныеОтходыЕдиницаИзмеренияРасширеннаяПодсказка" id="68"/>
+								</InputField>
+								<InputField name="ВозвратныеОтходыСумма" id="69">
+									<DataPath>Объект.ВозвратныеОтходы.Сумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВозвратныеОтходыСуммаКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="ВозвратныеОтходыСуммаРасширеннаяПодсказка" id="71"/>
+								</InputField>
+								<InputField name="ВозвратныеОтходыСтатьяЗатрат" id="72">
+									<DataPath>Объект.ВозвратныеОтходы.СтатьяЗатрат</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВозвратныеОтходыСтатьяЗатратКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="ВозвратныеОтходыСтатьяЗатратРасширеннаяПодсказка" id="74"/>
+								</InputField>
+								<InputField name="ВозвратныеОтходыЦена" id="75">
+									<DataPath>Объект.ВозвратныеОтходы.Цена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВозвратныеОтходыЦенаКонтекстноеМеню" id="76"/>
+									<ExtendedTooltip name="ВозвратныеОтходыЦенаРасширеннаяПодсказка" id="77"/>
+								</InputField>
+								<InputField name="ВозвратныеОтходыСчет" id="78">
+									<DataPath>Объект.ВозвратныеОтходы.Счет</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВозвратныеОтходыСчетКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="ВозвратныеОтходыСчетРасширеннаяПодсказка" id="80"/>
+								</InputField>
+								<InputField name="ВозвратныеОтходыНоменклатурнаяГруппа" id="81">
+									<DataPath>Объект.ВозвратныеОтходы.НоменклатурнаяГруппа</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ВозвратныеОтходыНоменклатурнаяГруппаКонтекстноеМеню" id="82"/>
+									<ExtendedTooltip name="ВозвратныеОтходыНоменклатурнаяГруппаРасширеннаяПодсказка" id="83"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.СпецификацииНоменклатуры</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

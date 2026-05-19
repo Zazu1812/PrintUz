@@ -1,0 +1,504 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Ввод начальных остатков ОС</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="158">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ChildItemsWidth>Equal</ChildItemsWidth>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="159"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаЛевая" id="160">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа левая</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа левая</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаЛеваяРасширеннаяПодсказка" id="161"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНомерДата" id="162">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер дата</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер дата</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="163"/>
+							<ChildItems>
+								<InputField name="Номер" id="1">
+									<DataPath>Объект.Number</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+									<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+								</InputField>
+								<InputField name="Дата" id="4">
+									<DataPath>Объект.Date</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+									<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ПодразделениеОрганизации" id="16">
+							<DataPath>Объект.ПодразделениеОрганизации</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПодразделениеОрганизацииКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ПодразделениеОрганизацииРасширеннаяПодсказка" id="18"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПравая" id="164">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа правая</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа правая</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПраваяРасширеннаяПодсказка" id="165"/>
+					<ChildItems>
+						<InputField name="Организация" id="13">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="15"/>
+						</InputField>
+						<CheckBoxField name="СписатьУценкуНаЗатраты" id="19">
+							<DataPath>Объект.СписатьУценкуНаЗатраты</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="СписатьУценкуНаЗатратыКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="СписатьУценкуНаЗатратыРасширеннаяПодсказка" id="21"/>
+						</CheckBoxField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ОС" id="22">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.ОС</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ОСКонтекстноеМеню" id="23"/>
+			<AutoCommandBar name="ОСКоманднаяПанель" id="24"/>
+			<ExtendedTooltip name="ОСРасширеннаяПодсказка" id="25"/>
+			<SearchStringAddition name="ОССтрокаПоиска" id="26">
+				<AdditionSource>
+					<Item>ОС</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОССтрокаПоискаКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="ОССтрокаПоискаРасширеннаяПодсказка" id="28"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ОССостояниеПросмотра" id="29">
+				<AdditionSource>
+					<Item>ОС</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОССостояниеПросмотраКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="ОССостояниеПросмотраРасширеннаяПодсказка" id="31"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ОСУправлениеПоиском" id="32">
+				<AdditionSource>
+					<Item>ОС</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ОСУправлениеПоискомКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="ОСУправлениеПоискомРасширеннаяПодсказка" id="34"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ОСНомерСтроки" id="35">
+					<DataPath>Объект.ОС.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСНомерСтрокиКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ОСНомерСтрокиРасширеннаяПодсказка" id="37"/>
+				</LabelField>
+				<CheckBoxField name="ОСВводВЭксплуатациюПриПринятииРегл" id="38">
+					<DataPath>Объект.ОС.ВводВЭксплуатациюПриПринятииРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ОСВводВЭксплуатациюПриПринятииРеглКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ОСВводВЭксплуатациюПриПринятииРеглРасширеннаяПодсказка" id="40"/>
+				</CheckBoxField>
+				<InputField name="ОСВыработкаКоличествоБУ" id="41">
+					<DataPath>Объект.ОС.ВыработкаКоличествоБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСВыработкаКоличествоБУКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ОСВыработкаКоличествоБУРасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="ОСГрафикАмортизацииБУ" id="44">
+					<DataPath>Объект.ОС.ГрафикАмортизацииБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСГрафикАмортизацииБУКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ОСГрафикАмортизацииБУРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="ОСДатаВводаВЭксплуатациюРегл" id="47">
+					<DataPath>Объект.ОС.ДатаВводаВЭксплуатациюРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСДатаВводаВЭксплуатациюРеглКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ОСДатаВводаВЭксплуатациюРеглРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="ОСДатаПоследнейМодернизацииРегл" id="50">
+					<DataPath>Объект.ОС.ДатаПоследнейМодернизацииРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСДатаПоследнейМодернизацииРеглКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ОСДатаПоследнейМодернизацииРеглРасширеннаяПодсказка" id="52"/>
+				</InputField>
+				<InputField name="ОСДатаПринятияКУчетуРегл" id="53">
+					<DataPath>Объект.ОС.ДатаПринятияКУчетуРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСДатаПринятияКУчетуРеглКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="ОСДатаПринятияКУчетуРеглРасширеннаяПодсказка" id="55"/>
+				</InputField>
+				<InputField name="ОСИнвентарныйНомерРегл" id="56">
+					<DataPath>Объект.ОС.ИнвентарныйНомерРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСИнвентарныйНомерРеглКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="ОСИнвентарныйНомерРеглРасширеннаяПодсказка" id="58"/>
+				</InputField>
+				<InputField name="ОСКоэффициентАмортизацииБУ" id="59">
+					<DataPath>Объект.ОС.КоэффициентАмортизацииБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСКоэффициентАмортизацииБУКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="ОСКоэффициентАмортизацииБУРасширеннаяПодсказка" id="61"/>
+				</InputField>
+				<InputField name="ОСКоэффициентУскоренияБУ" id="62">
+					<DataPath>Объект.ОС.КоэффициентУскоренияБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСКоэффициентУскоренияБУКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="ОСКоэффициентУскоренияБУРасширеннаяПодсказка" id="64"/>
+				</InputField>
+				<InputField name="ОСМОЛРегл" id="65">
+					<DataPath>Объект.ОС.МОЛРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСМОЛРеглКонтекстноеМеню" id="66"/>
+					<ExtendedTooltip name="ОСМОЛРеглРасширеннаяПодсказка" id="67"/>
+				</InputField>
+				<InputField name="ОСНазваниеДокументаВводаВЭксплуатациюРегл" id="68">
+					<DataPath>Объект.ОС.НазваниеДокументаВводаВЭксплуатациюРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСНазваниеДокументаВводаВЭксплуатациюРеглКонтекстноеМеню" id="69"/>
+					<ExtendedTooltip name="ОСНазваниеДокументаВводаВЭксплуатациюРеглРасширеннаяПодсказка" id="70"/>
+				</InputField>
+				<InputField name="ОСНазваниеДокументаМодернизацииРегл" id="71">
+					<DataPath>Объект.ОС.НазваниеДокументаМодернизацииРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСНазваниеДокументаМодернизацииРеглКонтекстноеМеню" id="72"/>
+					<ExtendedTooltip name="ОСНазваниеДокументаМодернизацииРеглРасширеннаяПодсказка" id="73"/>
+				</InputField>
+				<InputField name="ОСНазваниеДокументаПринятияКУчетуРегл" id="74">
+					<DataPath>Объект.ОС.НазваниеДокументаПринятияКУчетуРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСНазваниеДокументаПринятияКУчетуРеглКонтекстноеМеню" id="75"/>
+					<ExtendedTooltip name="ОСНазваниеДокументаПринятияКУчетуРеглРасширеннаяПодсказка" id="76"/>
+				</InputField>
+				<InputField name="ОСНакопленнаяАмортизацияБУ" id="77">
+					<DataPath>Объект.ОС.НакопленнаяАмортизацияБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСНакопленнаяАмортизацияБУКонтекстноеМеню" id="78"/>
+					<ExtendedTooltip name="ОСНакопленнаяАмортизацияБУРасширеннаяПодсказка" id="79"/>
+				</InputField>
+				<CheckBoxField name="ОСНачислятьАмортизациюБУ" id="80">
+					<DataPath>Объект.ОС.НачислятьАмортизациюБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ОСНачислятьАмортизациюБУКонтекстноеМеню" id="81"/>
+					<ExtendedTooltip name="ОСНачислятьАмортизациюБУРасширеннаяПодсказка" id="82"/>
+				</CheckBoxField>
+				<InputField name="ОСНомерДокументаВводаВЭксплуатациюРегл" id="83">
+					<DataPath>Объект.ОС.НомерДокументаВводаВЭксплуатациюРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСНомерДокументаВводаВЭксплуатациюРеглКонтекстноеМеню" id="84"/>
+					<ExtendedTooltip name="ОСНомерДокументаВводаВЭксплуатациюРеглРасширеннаяПодсказка" id="85"/>
+				</InputField>
+				<InputField name="ОСНомерДокументаМодернизацииРегл" id="86">
+					<DataPath>Объект.ОС.НомерДокументаМодернизацииРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСНомерДокументаМодернизацииРеглКонтекстноеМеню" id="87"/>
+					<ExtendedTooltip name="ОСНомерДокументаМодернизацииРеглРасширеннаяПодсказка" id="88"/>
+				</InputField>
+				<InputField name="ОСНомерДокументаПринятияКУчетуРегл" id="89">
+					<DataPath>Объект.ОС.НомерДокументаПринятияКУчетуРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСНомерДокументаПринятияКУчетуРеглКонтекстноеМеню" id="90"/>
+					<ExtendedTooltip name="ОСНомерДокументаПринятияКУчетуРеглРасширеннаяПодсказка" id="91"/>
+				</InputField>
+				<InputField name="ОСОбъемПродукцииРаботБУ" id="92">
+					<DataPath>Объект.ОС.ОбъемПродукцииРаботБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСОбъемПродукцииРаботБУКонтекстноеМеню" id="93"/>
+					<ExtendedTooltip name="ОСОбъемПродукцииРаботБУРасширеннаяПодсказка" id="94"/>
+				</InputField>
+				<InputField name="ОСОбъемПродукцииРаботДляВычисленияАмортизацииБУ" id="95">
+					<DataPath>Объект.ОС.ОбъемПродукцииРаботДляВычисленияАмортизацииБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСОбъемПродукцииРаботДляВычисленияАмортизацииБУКонтекстноеМеню" id="96"/>
+					<ExtendedTooltip name="ОСОбъемПродукцииРаботДляВычисленияАмортизацииБУРасширеннаяПодсказка" id="97"/>
+				</InputField>
+				<InputField name="ОСОсновноеСредство" id="98">
+					<DataPath>Объект.ОС.ОсновноеСредство</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСОсновноеСредствоКонтекстноеМеню" id="99"/>
+					<ExtendedTooltip name="ОСОсновноеСредствоРасширеннаяПодсказка" id="100"/>
+				</InputField>
+				<InputField name="ОСПараметрВыработкиБУ" id="101">
+					<DataPath>Объект.ОС.ПараметрВыработкиБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСПараметрВыработкиБУКонтекстноеМеню" id="102"/>
+					<ExtendedTooltip name="ОСПараметрВыработкиБУРасширеннаяПодсказка" id="103"/>
+				</InputField>
+				<InputField name="ОСПервоначальнаяСтоимостьБУ" id="104">
+					<DataPath>Объект.ОС.ПервоначальнаяСтоимостьБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСПервоначальнаяСтоимостьБУКонтекстноеМеню" id="105"/>
+					<ExtendedTooltip name="ОСПервоначальнаяСтоимостьБУРасширеннаяПодсказка" id="106"/>
+				</InputField>
+				<InputField name="ОССостояниеВводаВЭксплуатациюРегл" id="107">
+					<DataPath>Объект.ОС.СостояниеВводаВЭксплуатациюРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССостояниеВводаВЭксплуатациюРеглКонтекстноеМеню" id="108"/>
+					<ExtendedTooltip name="ОССостояниеВводаВЭксплуатациюРеглРасширеннаяПодсказка" id="109"/>
+				</InputField>
+				<InputField name="ОССостояниеМодернизацииРегл" id="110">
+					<DataPath>Объект.ОС.СостояниеМодернизацииРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССостояниеМодернизацииРеглКонтекстноеМеню" id="111"/>
+					<ExtendedTooltip name="ОССостояниеМодернизацииРеглРасширеннаяПодсказка" id="112"/>
+				</InputField>
+				<InputField name="ОССостояниеПринятияКУчетуРегл" id="113">
+					<DataPath>Объект.ОС.СостояниеПринятияКУчетуРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССостояниеПринятияКУчетуРеглКонтекстноеМеню" id="114"/>
+					<ExtendedTooltip name="ОССостояниеПринятияКУчетуРеглРасширеннаяПодсказка" id="115"/>
+				</InputField>
+				<CheckBoxField name="ОССписатьНаЗатратыПриВводеРегл" id="116">
+					<DataPath>Объект.ОС.СписатьНаЗатратыПриВводеРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ОССписатьНаЗатратыПриВводеРеглКонтекстноеМеню" id="117"/>
+					<ExtendedTooltip name="ОССписатьНаЗатратыПриВводеРеглРасширеннаяПодсказка" id="118"/>
+				</CheckBoxField>
+				<InputField name="ОССпособНачисленияАмортизацииБУ" id="119">
+					<DataPath>Объект.ОС.СпособНачисленияАмортизацииБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССпособНачисленияАмортизацииБУКонтекстноеМеню" id="120"/>
+					<ExtendedTooltip name="ОССпособНачисленияАмортизацииБУРасширеннаяПодсказка" id="121"/>
+				</InputField>
+				<InputField name="ОССпособОтраженияРасходовПоАмортизацииБУ" id="122">
+					<DataPath>Объект.ОС.СпособОтраженияРасходовПоАмортизацииБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССпособОтраженияРасходовПоАмортизацииБУКонтекстноеМеню" id="123"/>
+					<ExtendedTooltip name="ОССпособОтраженияРасходовПоАмортизацииБУРасширеннаяПодсказка" id="124"/>
+				</InputField>
+				<InputField name="ОССпособПоступленияРегл" id="125">
+					<DataPath>Объект.ОС.СпособПоступленияРегл</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССпособПоступленияРеглКонтекстноеМеню" id="126"/>
+					<ExtendedTooltip name="ОССпособПоступленияРеглРасширеннаяПодсказка" id="127"/>
+				</InputField>
+				<InputField name="ОССрокИспользованияДляВычисленияАмортизацииБУ" id="128">
+					<DataPath>Объект.ОС.СрокИспользованияДляВычисленияАмортизацииБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССрокИспользованияДляВычисленияАмортизацииБУКонтекстноеМеню" id="129"/>
+					<ExtendedTooltip name="ОССрокИспользованияДляВычисленияАмортизацииБУРасширеннаяПодсказка" id="130"/>
+				</InputField>
+				<InputField name="ОССрокПолезногоИспользованияБУ" id="131">
+					<DataPath>Объект.ОС.СрокПолезногоИспользованияБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССрокПолезногоИспользованияБУКонтекстноеМеню" id="132"/>
+					<ExtendedTooltip name="ОССрокПолезногоИспользованияБУРасширеннаяПодсказка" id="133"/>
+				</InputField>
+				<InputField name="ОССтоимостьДляВычисленияАмортизацииБУ" id="134">
+					<DataPath>Объект.ОС.СтоимостьДляВычисленияАмортизацииБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССтоимостьДляВычисленияАмортизацииБУКонтекстноеМеню" id="135"/>
+					<ExtendedTooltip name="ОССтоимостьДляВычисленияАмортизацииБУРасширеннаяПодсказка" id="136"/>
+				</InputField>
+				<InputField name="ОССтоимостьПереоценки" id="137">
+					<DataPath>Объект.ОС.СтоимостьПереоценки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССтоимостьПереоценкиКонтекстноеМеню" id="138"/>
+					<ExtendedTooltip name="ОССтоимостьПереоценкиРасширеннаяПодсказка" id="139"/>
+				</InputField>
+				<InputField name="ОССуммаПоследнейМодернизацииБУ" id="140">
+					<DataPath>Объект.ОС.СуммаПоследнейМодернизацииБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССуммаПоследнейМодернизацииБУКонтекстноеМеню" id="141"/>
+					<ExtendedTooltip name="ОССуммаПоследнейМодернизацииБУРасширеннаяПодсказка" id="142"/>
+				</InputField>
+				<InputField name="ОССчетАмортизацииБУ" id="143">
+					<DataPath>Объект.ОС.СчетАмортизацииБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССчетАмортизацииБУКонтекстноеМеню" id="144"/>
+					<ExtendedTooltip name="ОССчетАмортизацииБУРасширеннаяПодсказка" id="145"/>
+				</InputField>
+				<InputField name="ОССчетПереоценки" id="146">
+					<DataPath>Объект.ОС.СчетПереоценки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССчетПереоценкиКонтекстноеМеню" id="147"/>
+					<ExtendedTooltip name="ОССчетПереоценкиРасширеннаяПодсказка" id="148"/>
+				</InputField>
+				<InputField name="ОССчетУчетаБУ" id="149">
+					<DataPath>Объект.ОС.СчетУчетаБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОССчетУчетаБУКонтекстноеМеню" id="150"/>
+					<ExtendedTooltip name="ОССчетУчетаБУРасширеннаяПодсказка" id="151"/>
+				</InputField>
+				<InputField name="ОСТекущаяСтоимостьБУ" id="152">
+					<DataPath>Объект.ОС.ТекущаяСтоимостьБУ</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОСТекущаяСтоимостьБУКонтекстноеМеню" id="153"/>
+					<ExtendedTooltip name="ОСТекущаяСтоимостьБУРасширеннаяПодсказка" id="154"/>
+				</InputField>
+				<CheckBoxField name="ОСНачислятьНалогНаИмущество" id="155">
+					<DataPath>Объект.ОС.НачислятьНалогНаИмущество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ОСНачислятьНалогНаИмуществоКонтекстноеМеню" id="156"/>
+					<ExtendedTooltip name="ОСНачислятьНалогНаИмуществоРасширеннаяПодсказка" id="157"/>
+				</CheckBoxField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="Группа" id="166">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ChildItemsWidth>Equal</ChildItemsWidth>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаРасширеннаяПодсказка" id="167"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаЛевая1" id="168">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа левая1</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа левая1</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаЛевая1РасширеннаяПодсказка" id="169"/>
+					<ChildItems>
+						<InputField name="Ответственный" id="7">
+							<DataPath>Объект.Ответственный</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОтветственныйКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="9"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПравая1" id="170">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа правая1</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа правая1</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПравая1РасширеннаяПодсказка" id="171"/>
+					<ChildItems>
+						<LabelDecoration name="Декорация1" id="172">
+							<ContextMenu name="Декорация1КонтекстноеМеню" id="173"/>
+							<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="174"/>
+						</LabelDecoration>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Комментарий" id="10">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="12"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ВводНачальныхОстатковОС</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

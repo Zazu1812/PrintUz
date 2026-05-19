@@ -1,0 +1,285 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="77">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="78"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаДата" id="79">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДатаРасширеннаяПодсказка" id="80"/>
+					<ChildItems>
+						<InputField name="Номер" id="1">
+							<DataPath>Объект.Number</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+						</InputField>
+						<InputField name="Дата" id="4">
+							<DataPath>Объект.Date</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаОбщая" id="81">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа общая</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа общая</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаОбщаяРасширеннаяПодсказка" id="82"/>
+					<ChildItems>
+						<UsualGroup name="Группа1Столбец" id="83">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 столбец</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 столбец</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1СтолбецРасширеннаяПодсказка" id="84"/>
+							<ChildItems>
+								<InputField name="Сценарий" id="7">
+									<DataPath>Объект.Сценарий</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СценарийКонтекстноеМеню" id="8"/>
+									<ExtendedTooltip name="СценарийРасширеннаяПодсказка" id="9"/>
+								</InputField>
+								<InputField name="ЦФО" id="13">
+									<DataPath>Объект.ЦФО</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЦФОКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="ЦФОРасширеннаяПодсказка" id="15"/>
+								</InputField>
+								<InputField name="Контрагент" id="19">
+									<DataPath>Объект.Контрагент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КонтрагентКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="21"/>
+								</InputField>
+								<InputField name="Ответственный" id="25">
+									<DataPath>Объект.Ответственный</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОтветственныйКонтекстноеМеню" id="26"/>
+									<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="27"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа2Столбец" id="85">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа2 столбец</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа2 столбец</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа2СтолбецРасширеннаяПодсказка" id="86"/>
+							<ChildItems>
+								<InputField name="СтатьяОборотовВлияющая" id="10">
+									<DataPath>Объект.СтатьяОборотовВлияющая</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СтатьяОборотовВлияющаяКонтекстноеМеню" id="11"/>
+									<ExtendedTooltip name="СтатьяОборотовВлияющаяРасширеннаяПодсказка" id="12"/>
+								</InputField>
+								<InputField name="Проект" id="16">
+									<DataPath>Объект.Проект</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПроектКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="ПроектРасширеннаяПодсказка" id="18"/>
+								</InputField>
+								<InputField name="Номенклатура" id="22">
+									<DataPath>Объект.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НоменклатураКонтекстноеМеню" id="23"/>
+									<ExtendedTooltip name="НоменклатураРасширеннаяПодсказка" id="24"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ЗависимостиОборотовПоСтатьям" id="31">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.ЗависимостиОборотовПоСтатьям</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ЗависимостиОборотовПоСтатьямКонтекстноеМеню" id="32"/>
+			<AutoCommandBar name="ЗависимостиОборотовПоСтатьямКоманднаяПанель" id="33"/>
+			<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямРасширеннаяПодсказка" id="34"/>
+			<SearchStringAddition name="ЗависимостиОборотовПоСтатьямСтрокаПоиска" id="35">
+				<AdditionSource>
+					<Item>ЗависимостиОборотовПоСтатьям</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗависимостиОборотовПоСтатьямСтрокаПоискаКонтекстноеМеню" id="36"/>
+				<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямСтрокаПоискаРасширеннаяПодсказка" id="37"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЗависимостиОборотовПоСтатьямСостояниеПросмотра" id="38">
+				<AdditionSource>
+					<Item>ЗависимостиОборотовПоСтатьям</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗависимостиОборотовПоСтатьямСостояниеПросмотраКонтекстноеМеню" id="39"/>
+				<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямСостояниеПросмотраРасширеннаяПодсказка" id="40"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЗависимостиОборотовПоСтатьямУправлениеПоиском" id="41">
+				<AdditionSource>
+					<Item>ЗависимостиОборотовПоСтатьям</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЗависимостиОборотовПоСтатьямУправлениеПоискомКонтекстноеМеню" id="42"/>
+				<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямУправлениеПоискомРасширеннаяПодсказка" id="43"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ЗависимостиОборотовПоСтатьямНомерСтроки" id="44">
+					<DataPath>Объект.ЗависимостиОборотовПоСтатьям.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗависимостиОборотовПоСтатьямНомерСтрокиКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямНомерСтрокиРасширеннаяПодсказка" id="46"/>
+				</LabelField>
+				<InputField name="ЗависимостиОборотовПоСтатьямЗависимаяНоменклатура" id="47">
+					<DataPath>Объект.ЗависимостиОборотовПоСтатьям.ЗависимаяНоменклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗависимостиОборотовПоСтатьямЗависимаяНоменклатураКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямЗависимаяНоменклатураРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="ЗависимостиОборотовПоСтатьямЗависимаяСтатьяОборотов" id="50">
+					<DataPath>Объект.ЗависимостиОборотовПоСтатьям.ЗависимаяСтатьяОборотов</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗависимостиОборотовПоСтатьямЗависимаяСтатьяОборотовКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямЗависимаяСтатьяОборотовРасширеннаяПодсказка" id="52"/>
+				</InputField>
+				<InputField name="ЗависимостиОборотовПоСтатьямЗависимыйКонтрагент" id="53">
+					<DataPath>Объект.ЗависимостиОборотовПоСтатьям.ЗависимыйКонтрагент</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗависимостиОборотовПоСтатьямЗависимыйКонтрагентКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямЗависимыйКонтрагентРасширеннаяПодсказка" id="55"/>
+				</InputField>
+				<InputField name="ЗависимостиОборотовПоСтатьямЗависимыйПроект" id="56">
+					<DataPath>Объект.ЗависимостиОборотовПоСтатьям.ЗависимыйПроект</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗависимостиОборотовПоСтатьямЗависимыйПроектКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямЗависимыйПроектРасширеннаяПодсказка" id="58"/>
+				</InputField>
+				<InputField name="ЗависимостиОборотовПоСтатьямЗависимыйЦФО" id="59">
+					<DataPath>Объект.ЗависимостиОборотовПоСтатьям.ЗависимыйЦФО</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗависимостиОборотовПоСтатьямЗависимыйЦФОКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямЗависимыйЦФОРасширеннаяПодсказка" id="61"/>
+				</InputField>
+				<InputField name="ЗависимостиОборотовПоСтатьямЗначениеИзмененияПоПериодам" id="62">
+					<DataPath>Объект.ЗависимостиОборотовПоСтатьям.ЗначениеИзмененияПоПериодам</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗависимостиОборотовПоСтатьямЗначениеИзмененияПоПериодамКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямЗначениеИзмененияПоПериодамРасширеннаяПодсказка" id="64"/>
+				</InputField>
+				<InputField name="ЗависимостиОборотовПоСтатьямКоэффициентДляРасчетаКоличества" id="65">
+					<DataPath>Объект.ЗависимостиОборотовПоСтатьям.КоэффициентДляРасчетаКоличества</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗависимостиОборотовПоСтатьямКоэффициентДляРасчетаКоличестваКонтекстноеМеню" id="66"/>
+					<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямКоэффициентДляРасчетаКоличестваРасширеннаяПодсказка" id="67"/>
+				</InputField>
+				<InputField name="ЗависимостиОборотовПоСтатьямКоэффициентДляРасчетаСуммы" id="68">
+					<DataPath>Объект.ЗависимостиОборотовПоСтатьям.КоэффициентДляРасчетаСуммы</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗависимостиОборотовПоСтатьямКоэффициентДляРасчетаСуммыКонтекстноеМеню" id="69"/>
+					<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямКоэффициентДляРасчетаСуммыРасширеннаяПодсказка" id="70"/>
+				</InputField>
+				<InputField name="ЗависимостиОборотовПоСтатьямРеквизитВлияющейСтатьиДляРасчетаКоличества" id="71">
+					<DataPath>Объект.ЗависимостиОборотовПоСтатьям.РеквизитВлияющейСтатьиДляРасчетаКоличества</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗависимостиОборотовПоСтатьямРеквизитВлияющейСтатьиДляРасчетаКоличестваКонтекстноеМеню" id="72"/>
+					<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямРеквизитВлияющейСтатьиДляРасчетаКоличестваРасширеннаяПодсказка" id="73"/>
+				</InputField>
+				<InputField name="ЗависимостиОборотовПоСтатьямРеквизитВлияющейСтатьиДляРасчетаСуммы" id="74">
+					<DataPath>Объект.ЗависимостиОборотовПоСтатьям.РеквизитВлияющейСтатьиДляРасчетаСуммы</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЗависимостиОборотовПоСтатьямРеквизитВлияющейСтатьиДляРасчетаСуммыКонтекстноеМеню" id="75"/>
+					<ExtendedTooltip name="ЗависимостиОборотовПоСтатьямРеквизитВлияющейСтатьиДляРасчетаСуммыРасширеннаяПодсказка" id="76"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Комментарий" id="28">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="30"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.УстановкаЗависимостейОборотовПоСтатьям</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

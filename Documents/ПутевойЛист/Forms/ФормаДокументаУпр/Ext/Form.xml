@@ -1,0 +1,489 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="165">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="166"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаДата" id="169">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДатаРасширеннаяПодсказка" id="170"/>
+					<ChildItems>
+						<InputField name="Номер" id="1">
+							<DataPath>Объект.Number</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+						</InputField>
+						<InputField name="Дата" id="4">
+							<DataPath>Объект.Date</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+						</InputField>
+						<InputField name="Организация" id="7">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа2Дата" id="171">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа2 дата</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа2 дата</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2ДатаРасширеннаяПодсказка" id="172"/>
+					<ChildItems>
+						<InputField name="Смена" id="34">
+							<DataPath>Объект.Смена</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СменаКонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="СменаРасширеннаяПодсказка" id="36"/>
+						</InputField>
+						<InputField name="ПериодРегистрации" id="28">
+							<DataPath>Объект.ПериодРегистрации</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПериодРегистрацииКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="ПериодРегистрацииРасширеннаяПодсказка" id="30"/>
+						</InputField>
+						<InputField name="ПодразделениеОрганизации" id="16">
+							<DataPath>Объект.ПодразделениеОрганизации</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПодразделениеОрганизацииКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ПодразделениеОрганизацииРасширеннаяПодсказка" id="18"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа1Строка" id="173">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа1 строка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа1 строка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа1СтрокаРасширеннаяПодсказка" id="174"/>
+					<ChildItems>
+						<InputField name="Автотранспорт" id="22">
+							<DataPath>Объект.Автотранспорт</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="АвтотранспортКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="АвтотранспортРасширеннаяПодсказка" id="24"/>
+						</InputField>
+						<InputField name="ВодительОрганизации" id="25">
+							<DataPath>Объект.ВодительОрганизации</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ВодительОрганизацииКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="ВодительОрганизацииРасширеннаяПодсказка" id="27"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="37">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="38"/>
+			<ChildItems>
+				<Page name="ГруппаОсновныеПоказатели" id="39">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основные показатели</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаОсновныеПоказателиРасширеннаяПодсказка" id="40"/>
+					<ChildItems>
+						<Table name="ОсновныеПоказатели" id="41">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ОсновныеПоказатели</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ОсновныеПоказателиКонтекстноеМеню" id="42"/>
+							<AutoCommandBar name="ОсновныеПоказателиКоманднаяПанель" id="43"/>
+							<ExtendedTooltip name="ОсновныеПоказателиРасширеннаяПодсказка" id="44"/>
+							<SearchStringAddition name="ОсновныеПоказателиСтрокаПоиска" id="45">
+								<AdditionSource>
+									<Item>ОсновныеПоказатели</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОсновныеПоказателиСтрокаПоискаКонтекстноеМеню" id="46"/>
+								<ExtendedTooltip name="ОсновныеПоказателиСтрокаПоискаРасширеннаяПодсказка" id="47"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ОсновныеПоказателиСостояниеПросмотра" id="48">
+								<AdditionSource>
+									<Item>ОсновныеПоказатели</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОсновныеПоказателиСостояниеПросмотраКонтекстноеМеню" id="49"/>
+								<ExtendedTooltip name="ОсновныеПоказателиСостояниеПросмотраРасширеннаяПодсказка" id="50"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ОсновныеПоказателиУправлениеПоиском" id="51">
+								<AdditionSource>
+									<Item>ОсновныеПоказатели</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ОсновныеПоказателиУправлениеПоискомКонтекстноеМеню" id="52"/>
+								<ExtendedTooltip name="ОсновныеПоказателиУправлениеПоискомРасширеннаяПодсказка" id="53"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ОсновныеПоказателиНомерСтроки" id="54">
+									<DataPath>Объект.ОсновныеПоказатели.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОсновныеПоказателиНомерСтрокиКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="ОсновныеПоказателиНомерСтрокиРасширеннаяПодсказка" id="56"/>
+								</LabelField>
+								<InputField name="ОсновныеПоказателиДатаВыезда" id="57">
+									<DataPath>Объект.ОсновныеПоказатели.ДатаВыезда</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОсновныеПоказателиДатаВыездаКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="ОсновныеПоказателиДатаВыездаРасширеннаяПодсказка" id="59"/>
+								</InputField>
+								<InputField name="ОсновныеПоказателиДатаВъезда" id="60">
+									<DataPath>Объект.ОсновныеПоказатели.ДатаВъезда</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОсновныеПоказателиДатаВъездаКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="ОсновныеПоказателиДатаВъездаРасширеннаяПодсказка" id="62"/>
+								</InputField>
+								<InputField name="ОсновныеПоказателиПоказаниеСпидометраВыезд" id="63">
+									<DataPath>Объект.ОсновныеПоказатели.ПоказаниеСпидометраВыезд</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОсновныеПоказателиПоказаниеСпидометраВыездКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="ОсновныеПоказателиПоказаниеСпидометраВыездРасширеннаяПодсказка" id="65"/>
+								</InputField>
+								<InputField name="ОсновныеПоказателиПоказаниеСпидометраВъезд" id="66">
+									<DataPath>Объект.ОсновныеПоказатели.ПоказаниеСпидометраВъезд</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОсновныеПоказателиПоказаниеСпидометраВъездКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="ОсновныеПоказателиПоказаниеСпидометраВъездРасширеннаяПодсказка" id="68"/>
+								</InputField>
+								<InputField name="ОсновныеПоказателиТопливоВыезд" id="69">
+									<DataPath>Объект.ОсновныеПоказатели.ТопливоВыезд</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОсновныеПоказателиТопливоВыездКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="ОсновныеПоказателиТопливоВыездРасширеннаяПодсказка" id="71"/>
+								</InputField>
+								<InputField name="ОсновныеПоказателиТопливоПолучено" id="72">
+									<DataPath>Объект.ОсновныеПоказатели.ТопливоПолучено</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОсновныеПоказателиТопливоПолученоКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="ОсновныеПоказателиТопливоПолученоРасширеннаяПодсказка" id="74"/>
+								</InputField>
+								<InputField name="ОсновныеПоказателиТопливоВъезд" id="75">
+									<DataPath>Объект.ОсновныеПоказатели.ТопливоВъезд</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОсновныеПоказателиТопливоВъездКонтекстноеМеню" id="76"/>
+									<ExtendedTooltip name="ОсновныеПоказателиТопливоВъездРасширеннаяПодсказка" id="77"/>
+								</InputField>
+								<InputField name="ОсновныеПоказателиТопливоРасходФакт" id="78">
+									<DataPath>Объект.ОсновныеПоказатели.ТопливоРасходФакт</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОсновныеПоказателиТопливоРасходФактКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="ОсновныеПоказателиТопливоРасходФактРасширеннаяПодсказка" id="80"/>
+								</InputField>
+								<InputField name="ОсновныеПоказателиПробег" id="81">
+									<DataPath>Объект.ОсновныеПоказатели.Пробег</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОсновныеПоказателиПробегКонтекстноеМеню" id="82"/>
+									<ExtendedTooltip name="ОсновныеПоказателиПробегРасширеннаяПодсказка" id="83"/>
+								</InputField>
+								<InputField name="ОсновныеПоказателиТопливоРасходНорма" id="84">
+									<DataPath>Объект.ОсновныеПоказатели.ТопливоРасходНорма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОсновныеПоказателиТопливоРасходНормаКонтекстноеМеню" id="85"/>
+									<ExtendedTooltip name="ОсновныеПоказателиТопливоРасходНормаРасширеннаяПодсказка" id="86"/>
+								</InputField>
+								<InputField name="ОсновныеПоказателиПрицеп" id="87">
+									<DataPath>Объект.ОсновныеПоказатели.Прицеп</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОсновныеПоказателиПрицепКонтекстноеМеню" id="88"/>
+									<ExtendedTooltip name="ОсновныеПоказателиПрицепРасширеннаяПодсказка" id="89"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаЗаправки" id="90">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Заправки</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаЗаправкиРасширеннаяПодсказка" id="91"/>
+					<ChildItems>
+						<Table name="Заправки" id="92">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Заправки</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ЗаправкиКонтекстноеМеню" id="93"/>
+							<AutoCommandBar name="ЗаправкиКоманднаяПанель" id="94"/>
+							<ExtendedTooltip name="ЗаправкиРасширеннаяПодсказка" id="95"/>
+							<SearchStringAddition name="ЗаправкиСтрокаПоиска" id="96">
+								<AdditionSource>
+									<Item>Заправки</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗаправкиСтрокаПоискаКонтекстноеМеню" id="97"/>
+								<ExtendedTooltip name="ЗаправкиСтрокаПоискаРасширеннаяПодсказка" id="98"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ЗаправкиСостояниеПросмотра" id="99">
+								<AdditionSource>
+									<Item>Заправки</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗаправкиСостояниеПросмотраКонтекстноеМеню" id="100"/>
+								<ExtendedTooltip name="ЗаправкиСостояниеПросмотраРасширеннаяПодсказка" id="101"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ЗаправкиУправлениеПоиском" id="102">
+								<AdditionSource>
+									<Item>Заправки</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ЗаправкиУправлениеПоискомКонтекстноеМеню" id="103"/>
+								<ExtendedTooltip name="ЗаправкиУправлениеПоискомРасширеннаяПодсказка" id="104"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ЗаправкиНомерСтроки" id="105">
+									<DataPath>Объект.Заправки.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗаправкиНомерСтрокиКонтекстноеМеню" id="106"/>
+									<ExtendedTooltip name="ЗаправкиНомерСтрокиРасширеннаяПодсказка" id="107"/>
+								</LabelField>
+								<InputField name="ЗаправкиНоменклатура" id="108">
+									<DataPath>Объект.Заправки.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗаправкиНоменклатураКонтекстноеМеню" id="109"/>
+									<ExtendedTooltip name="ЗаправкиНоменклатураРасширеннаяПодсказка" id="110"/>
+								</InputField>
+								<InputField name="ЗаправкиКоличествоМест" id="111">
+									<DataPath>Объект.Заправки.КоличествоМест</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗаправкиКоличествоМестКонтекстноеМеню" id="112"/>
+									<ExtendedTooltip name="ЗаправкиКоличествоМестРасширеннаяПодсказка" id="113"/>
+								</InputField>
+								<InputField name="ЗаправкиЕдиницаИзмерения" id="114">
+									<DataPath>Объект.Заправки.ЕдиницаИзмерения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗаправкиЕдиницаИзмеренияКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="ЗаправкиЕдиницаИзмеренияРасширеннаяПодсказка" id="116"/>
+								</InputField>
+								<InputField name="ЗаправкиКоэффициент" id="117">
+									<DataPath>Объект.Заправки.Коэффициент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗаправкиКоэффициентКонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="ЗаправкиКоэффициентРасширеннаяПодсказка" id="119"/>
+								</InputField>
+								<InputField name="ЗаправкиКоличество" id="120">
+									<DataPath>Объект.Заправки.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗаправкиКоличествоКонтекстноеМеню" id="121"/>
+									<ExtendedTooltip name="ЗаправкиКоличествоРасширеннаяПодсказка" id="122"/>
+								</InputField>
+								<InputField name="ЗаправкиДокументОприходования" id="123">
+									<DataPath>Объект.Заправки.ДокументОприходования</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗаправкиДокументОприходованияКонтекстноеМеню" id="124"/>
+									<ExtendedTooltip name="ЗаправкиДокументОприходованияРасширеннаяПодсказка" id="125"/>
+								</InputField>
+								<InputField name="ЗаправкиСебестоимость" id="126">
+									<DataPath>Объект.Заправки.Себестоимость</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗаправкиСебестоимостьКонтекстноеМеню" id="127"/>
+									<ExtendedTooltip name="ЗаправкиСебестоимостьРасширеннаяПодсказка" id="128"/>
+								</InputField>
+								<InputField name="ЗаправкиСклад" id="129">
+									<DataPath>Объект.Заправки.Склад</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗаправкиСкладКонтекстноеМеню" id="130"/>
+									<ExtendedTooltip name="ЗаправкиСкладРасширеннаяПодсказка" id="131"/>
+								</InputField>
+								<InputField name="ЗаправкиСинхронизация" id="132">
+									<DataPath>Объект.Заправки.Синхронизация</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ЗаправкиСинхронизацияКонтекстноеМеню" id="133"/>
+									<ExtendedTooltip name="ЗаправкиСинхронизацияРасширеннаяПодсказка" id="134"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаПробег" id="135">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пробег</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаПробегРасширеннаяПодсказка" id="136"/>
+					<ChildItems>
+						<Table name="Пробег" id="137">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Пробег</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПробегКонтекстноеМеню" id="138"/>
+							<AutoCommandBar name="ПробегКоманднаяПанель" id="139"/>
+							<ExtendedTooltip name="ПробегРасширеннаяПодсказка" id="140"/>
+							<SearchStringAddition name="ПробегСтрокаПоиска" id="141">
+								<AdditionSource>
+									<Item>Пробег</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПробегСтрокаПоискаКонтекстноеМеню" id="142"/>
+								<ExtendedTooltip name="ПробегСтрокаПоискаРасширеннаяПодсказка" id="143"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПробегСостояниеПросмотра" id="144">
+								<AdditionSource>
+									<Item>Пробег</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПробегСостояниеПросмотраКонтекстноеМеню" id="145"/>
+								<ExtendedTooltip name="ПробегСостояниеПросмотраРасширеннаяПодсказка" id="146"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПробегУправлениеПоиском" id="147">
+								<AdditionSource>
+									<Item>Пробег</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПробегУправлениеПоискомКонтекстноеМеню" id="148"/>
+								<ExtendedTooltip name="ПробегУправлениеПоискомРасширеннаяПодсказка" id="149"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ПробегНомерСтроки" id="150">
+									<DataPath>Объект.Пробег.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПробегНомерСтрокиКонтекстноеМеню" id="151"/>
+									<ExtendedTooltip name="ПробегНомерСтрокиРасширеннаяПодсказка" id="152"/>
+								</LabelField>
+								<InputField name="ПробегВидПробега" id="153">
+									<DataPath>Объект.Пробег.ВидПробега</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПробегВидПробегаКонтекстноеМеню" id="154"/>
+									<ExtendedTooltip name="ПробегВидПробегаРасширеннаяПодсказка" id="155"/>
+								</InputField>
+								<InputField name="ПробегПробег" id="156">
+									<DataPath>Объект.Пробег.Пробег</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПробегПробегКонтекстноеМеню" id="157"/>
+									<ExtendedTooltip name="ПробегПробегРасширеннаяПодсказка" id="158"/>
+								</InputField>
+								<InputField name="ПробегСинхронизация" id="159">
+									<DataPath>Объект.Пробег.Синхронизация</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПробегСинхронизацияКонтекстноеМеню" id="160"/>
+									<ExtendedTooltip name="ПробегСинхронизацияРасширеннаяПодсказка" id="161"/>
+								</InputField>
+								<CheckBoxField name="ПробегУчитыватьКондиционер" id="162">
+									<DataPath>Объект.Пробег.УчитыватьКондиционер</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ПробегУчитыватьКондиционерКонтекстноеМеню" id="163"/>
+									<ExtendedTooltip name="ПробегУчитыватьКондиционерРасширеннаяПодсказка" id="164"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<InputField name="Ответственный" id="10">
+			<DataPath>Объект.Ответственный</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="Комментарий" id="13">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<UsualGroup name="Группа1" id="167">
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="168"/>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ПутевойЛист</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

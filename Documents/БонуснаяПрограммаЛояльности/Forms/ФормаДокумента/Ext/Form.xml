@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаНомерДата" id="32">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="33"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>от</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="БонуснаяПрограммаЛояльности" id="7">
+			<DataPath>Объект.БонуснаяПрограммаЛояльности</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="БонуснаяПрограммаЛояльностиКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="БонуснаяПрограммаЛояльностиРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<Table name="Баллы" id="10">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Баллы</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="БаллыКонтекстноеМеню" id="11"/>
+			<AutoCommandBar name="БаллыКоманднаяПанель" id="12"/>
+			<ExtendedTooltip name="БаллыРасширеннаяПодсказка" id="13"/>
+			<SearchStringAddition name="БаллыСтрокаПоиска" id="14">
+				<AdditionSource>
+					<Item>Баллы</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="БаллыСтрокаПоискаКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="БаллыСтрокаПоискаРасширеннаяПодсказка" id="16"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="БаллыСостояниеПросмотра" id="17">
+				<AdditionSource>
+					<Item>Баллы</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="БаллыСостояниеПросмотраКонтекстноеМеню" id="18"/>
+				<ExtendedTooltip name="БаллыСостояниеПросмотраРасширеннаяПодсказка" id="19"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="БаллыУправлениеПоиском" id="20">
+				<AdditionSource>
+					<Item>Баллы</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="БаллыУправлениеПоискомКонтекстноеМеню" id="21"/>
+				<ExtendedTooltip name="БаллыУправлениеПоискомРасширеннаяПодсказка" id="22"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="БаллыНомерСтроки" id="23">
+					<DataPath>Объект.Баллы.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="БаллыНомерСтрокиКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="БаллыНомерСтрокиРасширеннаяПодсказка" id="25"/>
+				</LabelField>
+				<InputField name="БаллыСуммаПродаж" id="26">
+					<DataPath>Объект.Баллы.СуммаПродаж</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="БаллыСуммаПродажКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="БаллыСуммаПродажРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="БаллыПроцентСкидки" id="29">
+					<DataPath>Объект.Баллы.ПроцентСкидки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="БаллыПроцентСкидкиКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="БаллыПроцентСкидкиРасширеннаяПодсказка" id="31"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="ГруппаПодвал" id="34">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПодвалРасширеннаяПодсказка" id="35"/>
+			<ChildItems>
+				<InputField name="Комментарий" id="36">
+					<DataPath>Объект.Комментарий</DataPath>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="37"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="38"/>
+				</InputField>
+				<InputField name="Ответственный" id="39">
+					<DataPath>Объект.Ответственный</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="40"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="41"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.БонуснаяПрограммаЛояльности</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

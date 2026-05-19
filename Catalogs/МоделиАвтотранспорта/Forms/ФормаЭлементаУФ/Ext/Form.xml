@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="" id="-1"/>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="НаименованиеПолное" id="7">
+			<DataPath>Объект.НаименованиеПолное</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеПолноеКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="НаименованиеПолноеРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="ТипДвигателя" id="10">
+			<DataPath>Объект.ТипДвигателя</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ТипДвигателяКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ТипДвигателяРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="ПредставлениеТоплива" id="13">
+			<DataPath>Объект.ПредставлениеТоплива</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПредставлениеТопливаКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ПредставлениеТопливаРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<Table name="НормыТоплива" id="16">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.НормыТоплива</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="НормыТопливаКонтекстноеМеню" id="17"/>
+			<AutoCommandBar name="НормыТопливаКоманднаяПанель" id="18"/>
+			<ExtendedTooltip name="НормыТопливаРасширеннаяПодсказка" id="19"/>
+			<SearchStringAddition name="НормыТопливаСтрокаПоиска" id="20">
+				<AdditionSource>
+					<Item>НормыТоплива</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="НормыТопливаСтрокаПоискаКонтекстноеМеню" id="21"/>
+				<ExtendedTooltip name="НормыТопливаСтрокаПоискаРасширеннаяПодсказка" id="22"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="НормыТопливаСостояниеПросмотра" id="23">
+				<AdditionSource>
+					<Item>НормыТоплива</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="НормыТопливаСостояниеПросмотраКонтекстноеМеню" id="24"/>
+				<ExtendedTooltip name="НормыТопливаСостояниеПросмотраРасширеннаяПодсказка" id="25"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="НормыТопливаУправлениеПоиском" id="26">
+				<AdditionSource>
+					<Item>НормыТоплива</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="НормыТопливаУправлениеПоискомКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="НормыТопливаУправлениеПоискомРасширеннаяПодсказка" id="28"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="НормыТопливаНомерСтроки" id="29">
+					<DataPath>Объект.НормыТоплива.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НормыТопливаНомерСтрокиКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="НормыТопливаНомерСтрокиРасширеннаяПодсказка" id="31"/>
+				</LabelField>
+				<InputField name="НормыТопливаВидНормыРасходаТоплива" id="32">
+					<DataPath>Объект.НормыТоплива.ВидНормыРасходаТоплива</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НормыТопливаВидНормыРасходаТопливаКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="НормыТопливаВидНормыРасходаТопливаРасширеннаяПодсказка" id="34"/>
+				</InputField>
+				<InputField name="НормыТопливаТопливо" id="35">
+					<DataPath>Объект.НормыТоплива.Топливо</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НормыТопливаТопливоКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="НормыТопливаТопливоРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="НормыТопливаКоличество" id="38">
+					<DataPath>Объект.НормыТоплива.Количество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НормыТопливаКоличествоКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="НормыТопливаКоличествоРасширеннаяПодсказка" id="40"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.МоделиАвтотранспорта</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

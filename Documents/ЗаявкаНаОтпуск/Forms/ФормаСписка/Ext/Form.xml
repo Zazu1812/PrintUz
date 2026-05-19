@@ -1,0 +1,834 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Width>85</Width>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<Customizable>false</Customizable>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<CommandSet>
+		<ExcludedCommand>Post</ExcludedCommand>
+		<ExcludedCommand>UndoPosting</ExcludedCommand>
+	</CommandSet>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<ButtonGroup name="ГруппаУтвердить" id="16">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа утвердить</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа утвердить</v8:content>
+					</v8:item>
+				</ToolTip>
+				<ExtendedTooltip name="ГруппаУтвердитьРасширеннаяПодсказка" id="39"/>
+				<ChildItems>
+					<Button name="Утвердить" id="17">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Утвердить</CommandName>
+						<ExtendedTooltip name="УтвердитьРасширеннаяПодсказка" id="40"/>
+					</Button>
+					<Button name="Отклонить" id="18">
+						<Type>CommandBarButton</Type>
+						<Representation>PictureAndText</Representation>
+						<CommandName>Form.Command.Отклонить</CommandName>
+						<ExtendedTooltip name="ОтклонитьРасширеннаяПодсказка" id="41"/>
+					</Button>
+					<Button name="ОтменитьРешение" id="19">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ОтменитьРешение</CommandName>
+						<ExtendedTooltip name="ОтменитьРешениеРасширеннаяПодсказка" id="42"/>
+					</Button>
+				</ChildItems>
+			</ButtonGroup>
+			<ButtonGroup name="ГруппаПередатьРуководителю" id="20">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа передать руководителю</v8:content>
+					</v8:item>
+				</Title>
+				<ToolTip>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Группа передать руководителю</v8:content>
+					</v8:item>
+				</ToolTip>
+				<ExtendedTooltip name="ГруппаПередатьРуководителюРасширеннаяПодсказка" id="43"/>
+				<ChildItems>
+					<Button name="ПередатьРуководителю" id="21">
+						<Type>CommandBarButton</Type>
+						<DefaultButton>true</DefaultButton>
+						<CommandName>Form.Command.ПередатьРуководителю</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Подать на утверждение</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ПередатьРуководителюРасширеннаяПодсказка" id="44"/>
+					</Button>
+					<Button name="Отозвать" id="22">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Отозвать</CommandName>
+						<ExtendedTooltip name="ОтозватьРасширеннаяПодсказка" id="45"/>
+					</Button>
+				</ChildItems>
+			</ButtonGroup>
+			<Button name="ФормаДокументОтсутствияНаРабочемМестеСоздатьНаОсновании" id="37">
+				<Type>CommandBarButton</Type>
+				<Representation>PictureAndText</Representation>
+				<CommandName>0</CommandName>
+				<DataPath>~Items.СписокДокументов.CurrentData.Ref</DataPath>
+				<Picture>
+					<xr:Ref>StdPicture.CreateListItem</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Отсутствие</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="ФормаДокументОтсутствияНаРабочемМестеСоздатьНаОснованииРасширеннаяПодсказка" id="46"/>
+			</Button>
+			<Button name="ФормаОбработкаВводРегламентированныхКадровыхДокументовНаОснованииСоздатьНаОсновании" id="38">
+				<Type>CommandBarButton</Type>
+				<CommandName>0</CommandName>
+				<DataPath>~Items.СписокДокументов.CurrentData.Ref</DataPath>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Фактический отпуск</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="ФормаОбработкаВводРегламентированныхКадровыхДокументовНаОснованииСоздатьНаОснованииРасширеннаяПодсказка" id="47"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeLoadDataFromSettingsAtServer">ПередЗагрузкойДанныхИзНастроекНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаОтборыСписков" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа отборы списков</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа отборы списков</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>false</HorizontalStretch>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОтборыСписковРасширеннаяПодсказка" id="48"/>
+			<ChildItems>
+				<InputField name="ПоОрганизации" id="31">
+					<DataPath>ПоОрганизации</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация</v8:content>
+						</v8:item>
+					</Title>
+					<ClearButton>true</ClearButton>
+					<ContextMenu name="ПоОрганизацииКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ПоОрганизацииРасширеннаяПодсказка" id="49"/>
+					<Events>
+						<Event name="OnChange">ПоОрганизацииПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ПоПодразделению" id="25">
+					<DataPath>ПоПодразделению</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подразделение</v8:content>
+						</v8:item>
+					</Title>
+					<ClearButton>true</ClearButton>
+					<ContextMenu name="ПоПодразделениюКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="ПоПодразделениюРасширеннаяПодсказка" id="50"/>
+					<Events>
+						<Event name="OnChange">ПоПодразделениюПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ПоСостоянию" id="27">
+					<DataPath>ПоСостоянию</DataPath>
+					<TitleLocation>None</TitleLocation>
+					<Width>25</Width>
+					<ChoiceButton>false</ChoiceButton>
+					<ClearButton>false</ClearButton>
+					<SpinButton>false</SpinButton>
+					<OpenButton>false</OpenButton>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ChoiceList>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Все заявки</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:decimal">0</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Только неподготовленные</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:decimal">1</Value>
+							</xr:Value>
+						</xr:Item>
+						<xr:Item>
+							<xr:Presentation/>
+							<xr:CheckState>0</xr:CheckState>
+							<xr:Value xsi:type="FormChoiceListDesTimeValue">
+								<Presentation>
+									<v8:item>
+										<v8:lang>ru</v8:lang>
+										<v8:content>Только неутвержденные</v8:content>
+									</v8:item>
+								</Presentation>
+								<Value xsi:type="xs:decimal">2</Value>
+							</xr:Value>
+						</xr:Item>
+					</ChoiceList>
+					<ChoiceListButton>true</ChoiceListButton>
+					<ContextMenu name="ПоСостояниюКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="ПоСостояниюРасширеннаяПодсказка" id="51"/>
+					<Events>
+						<Event name="OnChange">ПоСостояниюПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="СписокДокументов" id="1">
+			<Representation>List</Representation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<DefaultItem>true</DefaultItem>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>~Список.ИндексКартинки</RowPictureDataPath>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокДокументовКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="СписокДокументовКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокДокументовРасширеннаяПодсказка" id="52"/>
+			<SearchStringAddition name="СписокДокументовСтрокаПоиска" id="53">
+				<AdditionSource>
+					<Item>СписокДокументов</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокДокументовСтрокаПоискаКонтекстноеМеню" id="54"/>
+				<ExtendedTooltip name="СписокДокументовСтрокаПоискаРасширеннаяПодсказка" id="55"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокДокументовСостояниеПросмотра" id="56">
+				<AdditionSource>
+					<Item>СписокДокументов</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокДокументовСостояниеПросмотраКонтекстноеМеню" id="57"/>
+				<ExtendedTooltip name="СписокДокументовСостояниеПросмотраРасширеннаяПодсказка" id="58"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокДокументовУправлениеПоиском" id="59">
+				<AdditionSource>
+					<Item>СписокДокументов</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокДокументовУправлениеПоискомКонтекстноеМеню" id="60"/>
+				<ExtendedTooltip name="СписокДокументовУправлениеПоискомРасширеннаяПодсказка" id="61"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="Дата" id="4">
+					<DataPath>~Список.Date</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="62"/>
+				</LabelField>
+				<LabelField name="Номер" id="6">
+					<DataPath>~Список.Number</DataPath>
+					<ContextMenu name="НомерКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="63"/>
+				</LabelField>
+				<LabelField name="Организация" id="34">
+					<DataPath>~Список.Организация</DataPath>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="64"/>
+				</LabelField>
+				<LabelField name="Подразделение" id="29">
+					<DataPath>~Список.Подразделение</DataPath>
+					<ContextMenu name="ПодразделениеКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="65"/>
+				</LabelField>
+				<LabelField name="ФизЛицо" id="8">
+					<DataPath>~Список.ФизЛицо</DataPath>
+					<ContextMenu name="ФизЛицоКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="ФизЛицоРасширеннаяПодсказка" id="66"/>
+				</LabelField>
+				<LabelField name="ДатаНачала" id="10">
+					<DataPath>~Список.ДатаНачала</DataPath>
+					<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ДатаНачалаРасширеннаяПодсказка" id="67"/>
+				</LabelField>
+				<LabelField name="ДатаОкончания" id="12">
+					<DataPath>~Список.ДатаОкончания</DataPath>
+					<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="ДатаОкончанияРасширеннаяПодсказка" id="68"/>
+				</LabelField>
+				<LabelField name="СостояниеЗаявки" id="14">
+					<DataPath>~Список.СостояниеЗаявки</DataPath>
+					<ContextMenu name="СостояниеЗаявкиКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="СостояниеЗаявкиРасширеннаяПодсказка" id="69"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ЗаявкаНаОтпуск.Ссылка,
+	ЕСТЬNULL(СотрудникиОрганизаций.Сотрудник, Сотрудники.Сотрудник) КАК Сотрудник,
+	ЕСТЬNULL(СотрудникиОрганизаций.Организация, Сотрудники.Организация) КАК Организация,
+	ВЫБОР
+		КОГДА ЗаявкаНаОтпуск.СостояниеУтверждения = ЗНАЧЕНИЕ(Перечисление.СостоянияУтверждения.Утвержден)
+			ТОГДА ВЫБОР
+					КОГДА ОтсутствияНаРабочемМесте.Ссылка ЕСТЬ НЕ NULL 
+								И Константы.ПланироватьЗанятостьСотрудниковПоЦентрамОтветственности
+							ИЛИ ОтпускаОрганизаций.Ссылка ЕСТЬ НЕ NULL 
+								И Константы.ПланироватьЗанятостьСотрудниковПоСтруктуреЮридическихЛиц
+						ТОГДА "Утверждена, введен фактический отпуск"
+					ИНАЧЕ "Утверждена"
+				КОНЕЦ
+		КОГДА ЗаявкаНаОтпуск.СостояниеУтверждения = ЗНАЧЕНИЕ(Перечисление.СостоянияУтверждения.Отклонен)
+			ТОГДА "Отклонена"
+		КОГДА ЗаявкаНаОтпуск.СостояниеУтверждения = ЗНАЧЕНИЕ(Перечисление.СостоянияУтверждения.НеУтвержден)
+			ТОГДА "Подготовлена, не утверждена"
+		ИНАЧЕ ВЫБОР
+				КОГДА ЗаявкаНаОтпуск.ФизЛицо = ЗНАЧЕНИЕ(Справочник.ФизическиеЛица.ПустаяСсылка)
+						ИЛИ ЗаявкаНаОтпуск.ДатаНачала = ДАТАВРЕМЯ(1, 1, 1)
+						ИЛИ ЗаявкаНаОтпуск.ДатаОкончания = ДАТАВРЕМЯ(1, 1, 1)
+					ТОГДА "Не заполнена"
+				ИНАЧЕ "Заполнена"
+			КОНЕЦ
+	КОНЕЦ КАК СостояниеЗаявки,
+	ВЫБОР
+		КОГДА ЗаявкаНаОтпуск.СостояниеУтверждения = ЗНАЧЕНИЕ(Перечисление.СостоянияУтверждения.Утвержден)
+			ТОГДА ВЫБОР
+					КОГДА ОтсутствияНаРабочемМесте.Ссылка ЕСТЬ НЕ NULL 
+								И Константы.ПланироватьЗанятостьСотрудниковПоЦентрамОтветственности
+							ИЛИ ОтпускаОрганизаций.Ссылка ЕСТЬ НЕ NULL 
+								И Константы.ПланироватьЗанятостьСотрудниковПоСтруктуреЮридическихЛиц
+						ТОГДА 7
+					ИНАЧЕ 6
+				КОНЕЦ
+		КОГДА ЗаявкаНаОтпуск.СостояниеУтверждения = ЗНАЧЕНИЕ(Перечисление.СостоянияУтверждения.Отклонен)
+			ТОГДА 5
+		КОГДА ЗаявкаНаОтпуск.СостояниеУтверждения = ЗНАЧЕНИЕ(Перечисление.СостоянияУтверждения.НеУтвержден)
+			ТОГДА 4
+		ИНАЧЕ ВЫБОР
+				КОГДА ЗаявкаНаОтпуск.ФизЛицо = ЗНАЧЕНИЕ(Справочник.ФизическиеЛица.ПустаяСсылка)
+						ИЛИ ЗаявкаНаОтпуск.ДатаНачала = ДАТАВРЕМЯ(1, 1, 1)
+						ИЛИ ЗаявкаНаОтпуск.ДатаОкончания = ДАТАВРЕМЯ(1, 1, 1)
+					ТОГДА 1
+				ИНАЧЕ 3
+			КОНЕЦ
+	КОНЕЦ КАК ИндексСостояния,
+	ВЫБОР
+		КОГДА ЗаявкаНаОтпуск.СостояниеУтверждения = ЗНАЧЕНИЕ(Перечисление.СостоянияУтверждения.ПустаяСсылка)
+			ТОГДА 1
+		КОГДА ЗаявкаНаОтпуск.СостояниеУтверждения = ЗНАЧЕНИЕ(Перечисление.СостоянияУтверждения.НеУтвержден)
+			ТОГДА 2
+		ИНАЧЕ 3
+	КОНЕЦ КАК ИндексСостоянияОтбора,
+	ВЫБОР
+		КОГДА ЗаявкаНаОтпуск.ПометкаУдаления
+			ТОГДА 4
+		ИНАЧЕ ВЫБОР
+				КОГДА ЗаявкаНаОтпуск.СостояниеУтверждения = ЗНАЧЕНИЕ(Перечисление.СостоянияУтверждения.Утвержден)
+					ТОГДА 0
+				КОГДА ЗаявкаНаОтпуск.СостояниеУтверждения = ЗНАЧЕНИЕ(Перечисление.СостоянияУтверждения.Отклонен)
+					ТОГДА 1
+				КОГДА ЗаявкаНаОтпуск.СостояниеУтверждения = ЗНАЧЕНИЕ(Перечисление.СостоянияУтверждения.НеУтвержден)
+					ТОГДА 2
+				ИНАЧЕ 3
+			КОНЕЦ
+	КОНЕЦ КАК ИндексКартинки,
+	ЗаявкаНаОтпуск.ПометкаУдаления,
+	ЗаявкаНаОтпуск.Номер,
+	ЗаявкаНаОтпуск.Дата,
+	ЗаявкаНаОтпуск.Проведен,
+	ФизическиеЛица.ТекущееПодразделениеКомпании КАК Подразделение,
+	ЗаявкаНаОтпуск.ФизЛицо КАК ФизЛицо,
+	ЗаявкаНаОтпуск.Ответственный,
+	ЗаявкаНаОтпуск.ДатаНачала,
+	ЗаявкаНаОтпуск.ДатаОкончания,
+	ЗаявкаНаОтпуск.СостояниеУтверждения,
+	ЗаявкаНаОтпуск.МоментВремени
+ИЗ
+	Документ.ЗаявкаНаОтпуск КАК ЗаявкаНаОтпуск
+		ЛЕВОЕ СОЕДИНЕНИЕ Справочник.ФизическиеЛица КАК ФизическиеЛица
+		ПО ЗаявкаНаОтпуск.ФизЛицо = ФизическиеЛица.Ссылка
+		ЛЕВОЕ СОЕДИНЕНИЕ Константы КАК Константы
+		ПО (ИСТИНА)
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			МАКСИМУМ(СотрудникиОрганизаций.Ссылка) КАК Сотрудник,
+			СотрудникиОрганизаций.Физлицо КАК Физлицо,
+			СотрудникиОрганизаций.Организация КАК Организация,
+			ДокументЗаявкаНаОтпуск.Ссылка КАК Заявка
+		ИЗ
+			Документ.ЗаявкаНаОтпуск КАК ДокументЗаявкаНаОтпуск
+				ВНУТРЕННЕЕ СОЕДИНЕНИЕ Справочник.СотрудникиОрганизаций КАК СотрудникиОрганизаций
+				ПО ДокументЗаявкаНаОтпуск.ФизЛицо = СотрудникиОрганизаций.Физлицо
+		ГДЕ
+			(СотрудникиОрганизаций.ДатаУвольнения &gt;= ДокументЗаявкаНаОтпуск.ДатаНачала
+					ИЛИ СотрудникиОрганизаций.ДатаУвольнения = ДАТАВРЕМЯ(1, 1, 1))
+		
+		СГРУППИРОВАТЬ ПО
+			СотрудникиОрганизаций.Физлицо,
+			СотрудникиОрганизаций.Организация,
+			ДокументЗаявкаНаОтпуск.Ссылка) КАК СотрудникиОрганизаций
+		ПО (ВЫБОР
+				КОГДА Константы.ПланироватьЗанятостьСотрудниковПоЦентрамОтветственности
+						ИЛИ &amp;Организация = ЗНАЧЕНИЕ(Справочник.Организации.ПустаяСсылка)
+					ТОГДА ЛОЖЬ
+				ИНАЧЕ ЗаявкаНаОтпуск.ФизЛицо = СотрудникиОрганизаций.Физлицо
+						И ЗаявкаНаОтпуск.Ссылка = СотрудникиОрганизаций.Заявка
+			КОНЕЦ)
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			ПриоритетыСотрудников.Сотрудник КАК Сотрудник,
+			ПриоритетыСотрудников.Физлицо КАК Физлицо,
+			ПриоритетыСотрудников.Организация КАК Организация,
+			ПриоритетыСотрудников.ПодразделениеОрганизации КАК ПодразделениеОрганизации
+		ИЗ
+			(ВЫБРАТЬ
+				РаботникиОсновноеМесто.Сотрудник КАК Сотрудник,
+				РаботникиОсновноеМесто.ФизЛицо КАК Физлицо,
+				РаботникиОсновноеМесто.ПодразделениеОрганизации КАК ПодразделениеОрганизации,
+				РаботникиОсновноеМесто.Организация КАК Организация,
+				ВЫБОР
+					КОГДА РаботникиОсновноеМесто.Сотрудник.Актуальность
+						ТОГДА ВЫБОР
+								КОГДА РаботникиОсновноеМесто.ВидЗанятости = ЗНАЧЕНИЕ(Перечисление.ВидыЗанятостиВОрганизации.ОсновноеМестоРаботы)
+									ТОГДА ВЫБОР
+											КОГДА РаботникиОсновноеМесто.ДатаУвольнения = ДАТАВРЕМЯ(1, 1, 1)
+												ТОГДА 1
+											ИНАЧЕ 5
+										КОНЕЦ
+								КОГДА РаботникиОсновноеМесто.ВидЗанятости = ЗНАЧЕНИЕ(Перечисление.ВидыЗанятостиВОрганизации.Совместительство)
+									ТОГДА ВЫБОР
+											КОГДА РаботникиОсновноеМесто.ДатаУвольнения = ДАТАВРЕМЯ(1, 1, 1)
+												ТОГДА 2
+											ИНАЧЕ 6
+										КОНЕЦ
+								ИНАЧЕ ВЫБОР
+										КОГДА РаботникиОсновноеМесто.ДатаУвольнения = ДАТАВРЕМЯ(1, 1, 1)
+											ТОГДА 9
+										ИНАЧЕ 11
+									КОНЕЦ
+							КОНЕЦ
+					ИНАЧЕ ВЫБОР
+							КОГДА РаботникиОсновноеМесто.ВидЗанятости = ЗНАЧЕНИЕ(Перечисление.ВидыЗанятостиВОрганизации.ОсновноеМестоРаботы)
+								ТОГДА ВЫБОР
+										КОГДА РаботникиОсновноеМесто.ДатаУвольнения = ДАТАВРЕМЯ(1, 1, 1)
+											ТОГДА 3
+										ИНАЧЕ 7
+									КОНЕЦ
+							КОГДА РаботникиОсновноеМесто.ВидЗанятости = ЗНАЧЕНИЕ(Перечисление.ВидыЗанятостиВОрганизации.Совместительство)
+								ТОГДА ВЫБОР
+										КОГДА РаботникиОсновноеМесто.ДатаУвольнения = ДАТАВРЕМЯ(1, 1, 1)
+											ТОГДА 4
+										ИНАЧЕ 8
+									КОНЕЦ
+							ИНАЧЕ ВЫБОР
+									КОГДА РаботникиОсновноеМесто.ДатаУвольнения = ДАТАВРЕМЯ(1, 1, 1)
+										ТОГДА 10
+									ИНАЧЕ 12
+								КОНЕЦ
+						КОНЕЦ
+				КОНЕЦ КАК Приоритет
+			ИЗ
+				(ВЫБРАТЬ
+					СотрудникиОрганизаций.Ссылка КАК Сотрудник,
+					СотрудникиОрганизаций.Физлицо КАК ФизЛицо,
+					СотрудникиОрганизаций.ТекущееОбособленноеПодразделение КАК Организация,
+					СотрудникиОрганизаций.ТекущееПодразделениеОрганизации КАК ПодразделениеОрганизации,
+					СотрудникиОрганизаций.ВидЗанятости КАК ВидЗанятости,
+					СотрудникиОрганизаций.ДатаУвольнения КАК ДатаУвольнения
+				ИЗ
+					Справочник.СотрудникиОрганизаций КАК СотрудникиОрганизаций
+				ГДЕ
+					(НЕ СотрудникиОрганизаций.ДатаПриемаНаРаботу = ДАТАВРЕМЯ(1, 1, 1))
+					И СотрудникиОрганизаций.ВидДоговора = ЗНАЧЕНИЕ(Перечисление.ВидыДоговоровСФизЛицами.ТрудовойДоговор)) КАК РаботникиОсновноеМесто) КАК ПриоритетыСотрудников
+				ВНУТРЕННЕЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+					ПриоритетыСотрудников.Физлицо КАК ФизЛицо,
+					МИНИМУМ(ПриоритетыСотрудников.Приоритет) КАК Приоритет
+				ИЗ
+					(ВЫБРАТЬ
+						РаботникиОсновноеМесто.Сотрудник КАК Сотрудник,
+						РаботникиОсновноеМесто.ФизЛицо КАК Физлицо,
+						РаботникиОсновноеМесто.ПодразделениеОрганизации КАК ПодразделениеОрганизации,
+						РаботникиОсновноеМесто.Организация КАК Организация,
+						ВЫБОР
+							КОГДА РаботникиОсновноеМесто.Сотрудник.Актуальность
+								ТОГДА ВЫБОР
+										КОГДА РаботникиОсновноеМесто.ВидЗанятости = ЗНАЧЕНИЕ(Перечисление.ВидыЗанятостиВОрганизации.ОсновноеМестоРаботы)
+											ТОГДА ВЫБОР
+													КОГДА РаботникиОсновноеМесто.ДатаУвольнения = ДАТАВРЕМЯ(1, 1, 1)
+														ТОГДА 1
+													ИНАЧЕ 5
+												КОНЕЦ
+										КОГДА РаботникиОсновноеМесто.ВидЗанятости = ЗНАЧЕНИЕ(Перечисление.ВидыЗанятостиВОрганизации.Совместительство)
+											ТОГДА ВЫБОР
+													КОГДА РаботникиОсновноеМесто.ДатаУвольнения = ДАТАВРЕМЯ(1, 1, 1)
+														ТОГДА 2
+													ИНАЧЕ 6
+												КОНЕЦ
+										ИНАЧЕ ВЫБОР
+												КОГДА РаботникиОсновноеМесто.ДатаУвольнения = ДАТАВРЕМЯ(1, 1, 1)
+													ТОГДА 9
+												ИНАЧЕ 11
+											КОНЕЦ
+									КОНЕЦ
+							ИНАЧЕ ВЫБОР
+									КОГДА РаботникиОсновноеМесто.ВидЗанятости = ЗНАЧЕНИЕ(Перечисление.ВидыЗанятостиВОрганизации.ОсновноеМестоРаботы)
+										ТОГДА ВЫБОР
+												КОГДА РаботникиОсновноеМесто.ДатаУвольнения = ДАТАВРЕМЯ(1, 1, 1)
+													ТОГДА 3
+												ИНАЧЕ 7
+											КОНЕЦ
+									КОГДА РаботникиОсновноеМесто.ВидЗанятости = ЗНАЧЕНИЕ(Перечисление.ВидыЗанятостиВОрганизации.Совместительство)
+										ТОГДА ВЫБОР
+												КОГДА РаботникиОсновноеМесто.ДатаУвольнения = ДАТАВРЕМЯ(1, 1, 1)
+													ТОГДА 4
+												ИНАЧЕ 8
+											КОНЕЦ
+									ИНАЧЕ ВЫБОР
+											КОГДА РаботникиОсновноеМесто.ДатаУвольнения = ДАТАВРЕМЯ(1, 1, 1)
+												ТОГДА 10
+											ИНАЧЕ 12
+										КОНЕЦ
+								КОНЕЦ
+						КОНЕЦ КАК Приоритет
+					ИЗ
+						(ВЫБРАТЬ
+							СотрудникиОрганизаций.Ссылка КАК Сотрудник,
+							СотрудникиОрганизаций.Физлицо КАК ФизЛицо,
+							СотрудникиОрганизаций.ТекущееОбособленноеПодразделение КАК Организация,
+							СотрудникиОрганизаций.ТекущееПодразделениеОрганизации КАК ПодразделениеОрганизации,
+							СотрудникиОрганизаций.ВидЗанятости КАК ВидЗанятости,
+							СотрудникиОрганизаций.ДатаУвольнения КАК ДатаУвольнения
+						ИЗ
+							Справочник.СотрудникиОрганизаций КАК СотрудникиОрганизаций
+						ГДЕ
+							(НЕ СотрудникиОрганизаций.ДатаПриемаНаРаботу = ДАТАВРЕМЯ(1, 1, 1))
+							И СотрудникиОрганизаций.ВидДоговора = ЗНАЧЕНИЕ(Перечисление.ВидыДоговоровСФизЛицами.ТрудовойДоговор)) КАК РаботникиОсновноеМесто) КАК ПриоритетыСотрудников
+				
+				СГРУППИРОВАТЬ ПО
+					ПриоритетыСотрудников.Физлицо) КАК ПриоритетыСотрудников2
+				ПО ПриоритетыСотрудников.Физлицо = ПриоритетыСотрудников2.ФизЛицо
+					И ПриоритетыСотрудников.Приоритет = ПриоритетыСотрудников2.Приоритет) КАК Сотрудники
+		ПО (&amp;Организация = ЗНАЧЕНИЕ(Справочник.Организации.ПустаяСсылка))
+			И ЗаявкаНаОтпуск.ФизЛицо = Сотрудники.Физлицо
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ОтсутствияНаРабочемМесте КАК ОтсутствияНаРабочемМесте
+		ПО ЗаявкаНаОтпуск.ФизЛицо = ОтсутствияНаРабочемМесте.Физлицо
+			И (ОтсутствияНаРабочемМесте.Проведен)
+			И (ОтсутствияНаРабочемМесте.ДатаНачала &lt;= КОНЕЦПЕРИОДА(ЗаявкаНаОтпуск.ДатаОкончания, ДЕНЬ))
+			И (ОтсутствияНаРабочемМесте.ДатаОкончания &gt;= ЗаявкаНаОтпуск.ДатаНачала)
+			И (ОтсутствияНаРабочемМесте.ПричинаОтсутствия = ЗНАЧЕНИЕ(Справочник.ПричиныОтсутствияНаРаботе.ЕжегодныйОтпуск))
+			И (Константы.ПланироватьЗанятостьСотрудниковПоЦентрамОтветственности)
+		ЛЕВОЕ СОЕДИНЕНИЕ Документ.ОтпускаОрганизаций.РаботникиОрганизации КАК ОтпускаОрганизаций
+		ПО (ВЫБОР
+				КОГДА &amp;Организация = ЗНАЧЕНИЕ(Справочник.Организации.ПустаяСсылка)
+					ТОГДА Сотрудники.Сотрудник = ОтпускаОрганизаций.Сотрудник
+				ИНАЧЕ СотрудникиОрганизаций.Сотрудник = ОтпускаОрганизаций.Сотрудник
+			КОНЕЦ)
+			И (ОтпускаОрганизаций.Ссылка.Проведен)
+			И (ОтпускаОрганизаций.ДатаНачала &lt;= КОНЕЦПЕРИОДА(ЗаявкаНаОтпуск.ДатаОкончания, ДЕНЬ))
+			И (ОтпускаОрганизаций.ДатаОкончания &gt;= ЗаявкаНаОтпуск.ДатаНачала)
+			И (Константы.ПланироватьЗанятостьСотрудниковПоСтруктуреЮридическихЛиц)</QueryText>
+				<MainTable>Document.ЗаявкаНаОтпуск</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="ПоПодразделению" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По подразделению</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Подразделения</v8:Type>
+			</Type>
+			<Save>
+				<Field>ПоПодразделению</Field>
+			</Save>
+			<FunctionalOptions>
+				<Item>69d4b060-1e85-4be8-be07-8838a246ebc9</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="ПоСостоянию" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По состоянию</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<Save>
+				<Field>ПоСостоянию</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="СостояниеНеУтвержден" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Состояние не утвержден</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СостояниеОтклонен" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Состояние отклонен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СостояниеУтвержден" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Состояние утвержден</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоОрганизации" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По организации</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+			<Save>
+				<Field>ПоОрганизации</Field>
+			</Save>
+			<FunctionalOptions>
+				<Item>cbe2e473-432d-476b-8848-ef726a992ea6</Item>
+			</FunctionalOptions>
+		</Attribute>
+		<Attribute name="ПланироватьЗанятостьСотрудниковПоЦентрамОтветственности" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Планировать занятость сотрудников по центрам ответственности</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Отклонить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отклонить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отклонить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Use>
+				<xr:Common>false</xr:Common>
+			</Use>
+			<Action>Отклонить</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОтменитьРешение" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить решение</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить решение</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Use>
+				<xr:Common>false</xr:Common>
+			</Use>
+			<Action>ОтменитьРешение</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Отозвать" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отозвать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отозвать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Use>
+				<xr:Common>false</xr:Common>
+			</Use>
+			<Action>Отозвать</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПередатьРуководителю" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Передать руководителю</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Передать руководителю</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Use>
+				<xr:Common>false</xr:Common>
+			</Use>
+			<Action>ПередатьРуководителю</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Утвердить" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Утвердить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Утвердить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Use>
+				<xr:Common>false</xr:Common>
+			</Use>
+			<Picture>
+				<xr:Ref>StdPicture.ExecuteTask</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Утвердить</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

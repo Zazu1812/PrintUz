@@ -1,0 +1,371 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Шапка" id="81">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ШапкаРасширеннаяПодсказка" id="82"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаНомерДата" id="67">
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа номер дата</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="68"/>
+					<ChildItems>
+						<InputField name="МесяцСтрока" id="7">
+							<DataPath>МесяцСтрока</DataPath>
+							<WarningOnEditRepresentation>DontShow</WarningOnEditRepresentation>
+							<EditMode>EnterOnInput</EditMode>
+							<VerticalStretch>false</VerticalStretch>
+							<SpinButton>true</SpinButton>
+							<ChoiceListButton>true</ChoiceListButton>
+							<ChoiceListHeight>14</ChoiceListHeight>
+							<BackColor>#E3FFCE</BackColor>
+							<ContextMenu name="МесяцСтрокаКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="МесяцСтрокаРасширеннаяПодсказка" id="9"/>
+							<Events>
+								<Event name="Tuning">МесяцСтрокаРегулирование</Event>
+								<Event name="StartListChoice">МесяцСтрокаНачалоВыбораИзСписка</Event>
+							</Events>
+						</InputField>
+						<InputField name="Организация" id="10">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="12"/>
+						</InputField>
+						<InputField name="МРОТ" id="19">
+							<DataPath>Объект.МРОТ</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="МРОТКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="МРОТРасширеннаяПодсказка" id="21"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПериодОрганизация" id="69">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа период организация</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа период организация</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПериодОрганизацияРасширеннаяПодсказка" id="70"/>
+					<ChildItems>
+						<InputField name="Дата" id="4">
+							<DataPath>Объект.Date</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+							<Events>
+								<Event name="OnChange">ДатаПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="Номер" id="1">
+							<DataPath>Объект.Number</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаГоризонтальная" id="71">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа горизонтальная</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа горизонтальная</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаГоризонтальнаяРасширеннаяПодсказка" id="72"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаСтавки" id="73">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа ставки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа ставки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаСтавкиРасширеннаяПодсказка" id="74"/>
+					<ChildItems>
+						<InputField name="Граница0" id="99">
+							<DataPath>Объект.Граница0</DataPath>
+							<ContextMenu name="Граница0КонтекстноеМеню" id="100"/>
+							<ExtendedTooltip name="Граница0РасширеннаяПодсказка" id="101"/>
+						</InputField>
+						<InputField name="Граница1" id="22">
+							<DataPath>Объект.Граница1</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="Граница1КонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="Граница1РасширеннаяПодсказка" id="24"/>
+						</InputField>
+						<InputField name="Граница2" id="25">
+							<DataPath>Объект.Граница2</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="Граница2КонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="Граница2РасширеннаяПодсказка" id="27"/>
+						</InputField>
+						<InputField name="Ставка0" id="102">
+							<DataPath>Объект.Ставка0</DataPath>
+							<ContextMenu name="Ставка0КонтекстноеМеню" id="103"/>
+							<ExtendedTooltip name="Ставка0РасширеннаяПодсказка" id="104"/>
+						</InputField>
+						<InputField name="Ставка1" id="28">
+							<DataPath>Объект.Ставка1</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="Ставка1КонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="Ставка1РасширеннаяПодсказка" id="30"/>
+						</InputField>
+						<InputField name="Ставка2" id="31">
+							<DataPath>Объект.Ставка2</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="Ставка2КонтекстноеМеню" id="32"/>
+							<ExtendedTooltip name="Ставка2РасширеннаяПодсказка" id="33"/>
+						</InputField>
+						<InputField name="Ставка3" id="34">
+							<DataPath>Объект.Ставка3</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="Ставка3КонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="Ставка3РасширеннаяПодсказка" id="36"/>
+						</InputField>
+						<InputField name="СтавкаИНПС" id="37">
+							<DataPath>Объект.СтавкаИНПС</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СтавкаИНПСКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="СтавкаИНПСРасширеннаяПодсказка" id="39"/>
+						</InputField>
+						<InputField name="Пенс_2_5" id="40">
+							<DataPath>Объект.Пенс_2_5</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="Пенс_2_5КонтекстноеМеню" id="41"/>
+							<ExtendedTooltip name="Пенс_2_5РасширеннаяПодсказка" id="42"/>
+						</InputField>
+						<InputField name="ЕСП_31" id="43">
+							<DataPath>Объект.ЕСП_31</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ЕСП_31КонтекстноеМеню" id="44"/>
+							<ExtendedTooltip name="ЕСП_31РасширеннаяПодсказка" id="45"/>
+						</InputField>
+						<InputField name="РазмерБазовогоЕСП" id="105">
+							<DataPath>Объект.РазмерБазовогоЕСП</DataPath>
+							<ContextMenu name="РазмерБазовогоЕСПКонтекстноеМеню" id="106"/>
+							<ExtendedTooltip name="РазмерБазовогоЕСПРасширеннаяПодсказка" id="107"/>
+						</InputField>
+						<InputField name="ПрофСоюз" id="46">
+							<DataPath>Объект.ПрофСоюз</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПрофСоюзКонтекстноеМеню" id="47"/>
+							<ExtendedTooltip name="ПрофСоюзРасширеннаяПодсказка" id="48"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаЧасы" id="75">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа часы</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа часы</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ChildItemsWidth>Equal</ChildItemsWidth>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаЧасыРасширеннаяПодсказка" id="76"/>
+					<ChildItems>
+						<InputField name="КоэфСверхУрочно" id="52">
+							<DataPath>Объект.КоэфСверхУрочно</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="КоэфСверхУрочноКонтекстноеМеню" id="53"/>
+							<ExtendedTooltip name="КоэфСверхУрочноРасширеннаяПодсказка" id="54"/>
+						</InputField>
+						<InputField name="КоэфНочные" id="55">
+							<DataPath>Объект.КоэфНочные</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="КоэфНочныеКонтекстноеМеню" id="56"/>
+							<ExtendedTooltip name="КоэфНочныеРасширеннаяПодсказка" id="57"/>
+						</InputField>
+						<UsualGroup name="ГруппаПятидневка" id="77">
+							<EnableContentChange>true</EnableContentChange>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Пятидневка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа пятидневка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="ГруппаПятидневкаРасширеннаяПодсказка" id="78"/>
+							<ChildItems>
+								<InputField name="КолвоЧасов" id="49">
+									<DataPath>Объект.КолвоЧасов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КолвоЧасовКонтекстноеМеню" id="50"/>
+									<ExtendedTooltip name="КолвоЧасовРасширеннаяПодсказка" id="51"/>
+								</InputField>
+								<InputField name="КолвоДней" id="58">
+									<DataPath>Объект.КолвоДней</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КолвоДнейКонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="КолвоДнейРасширеннаяПодсказка" id="60"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаШестидневка" id="83">
+							<EnableContentChange>true</EnableContentChange>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Шестидневка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа шестидневка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="ГруппаШестидневкаРасширеннаяПодсказка" id="84"/>
+						</UsualGroup>
+						<UsualGroup name="ГруппаШестидневка2" id="91">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Шестидневка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа шестидневка2</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="ГруппаШестидневка2РасширеннаяПодсказка" id="92"/>
+							<ChildItems>
+								<InputField name="КолвоЧасов6" id="96">
+									<DataPath>Объект.КолвоЧасов6</DataPath>
+									<ContextMenu name="КолвоЧасов6КонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="КолвоЧасов6РасширеннаяПодсказка" id="98"/>
+								</InputField>
+								<InputField name="КолвоДней6" id="93">
+									<DataPath>Объект.КолвоДней6</DataPath>
+									<ContextMenu name="КолвоДней6КонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="КолвоДней6РасширеннаяПодсказка" id="95"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Ответственный" id="13">
+			<DataPath>Объект.Ответственный</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="Комментарий" id="16">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="18"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ВводМРОТИСтавок</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+		<Attribute name="МесяцСтрока" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Месяц начисления</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>15</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<FillCheck>ShowError</FillCheck>
+		</Attribute>
+	</Attributes>
+</Form>

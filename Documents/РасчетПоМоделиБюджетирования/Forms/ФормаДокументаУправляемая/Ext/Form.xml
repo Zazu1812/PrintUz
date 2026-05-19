@@ -1,0 +1,524 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="" id="-1"/>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ДатаРасчета" id="7">
+			<DataPath>Объект.ДатаРасчета</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДатаРасчетаКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ДатаРасчетаРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="Сценарий" id="10">
+			<DataPath>Объект.Сценарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="СценарийКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="СценарийРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="УдалитьВидИсточникаДанныхДляРасчета" id="13">
+			<DataPath>Объект.УдалитьВидИсточникаДанныхДляРасчета</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="УдалитьВидИсточникаДанныхДляРасчетаКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="УдалитьВидИсточникаДанныхДляРасчетаРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<CheckBoxField name="ПересчитыватьРегламентно" id="16">
+			<DataPath>Объект.ПересчитыватьРегламентно</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПересчитыватьРегламентноКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ПересчитыватьРегламентноРасширеннаяПодсказка" id="18"/>
+		</CheckBoxField>
+		<InputField name="УдалитьИсточникДанныхДляРасчета" id="19">
+			<DataPath>Объект.УдалитьИсточникДанныхДляРасчета</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="УдалитьИсточникДанныхДляРасчетаКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="УдалитьИсточникДанныхДляРасчетаРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="УдалитьБюджетнаяОперация" id="22">
+			<DataPath>Объект.УдалитьБюджетнаяОперация</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="УдалитьБюджетнаяОперацияКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="УдалитьБюджетнаяОперацияРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<InputField name="Ответственный" id="25">
+			<DataPath>Объект.Ответственный</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="27"/>
+		</InputField>
+		<InputField name="Состояние" id="28">
+			<DataPath>Объект.Состояние</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="СостояниеКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="СостояниеРасширеннаяПодсказка" id="30"/>
+		</InputField>
+		<InputField name="Комментарий" id="31">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="33"/>
+		</InputField>
+		<InputField name="ОсновнойИсточникДанных" id="34">
+			<DataPath>Объект.ОсновнойИсточникДанных</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОсновнойИсточникДанныхКонтекстноеМеню" id="35"/>
+			<ExtendedTooltip name="ОсновнойИсточникДанныхРасширеннаяПодсказка" id="36"/>
+		</InputField>
+		<InputField name="КодОсновногоИсточника" id="37">
+			<DataPath>Объект.КодОсновногоИсточника</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодОсновногоИсточникаКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="КодОсновногоИсточникаРасширеннаяПодсказка" id="39"/>
+		</InputField>
+		<Pages name="Страницы" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="41"/>
+			<ChildItems>
+				<Page name="ГруппаПоказатели" id="42">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Показатели</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаПоказателиРасширеннаяПодсказка" id="43"/>
+					<ChildItems>
+						<Table name="Показатели" id="44">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Показатели</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ПоказателиКонтекстноеМеню" id="45"/>
+							<AutoCommandBar name="ПоказателиКоманднаяПанель" id="46"/>
+							<ExtendedTooltip name="ПоказателиРасширеннаяПодсказка" id="47"/>
+							<SearchStringAddition name="ПоказателиСтрокаПоиска" id="48">
+								<AdditionSource>
+									<Item>Показатели</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПоказателиСтрокаПоискаКонтекстноеМеню" id="49"/>
+								<ExtendedTooltip name="ПоказателиСтрокаПоискаРасширеннаяПодсказка" id="50"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ПоказателиСостояниеПросмотра" id="51">
+								<AdditionSource>
+									<Item>Показатели</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ПоказателиСостояниеПросмотраКонтекстноеМеню" id="52"/>
+								<ExtendedTooltip name="ПоказателиСостояниеПросмотраРасширеннаяПодсказка" id="53"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ПоказателиУправлениеПоиском" id="54">
+								<AdditionSource>
+									<Item>Показатели</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ПоказателиУправлениеПоискомКонтекстноеМеню" id="55"/>
+								<ExtendedTooltip name="ПоказателиУправлениеПоискомРасширеннаяПодсказка" id="56"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ПоказателиНомерСтроки" id="57">
+									<DataPath>Объект.Показатели.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПоказателиНомерСтрокиКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="ПоказателиНомерСтрокиРасширеннаяПодсказка" id="59"/>
+								</LabelField>
+								<InputField name="ПоказателиКод" id="60">
+									<DataPath>Объект.Показатели.Код</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПоказателиКодКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="ПоказателиКодРасширеннаяПодсказка" id="62"/>
+								</InputField>
+								<InputField name="ПоказателиИмя" id="63">
+									<DataPath>Объект.Показатели.Имя</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПоказателиИмяКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="ПоказателиИмяРасширеннаяПодсказка" id="65"/>
+								</InputField>
+								<InputField name="ПоказателиПредставление" id="66">
+									<DataPath>Объект.Показатели.Представление</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПоказателиПредставлениеКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="ПоказателиПредставлениеРасширеннаяПодсказка" id="68"/>
+								</InputField>
+								<InputField name="ПоказателиЗначение" id="69">
+									<DataPath>Объект.Показатели.Значение</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПоказателиЗначениеКонтекстноеМеню" id="70"/>
+									<ExtendedTooltip name="ПоказателиЗначениеРасширеннаяПодсказка" id="71"/>
+								</InputField>
+								<InputField name="ПоказателиКодИсточника" id="72">
+									<DataPath>Объект.Показатели.КодИсточника</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПоказателиКодИсточникаКонтекстноеМеню" id="73"/>
+									<ExtendedTooltip name="ПоказателиКодИсточникаРасширеннаяПодсказка" id="74"/>
+								</InputField>
+								<InputField name="ПоказателиПредставлениеИсточника" id="75">
+									<DataPath>Объект.Показатели.ПредставлениеИсточника</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПоказателиПредставлениеИсточникаКонтекстноеМеню" id="76"/>
+									<ExtendedTooltip name="ПоказателиПредставлениеИсточникаРасширеннаяПодсказка" id="77"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаОборотыПоСтатьямБюджетов" id="78">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обороты по статьям бюджетов</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаОборотыПоСтатьямБюджетовРасширеннаяПодсказка" id="79"/>
+					<ChildItems>
+						<Table name="ОборотыПоСтатьямБюджетов" id="80">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ОборотыПоСтатьямБюджетов</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ОборотыПоСтатьямБюджетовКонтекстноеМеню" id="81"/>
+							<AutoCommandBar name="ОборотыПоСтатьямБюджетовКоманднаяПанель" id="82"/>
+							<ExtendedTooltip name="ОборотыПоСтатьямБюджетовРасширеннаяПодсказка" id="83"/>
+							<SearchStringAddition name="ОборотыПоСтатьямБюджетовСтрокаПоиска" id="84">
+								<AdditionSource>
+									<Item>ОборотыПоСтатьямБюджетов</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОборотыПоСтатьямБюджетовСтрокаПоискаКонтекстноеМеню" id="85"/>
+								<ExtendedTooltip name="ОборотыПоСтатьямБюджетовСтрокаПоискаРасширеннаяПодсказка" id="86"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ОборотыПоСтатьямБюджетовСостояниеПросмотра" id="87">
+								<AdditionSource>
+									<Item>ОборотыПоСтатьямБюджетов</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ОборотыПоСтатьямБюджетовСостояниеПросмотраКонтекстноеМеню" id="88"/>
+								<ExtendedTooltip name="ОборотыПоСтатьямБюджетовСостояниеПросмотраРасширеннаяПодсказка" id="89"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ОборотыПоСтатьямБюджетовУправлениеПоиском" id="90">
+								<AdditionSource>
+									<Item>ОборотыПоСтатьямБюджетов</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ОборотыПоСтатьямБюджетовУправлениеПоискомКонтекстноеМеню" id="91"/>
+								<ExtendedTooltip name="ОборотыПоСтатьямБюджетовУправлениеПоискомРасширеннаяПодсказка" id="92"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ОборотыПоСтатьямБюджетовНомерСтроки" id="93">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовНомерСтрокиКонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовНомерСтрокиРасширеннаяПодсказка" id="95"/>
+								</LabelField>
+								<InputField name="ОборотыПоСтатьямБюджетовСтатьяОборотов" id="96">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.СтатьяОборотов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовСтатьяОборотовКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовСтатьяОборотовРасширеннаяПодсказка" id="98"/>
+								</InputField>
+								<InputField name="ОборотыПоСтатьямБюджетовФормулаКоличество" id="99">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.ФормулаКоличество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовФормулаКоличествоКонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовФормулаКоличествоРасширеннаяПодсказка" id="101"/>
+								</InputField>
+								<InputField name="ОборотыПоСтатьямБюджетовФормулаСумма" id="102">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.ФормулаСумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовФормулаСуммаКонтекстноеМеню" id="103"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовФормулаСуммаРасширеннаяПодсказка" id="104"/>
+								</InputField>
+								<InputField name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоПериодам" id="105">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.ЗначениеИзмененияПоПериодам</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоПериодамКонтекстноеМеню" id="106"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоПериодамРасширеннаяПодсказка" id="107"/>
+								</InputField>
+								<InputField name="ОборотыПоСтатьямБюджетовВидИзмененияПоЦФО" id="108">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.ВидИзмененияПоЦФО</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовВидИзмененияПоЦФОКонтекстноеМеню" id="109"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовВидИзмененияПоЦФОРасширеннаяПодсказка" id="110"/>
+								</InputField>
+								<InputField name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоЦФО" id="111">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.ЗначениеИзмененияПоЦФО</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоЦФОКонтекстноеМеню" id="112"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоЦФОРасширеннаяПодсказка" id="113"/>
+								</InputField>
+								<InputField name="ОборотыПоСтатьямБюджетовВидИзмененияПоПроектам" id="114">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.ВидИзмененияПоПроектам</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовВидИзмененияПоПроектамКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовВидИзмененияПоПроектамРасширеннаяПодсказка" id="116"/>
+								</InputField>
+								<InputField name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоПроектам" id="117">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.ЗначениеИзмененияПоПроектам</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоПроектамКонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоПроектамРасширеннаяПодсказка" id="119"/>
+								</InputField>
+								<InputField name="ОборотыПоСтатьямБюджетовВидИзмененияПоКонтрагентам" id="120">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.ВидИзмененияПоКонтрагентам</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовВидИзмененияПоКонтрагентамКонтекстноеМеню" id="121"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовВидИзмененияПоКонтрагентамРасширеннаяПодсказка" id="122"/>
+								</InputField>
+								<InputField name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоКонтрагентам" id="123">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.ЗначениеИзмененияПоКонтрагентам</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоКонтрагентамКонтекстноеМеню" id="124"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоКонтрагентамРасширеннаяПодсказка" id="125"/>
+								</InputField>
+								<InputField name="ОборотыПоСтатьямБюджетовВидИзмененияПоНоменклатуре" id="126">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.ВидИзмененияПоНоменклатуре</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовВидИзмененияПоНоменклатуреКонтекстноеМеню" id="127"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовВидИзмененияПоНоменклатуреРасширеннаяПодсказка" id="128"/>
+								</InputField>
+								<InputField name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоНоменклатуре" id="129">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.ЗначениеИзмененияПоНоменклатуре</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоНоменклатуреКонтекстноеМеню" id="130"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоНоменклатуреРасширеннаяПодсказка" id="131"/>
+								</InputField>
+								<InputField name="ОборотыПоСтатьямБюджетовВидИзмененияПоВалюте" id="132">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.ВидИзмененияПоВалюте</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовВидИзмененияПоВалютеКонтекстноеМеню" id="133"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовВидИзмененияПоВалютеРасширеннаяПодсказка" id="134"/>
+								</InputField>
+								<InputField name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоВалюте" id="135">
+									<DataPath>Объект.ОборотыПоСтатьямБюджетов.ЗначениеИзмененияПоВалюте</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоВалютеКонтекстноеМеню" id="136"/>
+									<ExtendedTooltip name="ОборотыПоСтатьямБюджетовЗначениеИзмененияПоВалютеРасширеннаяПодсказка" id="137"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаБюджетныеОперации" id="138">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Бюджетные операции</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаБюджетныеОперацииРасширеннаяПодсказка" id="139"/>
+					<ChildItems>
+						<Table name="БюджетныеОперации" id="140">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.БюджетныеОперации</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="БюджетныеОперацииКонтекстноеМеню" id="141"/>
+							<AutoCommandBar name="БюджетныеОперацииКоманднаяПанель" id="142"/>
+							<ExtendedTooltip name="БюджетныеОперацииРасширеннаяПодсказка" id="143"/>
+							<SearchStringAddition name="БюджетныеОперацииСтрокаПоиска" id="144">
+								<AdditionSource>
+									<Item>БюджетныеОперации</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="БюджетныеОперацииСтрокаПоискаКонтекстноеМеню" id="145"/>
+								<ExtendedTooltip name="БюджетныеОперацииСтрокаПоискаРасширеннаяПодсказка" id="146"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="БюджетныеОперацииСостояниеПросмотра" id="147">
+								<AdditionSource>
+									<Item>БюджетныеОперации</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="БюджетныеОперацииСостояниеПросмотраКонтекстноеМеню" id="148"/>
+								<ExtendedTooltip name="БюджетныеОперацииСостояниеПросмотраРасширеннаяПодсказка" id="149"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="БюджетныеОперацииУправлениеПоиском" id="150">
+								<AdditionSource>
+									<Item>БюджетныеОперации</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="БюджетныеОперацииУправлениеПоискомКонтекстноеМеню" id="151"/>
+								<ExtendedTooltip name="БюджетныеОперацииУправлениеПоискомРасширеннаяПодсказка" id="152"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="БюджетныеОперацииНомерСтроки" id="153">
+									<DataPath>Объект.БюджетныеОперации.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="БюджетныеОперацииНомерСтрокиКонтекстноеМеню" id="154"/>
+									<ExtendedTooltip name="БюджетныеОперацииНомерСтрокиРасширеннаяПодсказка" id="155"/>
+								</LabelField>
+								<InputField name="БюджетныеОперацииПериод" id="156">
+									<DataPath>Объект.БюджетныеОперации.Период</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="БюджетныеОперацииПериодКонтекстноеМеню" id="157"/>
+									<ExtendedTooltip name="БюджетныеОперацииПериодРасширеннаяПодсказка" id="158"/>
+								</InputField>
+								<InputField name="БюджетныеОперацииСтатьяОборотов" id="159">
+									<DataPath>Объект.БюджетныеОперации.СтатьяОборотов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="БюджетныеОперацииСтатьяОборотовКонтекстноеМеню" id="160"/>
+									<ExtendedTooltip name="БюджетныеОперацииСтатьяОборотовРасширеннаяПодсказка" id="161"/>
+								</InputField>
+								<InputField name="БюджетныеОперацииЦФО" id="162">
+									<DataPath>Объект.БюджетныеОперации.ЦФО</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="БюджетныеОперацииЦФОКонтекстноеМеню" id="163"/>
+									<ExtendedTooltip name="БюджетныеОперацииЦФОРасширеннаяПодсказка" id="164"/>
+								</InputField>
+								<InputField name="БюджетныеОперацииПроект" id="165">
+									<DataPath>Объект.БюджетныеОперации.Проект</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="БюджетныеОперацииПроектКонтекстноеМеню" id="166"/>
+									<ExtendedTooltip name="БюджетныеОперацииПроектРасширеннаяПодсказка" id="167"/>
+								</InputField>
+								<InputField name="БюджетныеОперацииКонтрагент" id="168">
+									<DataPath>Объект.БюджетныеОперации.Контрагент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="БюджетныеОперацииКонтрагентКонтекстноеМеню" id="169"/>
+									<ExtendedTooltip name="БюджетныеОперацииКонтрагентРасширеннаяПодсказка" id="170"/>
+								</InputField>
+								<InputField name="БюджетныеОперацииНоменклатура" id="171">
+									<DataPath>Объект.БюджетныеОперации.Номенклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="БюджетныеОперацииНоменклатураКонтекстноеМеню" id="172"/>
+									<ExtendedTooltip name="БюджетныеОперацииНоменклатураРасширеннаяПодсказка" id="173"/>
+								</InputField>
+								<InputField name="БюджетныеОперацииВалюта" id="174">
+									<DataPath>Объект.БюджетныеОперации.Валюта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="БюджетныеОперацииВалютаКонтекстноеМеню" id="175"/>
+									<ExtendedTooltip name="БюджетныеОперацииВалютаРасширеннаяПодсказка" id="176"/>
+								</InputField>
+								<InputField name="БюджетныеОперацииКоличество" id="177">
+									<DataPath>Объект.БюджетныеОперации.Количество</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="БюджетныеОперацииКоличествоКонтекстноеМеню" id="178"/>
+									<ExtendedTooltip name="БюджетныеОперацииКоличествоРасширеннаяПодсказка" id="179"/>
+								</InputField>
+								<InputField name="БюджетныеОперацииСумма" id="180">
+									<DataPath>Объект.БюджетныеОперации.Сумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="БюджетныеОперацииСуммаКонтекстноеМеню" id="181"/>
+									<ExtendedTooltip name="БюджетныеОперацииСуммаРасширеннаяПодсказка" id="182"/>
+								</InputField>
+								<InputField name="БюджетныеОперацииВлияющаяОперация" id="183">
+									<DataPath>Объект.БюджетныеОперации.ВлияющаяОперация</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="БюджетныеОперацииВлияющаяОперацияКонтекстноеМеню" id="184"/>
+									<ExtendedTooltip name="БюджетныеОперацииВлияющаяОперацияРасширеннаяПодсказка" id="185"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаДополнительныеИсточникиДанных" id="186">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дополнительные источники данных</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаДополнительныеИсточникиДанныхРасширеннаяПодсказка" id="187"/>
+					<ChildItems>
+						<Table name="ДополнительныеИсточникиДанных" id="188">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.ДополнительныеИсточникиДанных</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="ДополнительныеИсточникиДанныхКонтекстноеМеню" id="189"/>
+							<AutoCommandBar name="ДополнительныеИсточникиДанныхКоманднаяПанель" id="190"/>
+							<ExtendedTooltip name="ДополнительныеИсточникиДанныхРасширеннаяПодсказка" id="191"/>
+							<SearchStringAddition name="ДополнительныеИсточникиДанныхСтрокаПоиска" id="192">
+								<AdditionSource>
+									<Item>ДополнительныеИсточникиДанных</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДополнительныеИсточникиДанныхСтрокаПоискаКонтекстноеМеню" id="193"/>
+								<ExtendedTooltip name="ДополнительныеИсточникиДанныхСтрокаПоискаРасширеннаяПодсказка" id="194"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="ДополнительныеИсточникиДанныхСостояниеПросмотра" id="195">
+								<AdditionSource>
+									<Item>ДополнительныеИсточникиДанных</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="ДополнительныеИсточникиДанныхСостояниеПросмотраКонтекстноеМеню" id="196"/>
+								<ExtendedTooltip name="ДополнительныеИсточникиДанныхСостояниеПросмотраРасширеннаяПодсказка" id="197"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="ДополнительныеИсточникиДанныхУправлениеПоиском" id="198">
+								<AdditionSource>
+									<Item>ДополнительныеИсточникиДанных</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="ДополнительныеИсточникиДанныхУправлениеПоискомКонтекстноеМеню" id="199"/>
+								<ExtendedTooltip name="ДополнительныеИсточникиДанныхУправлениеПоискомРасширеннаяПодсказка" id="200"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ДополнительныеИсточникиДанныхНомерСтроки" id="201">
+									<DataPath>Объект.ДополнительныеИсточникиДанных.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДополнительныеИсточникиДанныхНомерСтрокиКонтекстноеМеню" id="202"/>
+									<ExtendedTooltip name="ДополнительныеИсточникиДанныхНомерСтрокиРасширеннаяПодсказка" id="203"/>
+								</LabelField>
+								<InputField name="ДополнительныеИсточникиДанныхИсточникДанных" id="204">
+									<DataPath>Объект.ДополнительныеИсточникиДанных.ИсточникДанных</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДополнительныеИсточникиДанныхИсточникДанныхКонтекстноеМеню" id="205"/>
+									<ExtendedTooltip name="ДополнительныеИсточникиДанныхИсточникДанныхРасширеннаяПодсказка" id="206"/>
+								</InputField>
+								<InputField name="ДополнительныеИсточникиДанныхКодИсточника" id="207">
+									<DataPath>Объект.ДополнительныеИсточникиДанных.КодИсточника</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДополнительныеИсточникиДанныхКодИсточникаКонтекстноеМеню" id="208"/>
+									<ExtendedTooltip name="ДополнительныеИсточникиДанныхКодИсточникаРасширеннаяПодсказка" id="209"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.РасчетПоМоделиБюджетирования</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

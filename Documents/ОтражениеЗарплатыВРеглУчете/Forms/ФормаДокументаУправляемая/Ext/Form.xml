@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="65">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="66"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаДата" id="67">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДатаРасширеннаяПодсказка" id="68"/>
+					<ChildItems>
+						<InputField name="Номер" id="1">
+							<DataPath>Объект.Number</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+						</InputField>
+						<InputField name="Дата" id="4">
+							<DataPath>Объект.Date</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+						</InputField>
+						<InputField name="Организация" id="7">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+						</InputField>
+						<InputField name="ПериодРегистрации" id="10">
+							<DataPath>Объект.ПериодРегистрации</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПериодРегистрацииКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="ПериодРегистрацииРасширеннаяПодсказка" id="12"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ОтражениеВУчете" id="19">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.ОтражениеВУчете</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ОтражениеВУчетеКонтекстноеМеню" id="20"/>
+			<AutoCommandBar name="ОтражениеВУчетеКоманднаяПанель" id="21"/>
+			<ExtendedTooltip name="ОтражениеВУчетеРасширеннаяПодсказка" id="22"/>
+			<SearchStringAddition name="ОтражениеВУчетеСтрокаПоиска" id="23">
+				<AdditionSource>
+					<Item>ОтражениеВУчете</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОтражениеВУчетеСтрокаПоискаКонтекстноеМеню" id="24"/>
+				<ExtendedTooltip name="ОтражениеВУчетеСтрокаПоискаРасширеннаяПодсказка" id="25"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ОтражениеВУчетеСостояниеПросмотра" id="26">
+				<AdditionSource>
+					<Item>ОтражениеВУчете</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОтражениеВУчетеСостояниеПросмотраКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="ОтражениеВУчетеСостояниеПросмотраРасширеннаяПодсказка" id="28"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ОтражениеВУчетеУправлениеПоиском" id="29">
+				<AdditionSource>
+					<Item>ОтражениеВУчете</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ОтражениеВУчетеУправлениеПоискомКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="ОтражениеВУчетеУправлениеПоискомРасширеннаяПодсказка" id="31"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ОтражениеВУчетеНомерСтроки" id="32">
+					<DataPath>Объект.ОтражениеВУчете.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтражениеВУчетеНомерСтрокиКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ОтражениеВУчетеНомерСтрокиРасширеннаяПодсказка" id="34"/>
+				</LabelField>
+				<InputField name="ОтражениеВУчетеСчетДт" id="35">
+					<DataPath>Объект.ОтражениеВУчете.СчетДт</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтражениеВУчетеСчетДтКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ОтражениеВУчетеСчетДтРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="ОтражениеВУчетеСубконтоДт1" id="38">
+					<DataPath>Объект.ОтражениеВУчете.СубконтоДт1</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтражениеВУчетеСубконтоДт1КонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ОтражениеВУчетеСубконтоДт1РасширеннаяПодсказка" id="40"/>
+				</InputField>
+				<InputField name="ОтражениеВУчетеСубконтоДт2" id="41">
+					<DataPath>Объект.ОтражениеВУчете.СубконтоДт2</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтражениеВУчетеСубконтоДт2КонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ОтражениеВУчетеСубконтоДт2РасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="ОтражениеВУчетеСубконтоДт3" id="44">
+					<DataPath>Объект.ОтражениеВУчете.СубконтоДт3</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтражениеВУчетеСубконтоДт3КонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ОтражениеВУчетеСубконтоДт3РасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="ОтражениеВУчетеСчетКт" id="47">
+					<DataPath>Объект.ОтражениеВУчете.СчетКт</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтражениеВУчетеСчетКтКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ОтражениеВУчетеСчетКтРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="ОтражениеВУчетеСубконтоКт1" id="50">
+					<DataPath>Объект.ОтражениеВУчете.СубконтоКт1</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтражениеВУчетеСубконтоКт1КонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ОтражениеВУчетеСубконтоКт1РасширеннаяПодсказка" id="52"/>
+				</InputField>
+				<InputField name="ОтражениеВУчетеСубконтоКт2" id="53">
+					<DataPath>Объект.ОтражениеВУчете.СубконтоКт2</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтражениеВУчетеСубконтоКт2КонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="ОтражениеВУчетеСубконтоКт2РасширеннаяПодсказка" id="55"/>
+				</InputField>
+				<InputField name="ОтражениеВУчетеСубконтоКт3" id="56">
+					<DataPath>Объект.ОтражениеВУчете.СубконтоКт3</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтражениеВУчетеСубконтоКт3КонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="ОтражениеВУчетеСубконтоКт3РасширеннаяПодсказка" id="58"/>
+				</InputField>
+				<InputField name="ОтражениеВУчетеСумма" id="59">
+					<DataPath>Объект.ОтражениеВУчете.Сумма</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтражениеВУчетеСуммаКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="ОтражениеВУчетеСуммаРасширеннаяПодсказка" id="61"/>
+				</InputField>
+				<InputField name="ОтражениеВУчетеСодержаниеОперации" id="62">
+					<DataPath>Объект.ОтражениеВУчете.СодержаниеОперации</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтражениеВУчетеСодержаниеОперацииКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="ОтражениеВУчетеСодержаниеОперацииРасширеннаяПодсказка" id="64"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Ответственный" id="13">
+			<DataPath>Объект.Ответственный</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="Комментарий" id="16">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="18"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ОтражениеЗарплатыВРеглУчете</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

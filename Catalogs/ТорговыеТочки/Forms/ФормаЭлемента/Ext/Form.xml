@@ -1,0 +1,224 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Владелец" id="49">
+			<DataPath>Объект.Owner</DataPath>
+			<SkipOnInput>true</SkipOnInput>
+			<ContextMenu name="ВладелецКонтекстноеМеню" id="50"/>
+			<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="51"/>
+		</InputField>
+		<InputField name="Родитель" id="52">
+			<DataPath>Объект.Parent</DataPath>
+			<ContextMenu name="РодительКонтекстноеМеню" id="53"/>
+			<ExtendedTooltip name="РодительРасширеннаяПодсказка" id="54"/>
+		</InputField>
+		<UsualGroup name="ГруппаКодНаименование" id="16">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа код наименование</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКодНаименованиеРасширеннаяПодсказка" id="17"/>
+			<ChildItems>
+				<InputField name="Наименование" id="4">
+					<DataPath>Объект.Description</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<InputField name="Код" id="1">
+					<DataPath>Объект.Code</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаАгент" id="37">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа агент</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаАгентРасширеннаяПодсказка" id="38"/>
+			<ChildItems>
+				<InputField name="Контрагент" id="7">
+					<DataPath>Объект.Контрагент</DataPath>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Контрагент по умолчанию</v8:content>
+						</v8:item>
+					</ToolTip>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КонтрагентКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="9"/>
+				</InputField>
+				<InputField name="КоличествоВизитов" id="23">
+					<DataPath>Объект.КоличествоВизитов</DataPath>
+					<ContextMenu name="КоличествоВизитовКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="КоличествоВизитовРасширеннаяПодсказка" id="25"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаМенеджер" id="39">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа менеджер</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаМенеджерРасширеннаяПодсказка" id="40"/>
+			<ChildItems>
+				<InputField name="ОсновнойМенеджер" id="26">
+					<DataPath>Объект.ОсновнойМенеджер</DataPath>
+					<ContextMenu name="ОсновнойМенеджерКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ОсновнойМенеджерРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="Агент" id="32">
+					<DataPath>Объект.Агент</DataPath>
+					<ContextMenu name="АгентКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="АгентРасширеннаяПодсказка" id="34"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаРегион" id="35">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа регион</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаРегионРасширеннаяПодсказка" id="36"/>
+			<ChildItems>
+				<InputField name="ДеньНедели" id="29">
+					<DataPath>Объект.ДеньНедели</DataPath>
+					<ContextMenu name="ДеньНеделиКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ДеньНеделиРасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="Регион" id="20">
+					<DataPath>Объект.Регион</DataPath>
+					<ContextMenu name="РегионКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="РегионРасширеннаяПодсказка" id="22"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаТелефон" id="41">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа телефон</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаТелефонРасширеннаяПодсказка" id="42"/>
+			<ChildItems>
+				<InputField name="Телефон" id="46">
+					<DataPath>Объект.Телефон</DataPath>
+					<ContextMenu name="ТелефонКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="ТелефонРасширеннаяПодсказка" id="48"/>
+				</InputField>
+				<InputField name="ТипТорговойТочки" id="43">
+					<DataPath>Объект.ТипТорговойТочки</DataPath>
+					<ContextMenu name="ТипТорговойТочкиКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ТипТорговойТочкиРасширеннаяПодсказка" id="45"/>
+					<Events>
+						<Event name="OnChange">ТипТорговойТочкиПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДолгота" id="18">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа долгота</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДолготаРасширеннаяПодсказка" id="19"/>
+			<ChildItems>
+				<InputField name="Долгота" id="10">
+					<DataPath>Объект.Долгота</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДолготаКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ДолготаРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="Широта" id="13">
+					<DataPath>Объект.Широта</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ШиротаКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ШиротаРасширеннаяПодсказка" id="15"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаОтказался" id="58">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа отказался</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОтказалсяРасширеннаяПодсказка" id="59"/>
+			<ChildItems>
+				<CheckBoxField name="ОтказалсяОтСотрудничества" id="55">
+					<DataPath>Объект.ОтказалсяОтСотрудничества</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ОтказалсяОтСотрудничестваКонтекстноеМеню" id="56"/>
+					<ExtendedTooltip name="ОтказалсяОтСотрудничестваРасширеннаяПодсказка" id="57"/>
+				</CheckBoxField>
+				<InputField name="ПричинаОтказаОтСотрудничества" id="60">
+					<DataPath>Объект.ПричинаОтказаОтСотрудничества</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>по причине</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПричинаОтказаОтСотрудничестваКонтекстноеМеню" id="61"/>
+					<ExtendedTooltip name="ПричинаОтказаОтСотрудничестваРасширеннаяПодсказка" id="62"/>
+					<Events>
+						<Event name="TextEditEnd">ПричинаОтказаОтСотрудничестваОкончаниеВводаТекста</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ТорговыеТочки</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

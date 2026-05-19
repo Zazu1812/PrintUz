@@ -1,0 +1,275 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаКолонки" id="66">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа колонки</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКолонкиРасширеннаяПодсказка" id="67"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаЛеваяКолонка" id="68">
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа левая колонка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаЛеваяКолонкаРасширеннаяПодсказка" id="69"/>
+					<ChildItems>
+						<InputField name="Модель" id="10">
+							<DataPath>Объект.Модель</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="МодельКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="МодельРасширеннаяПодсказка" id="12"/>
+							<Events>
+								<Event name="OnChange">МодельПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="Наименование" id="4">
+							<DataPath>Объект.Description</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+						</InputField>
+						<InputField name="ПодразделениеОрганизации" id="16">
+							<DataPath>Объект.ПодразделениеОрганизации</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПодразделениеОрганизацииКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ПодразделениеОрганизацииРасширеннаяПодсказка" id="18"/>
+						</InputField>
+						<InputField name="ОсновноеСредство" id="22">
+							<DataPath>Объект.ОсновноеСредство</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОсновноеСредствоКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="ОсновноеСредствоРасширеннаяПодсказка" id="24"/>
+						</InputField>
+						<InputField name="СтатьяЗатрат" id="40">
+							<DataPath>Объект.СтатьяЗатрат</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СтатьяЗатратКонтекстноеМеню" id="41"/>
+							<ExtendedTooltip name="СтатьяЗатратРасширеннаяПодсказка" id="42"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаПраваяКолонка" id="70">
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа правая колонка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПраваяКолонкаРасширеннаяПодсказка" id="71"/>
+					<ChildItems>
+						<InputField name="ГосНомер" id="13">
+							<DataPath>Объект.ГосНомер</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ГосНомерКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="ГосНомерРасширеннаяПодсказка" id="15"/>
+							<Events>
+								<Event name="OnChange">ГосНомерПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="Код" id="1">
+							<DataPath>Объект.Code</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+						</InputField>
+						<InputField name="ГаражныйНомер" id="19">
+							<DataPath>Объект.ГаражныйНомер</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ГаражныйНомерКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="ГаражныйНомерРасширеннаяПодсказка" id="21"/>
+						</InputField>
+						<CheckBoxField name="УчитыватьКондиционер" id="25">
+							<DataPath>Объект.УчитыватьКондиционер</DataPath>
+							<TitleLocation>Right</TitleLocation>
+							<EditMode>EnterOnInput</EditMode>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="УчитыватьКондиционерКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="УчитыватьКондиционерРасширеннаяПодсказка" id="27"/>
+						</CheckBoxField>
+						<InputField name="СчетЗатрат" id="37">
+							<DataPath>Объект.СчетЗатрат</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СчетЗатратКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="СчетЗатратРасширеннаяПодсказка" id="39"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаНижняя" id="64">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа нижняя</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНижняяРасширеннаяПодсказка" id="65"/>
+			<ChildItems>
+				<InputField name="ГодВыпуска" id="28">
+					<DataPath>Объект.ГодВыпуска</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГодВыпускаКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ГодВыпускаРасширеннаяПодсказка" id="30"/>
+				</InputField>
+				<InputField name="ТекущийПробег" id="31">
+					<DataPath>Объект.ТекущийПробег</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Показания спидометра при вводе:</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТекущийПробегКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ТекущийПробегРасширеннаяПодсказка" id="33"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Водители" id="43">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Водители</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ВодителиКонтекстноеМеню" id="44"/>
+			<AutoCommandBar name="ВодителиКоманднаяПанель" id="45">
+				<ChildItems>
+					<Button name="ВодителиИспользоватьОсновным" id="72">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ИспользоватьОсновным</CommandName>
+						<ExtendedTooltip name="ВодителиИспользоватьОсновнымРасширеннаяПодсказка" id="73"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ВодителиРасширеннаяПодсказка" id="46"/>
+			<SearchStringAddition name="ВодителиСтрокаПоиска" id="47">
+				<AdditionSource>
+					<Item>Водители</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ВодителиСтрокаПоискаКонтекстноеМеню" id="48"/>
+				<ExtendedTooltip name="ВодителиСтрокаПоискаРасширеннаяПодсказка" id="49"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ВодителиСостояниеПросмотра" id="50">
+				<AdditionSource>
+					<Item>Водители</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ВодителиСостояниеПросмотраКонтекстноеМеню" id="51"/>
+				<ExtendedTooltip name="ВодителиСостояниеПросмотраРасширеннаяПодсказка" id="52"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ВодителиУправлениеПоиском" id="53">
+				<AdditionSource>
+					<Item>Водители</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ВодителиУправлениеПоискомКонтекстноеМеню" id="54"/>
+				<ExtendedTooltip name="ВодителиУправлениеПоискомРасширеннаяПодсказка" id="55"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="BeforeDeleteRow">ВодителиПередУдалением</Event>
+				<Event name="BeforeEditEnd">ВодителиПередОкончаниемРедактирования</Event>
+				<Event name="OnActivateRow">ВодителиПриАктивизацииСтроки</Event>
+			</Events>
+			<ChildItems>
+				<LabelField name="ВодителиНомерСтроки" id="56">
+					<DataPath>Объект.Водители.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ВодителиНомерСтрокиКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="ВодителиНомерСтрокиРасширеннаяПодсказка" id="58"/>
+				</LabelField>
+				<InputField name="ВодителиВодитель" id="59">
+					<DataPath>Объект.Водители.Водитель</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ВодителиВодительКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="ВодителиВодительРасширеннаяПодсказка" id="61"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.АвтотранспортОрганизаций</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<Columns>
+				<AdditionalColumns table="Объект.Водители">
+					<Column name="Основной" id="1">
+						<Type>
+							<v8:Type>xs:boolean</v8:Type>
+						</Type>
+					</Column>
+				</AdditionalColumns>
+			</Columns>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ВодителиВодитель</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.Водители.Основной</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>Шрифт</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Font" ref="sys:DefaultGUIFont" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="ИспользоватьОсновным" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Основной</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать основным</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ИспользоватьОсновным</Action>
+			<ModifiesSavedData>true</ModifiesSavedData>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

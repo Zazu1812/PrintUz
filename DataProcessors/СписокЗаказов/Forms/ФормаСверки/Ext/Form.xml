@@ -1,0 +1,252 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockWholeInterface</WindowOpeningMode>
+	<CommandBarLocation>Top</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаСверкаЗавершена" id="26">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.СверкаЗавершена</CommandName>
+				<ExtendedTooltip name="ФормаСверкаЗавершенаРасширеннаяПодсказка" id="27"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Группа1" id="46">
+			<Group>AlwaysHorizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="47"/>
+			<ChildItems>
+				<InputField name="ВведенныйШтрихКод" id="37">
+					<DataPath>ВведенныйШтрихКод</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<ContextMenu name="ВведенныйШтрихКодКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="ВведенныйШтрихКодРасширеннаяПодсказка" id="39"/>
+				</InputField>
+				<CheckBoxField name="ЗапрашиватьКоличество" id="43">
+					<DataPath>ЗапрашиватьКоличество</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ЗапрашиватьКоличествоКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ЗапрашиватьКоличествоРасширеннаяПодсказка" id="45"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ТоварыДляСверки" id="1">
+			<ReadOnly>true</ReadOnly>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.ТоварыДляСверки</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТоварыДляСверкиКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="ТоварыДляСверкиКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ТоварыДляСверкиРасширеннаяПодсказка" id="4"/>
+			<SearchStringAddition name="ТоварыДляСверкиСтрокаПоиска" id="5">
+				<AdditionSource>
+					<Item>ТоварыДляСверки</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыДляСверкиСтрокаПоискаКонтекстноеМеню" id="6"/>
+				<ExtendedTooltip name="ТоварыДляСверкиСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТоварыДляСверкиСостояниеПросмотра" id="8">
+				<AdditionSource>
+					<Item>ТоварыДляСверки</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыДляСверкиСостояниеПросмотраКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="ТоварыДляСверкиСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТоварыДляСверкиУправлениеПоиском" id="11">
+				<AdditionSource>
+					<Item>ТоварыДляСверки</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТоварыДляСверкиУправлениеПоискомКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="ТоварыДляСверкиУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<InputField name="ТоварыДляСверкиАртикул" id="28">
+					<DataPath>Объект.ТоварыДляСверки.Артикул</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТоварыДляСверкиАртикулКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ТоварыДляСверкиАртикулРасширеннаяПодсказка" id="30"/>
+				</InputField>
+				<LabelField name="ТоварыДляСверкиНомерСтроки" id="14">
+					<DataPath>Объект.ТоварыДляСверки.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТоварыДляСверкиНомерСтрокиКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="ТоварыДляСверкиНомерСтрокиРасширеннаяПодсказка" id="16"/>
+				</LabelField>
+				<InputField name="ТоварыДляСверкиНоменклатура" id="17">
+					<DataPath>Объект.ТоварыДляСверки.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТоварыДляСверкиНоменклатураКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ТоварыДляСверкиНоменклатураРасширеннаяПодсказка" id="19"/>
+				</InputField>
+				<InputField name="ТоварыДляСверкиЕдиницаИзмерения" id="34">
+					<DataPath>Объект.ТоварыДляСверки.ЕдиницаИзмерения</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТоварыДляСверкиЕдиницаИзмеренияКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ТоварыДляСверкиЕдиницаИзмеренияРасширеннаяПодсказка" id="36"/>
+				</InputField>
+				<InputField name="ТоварыДляСверкиШтрихКод" id="20">
+					<DataPath>Объект.ТоварыДляСверки.ШтрихКод</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТоварыДляСверкиШтрихКодКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ТоварыДляСверкиШтрихКодРасширеннаяПодсказка" id="22"/>
+				</InputField>
+				<InputField name="ТоварыДляСверкиКоличество" id="31">
+					<DataPath>Объект.ТоварыДляСверки.Количество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТоварыДляСверкиКоличествоКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ТоварыДляСверкиКоличествоРасширеннаяПодсказка" id="33"/>
+				</InputField>
+				<InputField name="ТоварыДляСверкиКоличествоФактическое" id="40">
+					<DataPath>Объект.ТоварыДляСверки.КоличествоФактическое</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТоварыДляСверкиКоличествоФактическоеКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="ТоварыДляСверкиКоличествоФактическоеРасширеннаяПодсказка" id="42"/>
+				</InputField>
+				<InputField name="ТоварыДляСверкиНайденнаяНоменклатура" id="23">
+					<DataPath>Объект.ТоварыДляСверки.НайденнаяНоменклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТоварыДляСверкиНайденнаяНоменклатураКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ТоварыДляСверкиНайденнаяНоменклатураРасширеннаяПодсказка" id="25"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.СписокЗаказов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="СсылкаНаОбъект" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ссылка на объект</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:TypeSet>cfg:DocumentRef</v8:TypeSet>
+			</Type>
+		</Attribute>
+		<Attribute name="ПоддерживаемыеТипыПодключаемогоОборудования" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поддерживаемые типы подключаемого оборудования</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВведенныйШтрихКод" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Введенный штрих код</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗапрашиватьКоличество" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вводить кол-во</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТоварыДляСверкиНоменклатура</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ТоварыДляСверки.Соответствует</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#FF0000</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>ТоварыДляСверкиНоменклатура</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemComparison">
+						<dcsset:left xsi:type="dcscor:Field">Объект.ТоварыДляСверки.Соответствует</dcsset:left>
+						<dcsset:comparisonType>Equal</dcsset:comparisonType>
+						<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветФона</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#99CC00</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="СверкаЗавершена" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ГОТОВО</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сверка завершена</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СверкаЗавершена</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

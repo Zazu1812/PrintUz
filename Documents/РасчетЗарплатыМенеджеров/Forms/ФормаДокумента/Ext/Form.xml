@@ -1,0 +1,497 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="МенеджерыЗаполнитьТЧ" id="15">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЗаполнитьТЧ</CommandName>
+				<ExtendedTooltip name="МенеджерыЗаполнитьТЧРасширеннаяПодсказка" id="68"/>
+			</Button>
+			<Button name="ФормаПечатьЗарплаты" id="162">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ПечатьЗарплаты</CommandName>
+				<ExtendedTooltip name="ФормаПечатьЗарплатыРасширеннаяПодсказка" id="163"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="ГруппаНомерДата" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="69"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="70"/>
+				</InputField>
+				<InputField name="Дата" id="3">
+					<DataPath>Объект.Date</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>от</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="71"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаКонтрагенты" id="52">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа контрагенты</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа контрагенты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКонтрагентыРасширеннаяПодсказка" id="72"/>
+			<ChildItems>
+				<InputField name="ПроцентОтклонения" id="29">
+					<DataPath>Объект.ПроцентОтклонения</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отклонения (%)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПроцентОтклоненияКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ПроцентОтклоненияРасширеннаяПодсказка" id="73"/>
+				</InputField>
+				<InputField name="ТипЦеныОстатков" id="66">
+					<DataPath>Объект.ТипЦеныОстатков</DataPath>
+					<ContextMenu name="ТипЦеныОстатковКонтекстноеМеню" id="67"/>
+					<ExtendedTooltip name="ТипЦеныОстатковРасширеннаяПодсказка" id="74"/>
+				</InputField>
+				<InputField name="ДнейПросрочки" id="166">
+					<DataPath>Объект.ДнейПросрочки</DataPath>
+					<ContextMenu name="ДнейПросрочкиКонтекстноеМеню" id="167"/>
+					<ExtendedTooltip name="ДнейПросрочкиРасширеннаяПодсказка" id="168"/>
+				</InputField>
+				<InputField name="СуммаШтрафа" id="169">
+					<DataPath>Объект.СуммаШтрафа</DataPath>
+					<ContextMenu name="СуммаШтрафаКонтекстноеМеню" id="170"/>
+					<ExtendedTooltip name="СуммаШтрафаРасширеннаяПодсказка" id="171"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаЗадолженность" id="178">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа задолженность</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа задолженность</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаЗадолженностьРасширеннаяПодсказка" id="179"/>
+			<ChildItems>
+				<InputField name="ПроцентЗаДебЗадолженность" id="175">
+					<DataPath>Объект.ПроцентЗаДебЗадолженность</DataPath>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Процент удержания за дебиторскую задолженность</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ContextMenu name="ПроцентЗаДебЗадолженностьКонтекстноеМеню" id="176"/>
+					<ExtendedTooltip name="ПроцентЗаДебЗадолженностьРасширеннаяПодсказка" id="177"/>
+				</InputField>
+				<InputField name="ПроцентЗаКредЗадолженность" id="180">
+					<DataPath>Объект.ПроцентЗаКредЗадолженность</DataPath>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Процент начисления за кредиторскую задолженность</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ContextMenu name="ПроцентЗаКредЗадолженностьКонтекстноеМеню" id="181"/>
+					<ExtendedTooltip name="ПроцентЗаКредЗадолженностьРасширеннаяПодсказка" id="182"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаБаллы" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа баллы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа баллы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаБаллыРасширеннаяПодсказка" id="76"/>
+			<ChildItems>
+				<InputField name="Продажи" id="25">
+					<DataPath>Объект.Продажи</DataPath>
+					<ContextMenu name="ПродажиКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="ПродажиРасширеннаяПодсказка" id="77"/>
+				</InputField>
+				<InputField name="БаллыЗаРитмичность" id="27">
+					<DataPath>Объект.ОстатокНаСкладе</DataPath>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дебетовый остаток по счету 29.10, умноженный на коэффициент удержания ликвидности</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ContextMenu name="БаллыЗаРитмичностьКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="БаллыЗаРитмичностьРасширеннаяПодсказка" id="78"/>
+				</InputField>
+				<InputField name="ФОТ" id="16">
+					<DataPath>Объект.ФОТ</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Продажи - Остаток</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ContextMenu name="ФОТКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ФОТРасширеннаяПодсказка" id="79"/>
+				</InputField>
+				<InputField name="ВсегоБаллыМенеджеров" id="159">
+					<DataPath>Объект.ВсегоБаллыМенеджеров</DataPath>
+					<ContextMenu name="ВсегоБаллыМенеджеровКонтекстноеМеню" id="160"/>
+					<ExtendedTooltip name="ВсегоБаллыМенеджеровРасширеннаяПодсказка" id="161"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Менеджеры" id="5">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Менеджеры</DataPath>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="МенеджерыКонтекстноеМеню" id="6"/>
+			<AutoCommandBar name="МенеджерыКоманднаяПанель" id="7">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="МенеджерыРасширеннаяПодсказка" id="80"/>
+			<SearchStringAddition name="МенеджерыСтрокаПоиска" id="81">
+				<AdditionSource>
+					<Item>Менеджеры</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="МенеджерыСтрокаПоискаКонтекстноеМеню" id="82"/>
+				<ExtendedTooltip name="МенеджерыСтрокаПоискаРасширеннаяПодсказка" id="83"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="МенеджерыСостояниеПросмотра" id="84">
+				<AdditionSource>
+					<Item>Менеджеры</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="МенеджерыСостояниеПросмотраКонтекстноеМеню" id="85"/>
+				<ExtendedTooltip name="МенеджерыСостояниеПросмотраРасширеннаяПодсказка" id="86"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="МенеджерыУправлениеПоиском" id="87">
+				<AdditionSource>
+					<Item>Менеджеры</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="МенеджерыУправлениеПоискомКонтекстноеМеню" id="88"/>
+				<ExtendedTooltip name="МенеджерыУправлениеПоискомРасширеннаяПодсказка" id="89"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="OnActivateRow">МенеджерыПриАктивизацииСтроки</Event>
+			</Events>
+			<ChildItems>
+				<LabelField name="МенеджерыНомерСтроки" id="8">
+					<DataPath>Объект.Менеджеры.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МенеджерыНомерСтрокиКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="МенеджерыНомерСтрокиРасширеннаяПодсказка" id="90"/>
+				</LabelField>
+				<InputField name="МенеджерыМенеджер" id="10">
+					<DataPath>Объект.Менеджеры.Менеджер</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МенеджерыМенеджерКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="МенеджерыМенеджерРасширеннаяПодсказка" id="91"/>
+				</InputField>
+				<InputField name="МенеджерыБаллыМенеджера" id="18">
+					<DataPath>Объект.Менеджеры.БаллыМенеджера</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МенеджерыБаллыМенеджераКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="МенеджерыБаллыМенеджераРасширеннаяПодсказка" id="92"/>
+				</InputField>
+				<InputField name="МенеджерыБаллыЗаРитмичность" id="20">
+					<DataPath>Объект.Менеджеры.БаллыЗаРитмичность</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МенеджерыБаллыЗаРитмичностьКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="МенеджерыБаллыЗаРитмичностьРасширеннаяПодсказка" id="93"/>
+				</InputField>
+				<InputField name="МенеджерыДебиторская" id="31">
+					<DataPath>Объект.Менеджеры.Дебиторская</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МенеджерыДебиторскаяКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="МенеджерыДебиторскаяРасширеннаяПодсказка" id="94"/>
+				</InputField>
+				<InputField name="МенеджерыКредиторская" id="33">
+					<DataPath>Объект.Менеджеры.Кредиторская</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МенеджерыКредиторскаяКонтекстноеМеню" id="34"/>
+					<ExtendedTooltip name="МенеджерыКредиторскаяРасширеннаяПодсказка" id="95"/>
+				</InputField>
+				<InputField name="МенеджерыШтраф" id="172">
+					<DataPath>Объект.Менеджеры.Штраф</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МенеджерыШтрафКонтекстноеМеню" id="173"/>
+					<ExtendedTooltip name="МенеджерыШтрафРасширеннаяПодсказка" id="174"/>
+				</InputField>
+				<InputField name="МенеджерыСумма" id="22">
+					<DataPath>Объект.Менеджеры.Сумма</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МенеджерыСуммаКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="МенеджерыСуммаРасширеннаяПодсказка" id="96"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<Table name="Ритмичность" id="97">
+			<TitleLocation>Top</TitleLocation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Ритмичность</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="РитмичностьКонтекстноеМеню" id="98">
+				<ChildItems>
+					<Button name="РитмичностьКонтекстноеМенюПоказатьВсе" id="164">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ПоказатьВсе</CommandName>
+						<ExtendedTooltip name="РитмичностьКонтекстноеМенюПоказатьВсеРасширеннаяПодсказка" id="165"/>
+					</Button>
+				</ChildItems>
+			</ContextMenu>
+			<AutoCommandBar name="РитмичностьКоманднаяПанель" id="99">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="РитмичностьРасширеннаяПодсказка" id="100"/>
+			<SearchStringAddition name="РитмичностьСтрокаПоиска" id="101">
+				<AdditionSource>
+					<Item>Ритмичность</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="РитмичностьСтрокаПоискаКонтекстноеМеню" id="104"/>
+				<ExtendedTooltip name="РитмичностьСтрокаПоискаРасширеннаяПодсказка" id="105"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="РитмичностьСостояниеПросмотра" id="106">
+				<AdditionSource>
+					<Item>Ритмичность</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="РитмичностьСостояниеПросмотраКонтекстноеМеню" id="109"/>
+				<ExtendedTooltip name="РитмичностьСостояниеПросмотраРасширеннаяПодсказка" id="110"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="РитмичностьУправлениеПоиском" id="111">
+				<AdditionSource>
+					<Item>Ритмичность</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="РитмичностьУправлениеПоискомКонтекстноеМеню" id="114"/>
+				<ExtendedTooltip name="РитмичностьУправлениеПоискомРасширеннаяПодсказка" id="115"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="РитмичностьНомерСтроки" id="116">
+					<DataPath>Объект.Ритмичность.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РитмичностьНомерСтрокиКонтекстноеМеню" id="117"/>
+					<ExtendedTooltip name="РитмичностьНомерСтрокиРасширеннаяПодсказка" id="118"/>
+				</LabelField>
+				<InputField name="РитмичностьМенеджер" id="119">
+					<DataPath>Объект.Ритмичность.Менеджер</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РитмичностьМенеджерКонтекстноеМеню" id="120"/>
+					<ExtendedTooltip name="РитмичностьМенеджерРасширеннаяПодсказка" id="121"/>
+				</InputField>
+				<InputField name="РитмичностьКонтрагент" id="122">
+					<DataPath>Объект.Ритмичность.Контрагент</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РитмичностьКонтрагентКонтекстноеМеню" id="123"/>
+					<ExtendedTooltip name="РитмичностьКонтрагентРасширеннаяПодсказка" id="124"/>
+				</InputField>
+				<InputField name="РитмичностьКоличествоПокупок" id="125">
+					<DataPath>Объект.Ритмичность.КоличествоПокупок</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РитмичностьКоличествоПокупокКонтекстноеМеню" id="126"/>
+					<ExtendedTooltip name="РитмичностьКоличествоПокупокРасширеннаяПодсказка" id="127"/>
+				</InputField>
+				<InputField name="РитмичностьБаллыЗаРитмичность" id="128">
+					<DataPath>Объект.Ритмичность.БаллыЗаРитмичность</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РитмичностьБаллыЗаРитмичностьКонтекстноеМеню" id="129"/>
+					<ExtendedTooltip name="РитмичностьБаллыЗаРитмичностьРасширеннаяПодсказка" id="130"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<Table name="ТаблицаОстатков" id="131">
+			<TitleLocation>Top</TitleLocation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.ТаблицаОстатков</DataPath>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удержания за остатки</v8:content>
+				</v8:item>
+			</Title>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТаблицаОстатковКонтекстноеМеню" id="132"/>
+			<AutoCommandBar name="ТаблицаОстатковКоманднаяПанель" id="133">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ТаблицаОстатковРасширеннаяПодсказка" id="134"/>
+			<SearchStringAddition name="ТаблицаОстатковСтрокаПоиска" id="135">
+				<AdditionSource>
+					<Item>ТаблицаОстатков</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаОстатковСтрокаПоискаКонтекстноеМеню" id="138"/>
+				<ExtendedTooltip name="ТаблицаОстатковСтрокаПоискаРасширеннаяПодсказка" id="139"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТаблицаОстатковСостояниеПросмотра" id="140">
+				<AdditionSource>
+					<Item>ТаблицаОстатков</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаОстатковСостояниеПросмотраКонтекстноеМеню" id="143"/>
+				<ExtendedTooltip name="ТаблицаОстатковСостояниеПросмотраРасширеннаяПодсказка" id="144"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТаблицаОстатковУправлениеПоиском" id="145">
+				<AdditionSource>
+					<Item>ТаблицаОстатков</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаОстатковУправлениеПоискомКонтекстноеМеню" id="148"/>
+				<ExtendedTooltip name="ТаблицаОстатковУправлениеПоискомРасширеннаяПодсказка" id="149"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ТаблицаОстатковНомерСтроки" id="150">
+					<DataPath>Объект.ТаблицаОстатков.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаОстатковНомерСтрокиКонтекстноеМеню" id="151"/>
+					<ExtendedTooltip name="ТаблицаОстатковНомерСтрокиРасширеннаяПодсказка" id="152"/>
+				</LabelField>
+				<InputField name="ТаблицаОстатковЛиквидность" id="153">
+					<DataPath>Объект.ТаблицаОстатков.Ликвидность</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаОстатковЛиквидностьКонтекстноеМеню" id="154"/>
+					<ExtendedTooltip name="ТаблицаОстатковЛиквидностьРасширеннаяПодсказка" id="155"/>
+				</InputField>
+				<InputField name="ТаблицаОстатковСуммаУдержания" id="156">
+					<DataPath>Объект.ТаблицаОстатков.СуммаУдержания</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаОстатковСуммаУдержанияКонтекстноеМеню" id="157"/>
+					<ExtendedTooltip name="ТаблицаОстатковСуммаУдержанияРасширеннаяПодсказка" id="158"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.РасчетЗарплатыМенеджеров</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьТЧ" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассчитать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить ТЧ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьТЧ</Action>
+		</Command>
+		<Command name="ПечатьЗарплаты" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать зарплаты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПечатьЗарплаты</Action>
+		</Command>
+		<Command name="ПоказатьВсе" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать все</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Показать все</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПоказатьВсе</Action>
+		</Command>
+	</Commands>
+</Form>

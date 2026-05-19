@@ -1,0 +1,287 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="92">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="93"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаДата" id="94">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДатаРасширеннаяПодсказка" id="95"/>
+					<ChildItems>
+						<InputField name="Номер" id="1">
+							<DataPath>Объект.Number</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+						</InputField>
+						<InputField name="Дата" id="4">
+							<DataPath>Объект.Date</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+						</InputField>
+						<InputField name="Организация" id="7">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа1" id="96">
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="97"/>
+			<ChildItems>
+				<InputField name="ДатаНач" id="13">
+					<DataPath>Объект.ДатаНач</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаНачКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ДатаНачРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="ДатаКон" id="16">
+					<DataPath>Объект.ДатаКон</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ДатаКонРасширеннаяПодсказка" id="18"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="ГруппаСтраницы" id="98">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="99"/>
+			<ChildItems>
+				<Page name="ГруппаНалог" id="100">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Налог на землю</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа налог</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаНалогРасширеннаяПодсказка" id="101"/>
+					<ChildItems>
+						<Table name="НалогиЗемля" id="22">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.НалогиЗемля</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="НалогиЗемляКонтекстноеМеню" id="23"/>
+							<AutoCommandBar name="НалогиЗемляКоманднаяПанель" id="24"/>
+							<ExtendedTooltip name="НалогиЗемляРасширеннаяПодсказка" id="25"/>
+							<SearchStringAddition name="НалогиЗемляСтрокаПоиска" id="26">
+								<AdditionSource>
+									<Item>НалогиЗемля</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НалогиЗемляСтрокаПоискаКонтекстноеМеню" id="27"/>
+								<ExtendedTooltip name="НалогиЗемляСтрокаПоискаРасширеннаяПодсказка" id="28"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="НалогиЗемляСостояниеПросмотра" id="29">
+								<AdditionSource>
+									<Item>НалогиЗемля</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НалогиЗемляСостояниеПросмотраКонтекстноеМеню" id="30"/>
+								<ExtendedTooltip name="НалогиЗемляСостояниеПросмотраРасширеннаяПодсказка" id="31"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="НалогиЗемляУправлениеПоиском" id="32">
+								<AdditionSource>
+									<Item>НалогиЗемля</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="НалогиЗемляУправлениеПоискомКонтекстноеМеню" id="33"/>
+								<ExtendedTooltip name="НалогиЗемляУправлениеПоискомРасширеннаяПодсказка" id="34"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="НалогиЗемляНомерСтроки" id="35">
+									<DataPath>Объект.НалогиЗемля.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляНомерСтрокиКонтекстноеМеню" id="36"/>
+									<ExtendedTooltip name="НалогиЗемляНомерСтрокиРасширеннаяПодсказка" id="37"/>
+								</LabelField>
+								<InputField name="НалогиЗемляЗемУчасток" id="38">
+									<DataPath>Объект.НалогиЗемля.ЗемУчасток</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляЗемУчастокКонтекстноеМеню" id="39"/>
+									<ExtendedTooltip name="НалогиЗемляЗемУчастокРасширеннаяПодсказка" id="40"/>
+								</InputField>
+								<InputField name="НалогиЗемляПлощадьПоНорме" id="41">
+									<DataPath>Объект.НалогиЗемля.ПлощадьПоНорме</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляПлощадьПоНормеКонтекстноеМеню" id="42"/>
+									<ExtendedTooltip name="НалогиЗемляПлощадьПоНормеРасширеннаяПодсказка" id="43"/>
+								</InputField>
+								<InputField name="НалогиЗемляПлощадьСверх" id="44">
+									<DataPath>Объект.НалогиЗемля.ПлощадьСверх</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляПлощадьСверхКонтекстноеМеню" id="45"/>
+									<ExtendedTooltip name="НалогиЗемляПлощадьСверхРасширеннаяПодсказка" id="46"/>
+								</InputField>
+								<InputField name="НалогиЗемляНеОблПоНорме" id="47">
+									<DataPath>Объект.НалогиЗемля.НеОблПоНорме</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляНеОблПоНормеКонтекстноеМеню" id="48"/>
+									<ExtendedTooltip name="НалогиЗемляНеОблПоНормеРасширеннаяПодсказка" id="49"/>
+								</InputField>
+								<InputField name="НалогиЗемляНеоблСверх" id="50">
+									<DataPath>Объект.НалогиЗемля.НеоблСверх</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляНеоблСверхКонтекстноеМеню" id="51"/>
+									<ExtendedTooltip name="НалогиЗемляНеоблСверхРасширеннаяПодсказка" id="52"/>
+								</InputField>
+								<InputField name="НалогиЗемляСтавкаПоНорме" id="53">
+									<DataPath>Объект.НалогиЗемля.СтавкаПоНорме</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляСтавкаПоНормеКонтекстноеМеню" id="54"/>
+									<ExtendedTooltip name="НалогиЗемляСтавкаПоНормеРасширеннаяПодсказка" id="55"/>
+								</InputField>
+								<InputField name="НалогиЗемляСтавкаСверх" id="56">
+									<DataPath>Объект.НалогиЗемля.СтавкаСверх</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляСтавкаСверхКонтекстноеМеню" id="57"/>
+									<ExtendedTooltip name="НалогиЗемляСтавкаСверхРасширеннаяПодсказка" id="58"/>
+								</InputField>
+								<InputField name="НалогиЗемляСуммаНачисления" id="59">
+									<DataPath>Объект.НалогиЗемля.СуммаНачисления</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляСуммаНачисленияКонтекстноеМеню" id="60"/>
+									<ExtendedTooltip name="НалогиЗемляСуммаНачисленияРасширеннаяПодсказка" id="61"/>
+								</InputField>
+								<InputField name="НалогиЗемляСуммаКПроводке" id="62">
+									<DataPath>Объект.НалогиЗемля.СуммаКПроводке</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляСуммаКПроводкеКонтекстноеМеню" id="63"/>
+									<ExtendedTooltip name="НалогиЗемляСуммаКПроводкеРасширеннаяПодсказка" id="64"/>
+								</InputField>
+								<InputField name="НалогиЗемляНалогВПределахНормы" id="65">
+									<DataPath>Объект.НалогиЗемля.НалогВПределахНормы</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляНалогВПределахНормыКонтекстноеМеню" id="66"/>
+									<ExtendedTooltip name="НалогиЗемляНалогВПределахНормыРасширеннаяПодсказка" id="67"/>
+								</InputField>
+								<InputField name="НалогиЗемляНалогСверхНормы" id="68">
+									<DataPath>Объект.НалогиЗемля.НалогСверхНормы</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляНалогСверхНормыКонтекстноеМеню" id="69"/>
+									<ExtendedTooltip name="НалогиЗемляНалогСверхНормыРасширеннаяПодсказка" id="70"/>
+								</InputField>
+								<InputField name="НалогиЗемляОблВПределахНормы" id="71">
+									<DataPath>Объект.НалогиЗемля.ОблВПределахНормы</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляОблВПределахНормыКонтекстноеМеню" id="72"/>
+									<ExtendedTooltip name="НалогиЗемляОблВПределахНормыРасширеннаяПодсказка" id="73"/>
+								</InputField>
+								<InputField name="НалогиЗемляОблСверхНормы" id="74">
+									<DataPath>Объект.НалогиЗемля.ОблСверхНормы</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляОблСверхНормыКонтекстноеМеню" id="75"/>
+									<ExtendedTooltip name="НалогиЗемляОблСверхНормыРасширеннаяПодсказка" id="76"/>
+								</InputField>
+								<InputField name="НалогиЗемляСчетЗатрат" id="77">
+									<DataPath>Объект.НалогиЗемля.СчетЗатрат</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляСчетЗатратКонтекстноеМеню" id="78"/>
+									<ExtendedTooltip name="НалогиЗемляСчетЗатратРасширеннаяПодсказка" id="79"/>
+								</InputField>
+								<InputField name="НалогиЗемляСубконто1" id="80">
+									<DataPath>Объект.НалогиЗемля.Субконто1</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляСубконто1КонтекстноеМеню" id="81"/>
+									<ExtendedTooltip name="НалогиЗемляСубконто1РасширеннаяПодсказка" id="82"/>
+								</InputField>
+								<InputField name="НалогиЗемляСубконто2" id="83">
+									<DataPath>Объект.НалогиЗемля.Субконто2</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляСубконто2КонтекстноеМеню" id="84"/>
+									<ExtendedTooltip name="НалогиЗемляСубконто2РасширеннаяПодсказка" id="85"/>
+								</InputField>
+								<InputField name="НалогиЗемляСубконто3" id="86">
+									<DataPath>Объект.НалогиЗемля.Субконто3</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НалогиЗемляСубконто3КонтекстноеМеню" id="87"/>
+									<ExtendedTooltip name="НалогиЗемляСубконто3РасширеннаяПодсказка" id="88"/>
+								</InputField>
+								<CheckBoxField name="НалогиЗемляНаходитсяСЮрЛицом" id="89">
+									<DataPath>Объект.НалогиЗемля.НаходитсяСЮрЛицом</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="НалогиЗемляНаходитсяСЮрЛицомКонтекстноеМеню" id="90"/>
+									<ExtendedTooltip name="НалогиЗемляНаходитсяСЮрЛицомРасширеннаяПодсказка" id="91"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.НалогНаЗемлю</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

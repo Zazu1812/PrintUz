@@ -1,0 +1,711 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="219">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="220"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаДата" id="221">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДатаРасширеннаяПодсказка" id="222"/>
+					<ChildItems>
+						<InputField name="Номер" id="1">
+							<DataPath>Объект.Number</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+						</InputField>
+						<InputField name="Дата" id="4">
+							<DataPath>Объект.Date</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+						</InputField>
+						<InputField name="Организация" id="34">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="36"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаОбщая" id="227">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа общая</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа общая</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаОбщаяРасширеннаяПодсказка" id="228"/>
+					<ChildItems>
+						<UsualGroup name="Группа1Столбец" id="223">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 столбец</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 столбец</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1СтолбецРасширеннаяПодсказка" id="224"/>
+							<ChildItems>
+								<UsualGroup name="Группа1Строка" id="225">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа1 строка</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа1 строка</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="Группа1СтрокаРасширеннаяПодсказка" id="226"/>
+									<ChildItems>
+										<InputField name="СерияВходящегоДокумента" id="64">
+											<DataPath>Объект.СерияВходящегоДокумента</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="СерияВходящегоДокументаКонтекстноеМеню" id="65"/>
+											<ExtendedTooltip name="СерияВходящегоДокументаРасширеннаяПодсказка" id="66"/>
+										</InputField>
+										<InputField name="НомерВходящегоДокумента" id="28">
+											<DataPath>Объект.НомерВходящегоДокумента</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="НомерВходящегоДокументаКонтекстноеМеню" id="29"/>
+											<ExtendedTooltip name="НомерВходящегоДокументаРасширеннаяПодсказка" id="30"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<InputField name="ПериодРегистрации" id="46">
+									<DataPath>Объект.ПериодРегистрации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПериодРегистрацииКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="ПериодРегистрацииРасширеннаяПодсказка" id="48"/>
+								</InputField>
+								<InputField name="ПерерассчитываемыйДокумент" id="43">
+									<DataPath>Объект.ПерерассчитываемыйДокумент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПерерассчитываемыйДокументКонтекстноеМеню" id="44"/>
+									<ExtendedTooltip name="ПерерассчитываемыйДокументРасширеннаяПодсказка" id="45"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа2Столбец" id="229">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа2 столбец</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа2 столбец</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа2СтолбецРасширеннаяПодсказка" id="230"/>
+							<ChildItems>
+								<InputField name="Сотрудник" id="73">
+									<DataPath>Объект.Сотрудник</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СотрудникКонтекстноеМеню" id="74"/>
+									<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="75"/>
+								</InputField>
+								<InputField name="Приказ" id="49">
+									<DataPath>Объект.Приказ</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПриказКонтекстноеМеню" id="50"/>
+									<ExtendedTooltip name="ПриказРасширеннаяПодсказка" id="51"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="76">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="77"/>
+			<ChildItems>
+				<Page name="ГруппаУсловия" id="231">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа условия</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа условия</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаУсловияРасширеннаяПодсказка" id="232"/>
+					<ChildItems>
+						<UsualGroup name="Группа1Строка1" id="233">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 строка1</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа1 строка1</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа1Строка1РасширеннаяПодсказка" id="234"/>
+							<ChildItems>
+								<InputField name="ДатаНачала" id="16">
+									<DataPath>Объект.ДатаНачала</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="ДатаНачалаРасширеннаяПодсказка" id="18"/>
+								</InputField>
+								<InputField name="ДатаОкончания" id="19">
+									<DataPath>Объект.ДатаОкончания</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="ДатаОкончанияРасширеннаяПодсказка" id="21"/>
+								</InputField>
+								<InputField name="РабочийГодС" id="58">
+									<DataPath>Объект.РабочийГодС</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РабочийГодСКонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="РабочийГодСРасширеннаяПодсказка" id="60"/>
+								</InputField>
+								<InputField name="РабочийГодПо" id="55">
+									<DataPath>Объект.РабочийГодПо</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РабочийГодПоКонтекстноеМеню" id="56"/>
+									<ExtendedTooltip name="РабочийГодПоРасширеннаяПодсказка" id="57"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа2строка" id="238">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа2строка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа2строка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа2строкаРасширеннаяПодсказка" id="239"/>
+							<ChildItems>
+								<InputField name="ДнейЧасовБольничного" id="70">
+									<DataPath>Объект.ДнейЧасовБольничного</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДнейЧасовБольничногоКонтекстноеМеню" id="71"/>
+									<ExtendedTooltip name="ДнейЧасовБольничногоРасширеннаяПодсказка" id="72"/>
+								</InputField>
+								<LabelDecoration name="Декорация1" id="235">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>рабочих дней</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация1КонтекстноеМеню" id="236"/>
+									<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="237"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="Группа3Строка" id="240">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа3 строка</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа3 строка</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа3СтрокаРасширеннаяПодсказка" id="241"/>
+							<ChildItems>
+								<InputField name="Коэффициент" id="25">
+									<DataPath>Объект.Коэффициент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="КоэффициентКонтекстноеМеню" id="26"/>
+									<ExtendedTooltip name="КоэффициентРасширеннаяПодсказка" id="27"/>
+								</InputField>
+								<InputField name="Размер" id="61">
+									<DataPath>Объект.Размер</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РазмерКонтекстноеМеню" id="62"/>
+									<ExtendedTooltip name="РазмерРасширеннаяПодсказка" id="63"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаНачисления" id="78">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Начисления</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаНачисленияРасширеннаяПодсказка" id="79"/>
+					<ChildItems>
+						<Table name="Начисления" id="80">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Начисления</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="НачисленияКонтекстноеМеню" id="81"/>
+							<AutoCommandBar name="НачисленияКоманднаяПанель" id="82"/>
+							<ExtendedTooltip name="НачисленияРасширеннаяПодсказка" id="83"/>
+							<SearchStringAddition name="НачисленияСтрокаПоиска" id="84">
+								<AdditionSource>
+									<Item>Начисления</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НачисленияСтрокаПоискаКонтекстноеМеню" id="85"/>
+								<ExtendedTooltip name="НачисленияСтрокаПоискаРасширеннаяПодсказка" id="86"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="НачисленияСостояниеПросмотра" id="87">
+								<AdditionSource>
+									<Item>Начисления</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НачисленияСостояниеПросмотраКонтекстноеМеню" id="88"/>
+								<ExtendedTooltip name="НачисленияСостояниеПросмотраРасширеннаяПодсказка" id="89"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="НачисленияУправлениеПоиском" id="90">
+								<AdditionSource>
+									<Item>Начисления</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="НачисленияУправлениеПоискомКонтекстноеМеню" id="91"/>
+								<ExtendedTooltip name="НачисленияУправлениеПоискомРасширеннаяПодсказка" id="92"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="НачисленияНомерСтроки" id="93">
+									<DataPath>Объект.Начисления.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияНомерСтрокиКонтекстноеМеню" id="94"/>
+									<ExtendedTooltip name="НачисленияНомерСтрокиРасширеннаяПодсказка" id="95"/>
+								</LabelField>
+								<CheckBoxField name="НачисленияАвторасчет" id="96">
+									<DataPath>Объект.Начисления.Авторасчет</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="НачисленияАвторасчетКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="НачисленияАвторасчетРасширеннаяПодсказка" id="98"/>
+								</CheckBoxField>
+								<InputField name="НачисленияВидРасчета" id="99">
+									<DataPath>Объект.Начисления.ВидРасчета</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияВидРасчетаКонтекстноеМеню" id="100"/>
+									<ExtendedTooltip name="НачисленияВидРасчетаРасширеннаяПодсказка" id="101"/>
+								</InputField>
+								<InputField name="НачисленияДатаНачала" id="102">
+									<DataPath>Объект.Начисления.ДатаНачала</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияДатаНачалаКонтекстноеМеню" id="103"/>
+									<ExtendedTooltip name="НачисленияДатаНачалаРасширеннаяПодсказка" id="104"/>
+								</InputField>
+								<InputField name="НачисленияДатаНачалаСобытия" id="105">
+									<DataPath>Объект.Начисления.ДатаНачалаСобытия</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияДатаНачалаСобытияКонтекстноеМеню" id="106"/>
+									<ExtendedTooltip name="НачисленияДатаНачалаСобытияРасширеннаяПодсказка" id="107"/>
+								</InputField>
+								<InputField name="НачисленияДатаОкончания" id="108">
+									<DataPath>Объект.Начисления.ДатаОкончания</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияДатаОкончанияКонтекстноеМеню" id="109"/>
+									<ExtendedTooltip name="НачисленияДатаОкончанияРасширеннаяПодсказка" id="110"/>
+								</InputField>
+								<InputField name="НачисленияДополнительныеДанные" id="111">
+									<DataPath>Объект.Начисления.ДополнительныеДанные</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияДополнительныеДанныеКонтекстноеМеню" id="112"/>
+									<ExtendedTooltip name="НачисленияДополнительныеДанныеРасширеннаяПодсказка" id="113"/>
+								</InputField>
+								<InputField name="НачисленияКоличествоДней" id="114">
+									<DataPath>Объект.Начисления.КоличествоДней</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияКоличествоДнейКонтекстноеМеню" id="115"/>
+									<ExtendedTooltip name="НачисленияКоличествоДнейРасширеннаяПодсказка" id="116"/>
+								</InputField>
+								<InputField name="НачисленияНормаДней" id="117">
+									<DataPath>Объект.Начисления.НормаДней</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияНормаДнейКонтекстноеМеню" id="118"/>
+									<ExtendedTooltip name="НачисленияНормаДнейРасширеннаяПодсказка" id="119"/>
+								</InputField>
+								<InputField name="НачисленияНормаДнейПоПятидневке" id="120">
+									<DataPath>Объект.Начисления.НормаДнейПоПятидневке</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияНормаДнейПоПятидневкеКонтекстноеМеню" id="121"/>
+									<ExtendedTooltip name="НачисленияНормаДнейПоПятидневкеРасширеннаяПодсказка" id="122"/>
+								</InputField>
+								<InputField name="НачисленияНормаЧасов" id="123">
+									<DataPath>Объект.Начисления.НормаЧасов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияНормаЧасовКонтекстноеМеню" id="124"/>
+									<ExtendedTooltip name="НачисленияНормаЧасовРасширеннаяПодсказка" id="125"/>
+								</InputField>
+								<InputField name="НачисленияОсновнойОклад" id="126">
+									<DataPath>Объект.Начисления.ОсновнойОклад</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияОсновнойОкладКонтекстноеМеню" id="127"/>
+									<ExtendedTooltip name="НачисленияОсновнойОкладРасширеннаяПодсказка" id="128"/>
+								</InputField>
+								<InputField name="НачисленияОтработаноДней" id="129">
+									<DataPath>Объект.Начисления.ОтработаноДней</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияОтработаноДнейКонтекстноеМеню" id="130"/>
+									<ExtendedTooltip name="НачисленияОтработаноДнейРасширеннаяПодсказка" id="131"/>
+								</InputField>
+								<InputField name="НачисленияОтработаноДнейПоПятидневке" id="132">
+									<DataPath>Объект.Начисления.ОтработаноДнейПоПятидневке</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияОтработаноДнейПоПятидневкеКонтекстноеМеню" id="133"/>
+									<ExtendedTooltip name="НачисленияОтработаноДнейПоПятидневкеРасширеннаяПодсказка" id="134"/>
+								</InputField>
+								<InputField name="НачисленияОтработаноЧасов" id="135">
+									<DataPath>Объект.Начисления.ОтработаноЧасов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияОтработаноЧасовКонтекстноеМеню" id="136"/>
+									<ExtendedTooltip name="НачисленияОтработаноЧасовРасширеннаяПодсказка" id="137"/>
+								</InputField>
+								<InputField name="НачисленияПериодРасчетаСреднегоЗаработкаНачало" id="138">
+									<DataPath>Объект.Начисления.ПериодРасчетаСреднегоЗаработкаНачало</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияПериодРасчетаСреднегоЗаработкаНачалоКонтекстноеМеню" id="139"/>
+									<ExtendedTooltip name="НачисленияПериодРасчетаСреднегоЗаработкаНачалоРасширеннаяПодсказка" id="140"/>
+								</InputField>
+								<InputField name="НачисленияПериодРасчетаСреднегоЗаработкаОкончание" id="141">
+									<DataPath>Объект.Начисления.ПериодРасчетаСреднегоЗаработкаОкончание</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияПериодРасчетаСреднегоЗаработкаОкончаниеКонтекстноеМеню" id="142"/>
+									<ExtendedTooltip name="НачисленияПериодРасчетаСреднегоЗаработкаОкончаниеРасширеннаяПодсказка" id="143"/>
+								</InputField>
+								<InputField name="НачисленияПодразделениеОрганизации" id="144">
+									<DataPath>Объект.Начисления.ПодразделениеОрганизации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияПодразделениеОрганизацииКонтекстноеМеню" id="145"/>
+									<ExtendedTooltip name="НачисленияПодразделениеОрганизацииРасширеннаяПодсказка" id="146"/>
+								</InputField>
+								<InputField name="НачисленияРазмер" id="147">
+									<DataPath>Объект.Начисления.Размер</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияРазмерКонтекстноеМеню" id="148"/>
+									<ExtendedTooltip name="НачисленияРазмерРасширеннаяПодсказка" id="149"/>
+								</InputField>
+								<InputField name="НачисленияРезультат" id="150">
+									<DataPath>Объект.Начисления.Результат</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияРезультатКонтекстноеМеню" id="151"/>
+									<ExtendedTooltip name="НачисленияРезультатРасширеннаяПодсказка" id="152"/>
+								</InputField>
+								<InputField name="НачисленияСверхОклада" id="153">
+									<DataPath>Объект.Начисления.СверхОклада</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияСверхОкладаКонтекстноеМеню" id="154"/>
+									<ExtendedTooltip name="НачисленияСверхОкладаРасширеннаяПодсказка" id="155"/>
+								</InputField>
+								<InputField name="НачисленияСотрудник" id="156">
+									<DataPath>Объект.Начисления.Сотрудник</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НачисленияСотрудникКонтекстноеМеню" id="157"/>
+									<ExtendedTooltip name="НачисленияСотрудникРасширеннаяПодсказка" id="158"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаРасчетСреднегоПоКалендарным" id="159">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Расчет среднего по календарным</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаРасчетСреднегоПоКалендарнымРасширеннаяПодсказка" id="160"/>
+					<ChildItems>
+						<InputField name="ВсегоДоходыОблагаемыеЕСП" id="7">
+							<DataPath>Объект.ВсегоДоходыОблагаемыеЕСП</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ВсегоДоходыОблагаемыеЕСПКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ВсегоДоходыОблагаемыеЕСПРасширеннаяПодсказка" id="9"/>
+						</InputField>
+						<InputField name="ВсегоОсновныеОклады" id="10">
+							<DataPath>Объект.ВсегоОсновныеОклады</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ВсегоОсновныеОкладыКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="ВсегоОсновныеОкладыРасширеннаяПодсказка" id="12"/>
+						</InputField>
+						<InputField name="ВсегоСверхОклада" id="13">
+							<DataPath>Объект.ВсегоСверхОклада</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ВсегоСверхОкладаКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="ВсегоСверхОкладаРасширеннаяПодсказка" id="15"/>
+						</InputField>
+						<InputField name="ОграничениеПособия" id="31">
+							<DataPath>Объект.ОграничениеПособия</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОграничениеПособияКонтекстноеМеню" id="32"/>
+							<ExtendedTooltip name="ОграничениеПособияРасширеннаяПодсказка" id="33"/>
+						</InputField>
+						<InputField name="ПервичныйБольничныйЛист" id="40">
+							<DataPath>Объект.ПервичныйБольничныйЛист</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПервичныйБольничныйЛистКонтекстноеМеню" id="41"/>
+							<ExtendedTooltip name="ПервичныйБольничныйЛистРасширеннаяПодсказка" id="42"/>
+						</InputField>
+						<InputField name="ПроцентОплаты" id="52">
+							<DataPath>Объект.ПроцентОплаты</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПроцентОплатыКонтекстноеМеню" id="53"/>
+							<ExtendedTooltip name="ПроцентОплатыРасширеннаяПодсказка" id="54"/>
+						</InputField>
+						<Table name="РасчетСреднегоПоКалендарным" id="161">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.РасчетСреднегоПоКалендарным</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="РасчетСреднегоПоКалендарнымКонтекстноеМеню" id="162"/>
+							<AutoCommandBar name="РасчетСреднегоПоКалендарнымКоманднаяПанель" id="163"/>
+							<ExtendedTooltip name="РасчетСреднегоПоКалендарнымРасширеннаяПодсказка" id="164"/>
+							<SearchStringAddition name="РасчетСреднегоПоКалендарнымСтрокаПоиска" id="165">
+								<AdditionSource>
+									<Item>РасчетСреднегоПоКалендарным</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РасчетСреднегоПоКалендарнымСтрокаПоискаКонтекстноеМеню" id="166"/>
+								<ExtendedTooltip name="РасчетСреднегоПоКалендарнымСтрокаПоискаРасширеннаяПодсказка" id="167"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="РасчетСреднегоПоКалендарнымСостояниеПросмотра" id="168">
+								<AdditionSource>
+									<Item>РасчетСреднегоПоКалендарным</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РасчетСреднегоПоКалендарнымСостояниеПросмотраКонтекстноеМеню" id="169"/>
+								<ExtendedTooltip name="РасчетСреднегоПоКалендарнымСостояниеПросмотраРасширеннаяПодсказка" id="170"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="РасчетСреднегоПоКалендарнымУправлениеПоиском" id="171">
+								<AdditionSource>
+									<Item>РасчетСреднегоПоКалендарным</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="РасчетСреднегоПоКалендарнымУправлениеПоискомКонтекстноеМеню" id="172"/>
+								<ExtendedTooltip name="РасчетСреднегоПоКалендарнымУправлениеПоискомРасширеннаяПодсказка" id="173"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="РасчетСреднегоПоКалендарнымНомерСтроки" id="174">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымНомерСтрокиКонтекстноеМеню" id="175"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымНомерСтрокиРасширеннаяПодсказка" id="176"/>
+								</LabelField>
+								<InputField name="РасчетСреднегоПоКалендарнымВидРасчета" id="177">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.ВидРасчета</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымВидРасчетаКонтекстноеМеню" id="178"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымВидРасчетаРасширеннаяПодсказка" id="179"/>
+								</InputField>
+								<InputField name="РасчетСреднегоПоКалендарнымБазовыйПериодНачало" id="180">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.БазовыйПериодНачало</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымБазовыйПериодНачалоКонтекстноеМеню" id="181"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымБазовыйПериодНачалоРасширеннаяПодсказка" id="182"/>
+								</InputField>
+								<InputField name="РасчетСреднегоПоКалендарнымБазовыйПериодКонец" id="183">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.БазовыйПериодКонец</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымБазовыйПериодКонецКонтекстноеМеню" id="184"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымБазовыйПериодКонецРасширеннаяПодсказка" id="185"/>
+								</InputField>
+								<InputField name="РасчетСреднегоПоКалендарнымКоэффициентИндексации" id="186">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.КоэффициентИндексации</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымКоэффициентИндексацииКонтекстноеМеню" id="187"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымКоэффициентИндексацииРасширеннаяПодсказка" id="188"/>
+								</InputField>
+								<InputField name="РасчетСреднегоПоКалендарнымРезультат" id="189">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.Результат</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымРезультатКонтекстноеМеню" id="190"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымРезультатРасширеннаяПодсказка" id="191"/>
+								</InputField>
+								<InputField name="РасчетСреднегоПоКалендарнымОтработаноПоПятидневке" id="192">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.ОтработаноПоПятидневке</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымОтработаноПоПятидневкеКонтекстноеМеню" id="193"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымОтработаноПоПятидневкеРасширеннаяПодсказка" id="194"/>
+								</InputField>
+								<InputField name="РасчетСреднегоПоКалендарнымНормаПоПятидневке" id="195">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.НормаПоПятидневке</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымНормаПоПятидневкеКонтекстноеМеню" id="196"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымНормаПоПятидневкеРасширеннаяПодсказка" id="197"/>
+								</InputField>
+								<InputField name="РасчетСреднегоПоКалендарнымОтработаноДней" id="198">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.ОтработаноДней</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымОтработаноДнейКонтекстноеМеню" id="199"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымОтработаноДнейРасширеннаяПодсказка" id="200"/>
+								</InputField>
+								<InputField name="РасчетСреднегоПоКалендарнымОтработаноЧасов" id="201">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.ОтработаноЧасов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымОтработаноЧасовКонтекстноеМеню" id="202"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымОтработаноЧасовРасширеннаяПодсказка" id="203"/>
+								</InputField>
+								<InputField name="РасчетСреднегоПоКалендарнымЧислоМесяцев" id="204">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.ЧислоМесяцев</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымЧислоМесяцевКонтекстноеМеню" id="205"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымЧислоМесяцевРасширеннаяПодсказка" id="206"/>
+								</InputField>
+								<InputField name="РасчетСреднегоПоКалендарнымМесяц" id="207">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.Месяц</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымМесяцКонтекстноеМеню" id="208"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымМесяцРасширеннаяПодсказка" id="209"/>
+								</InputField>
+								<InputField name="РасчетСреднегоПоКалендарнымДоходыОблагаемыеЕСП" id="210">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.ДоходыОблагаемыеЕСП</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымДоходыОблагаемыеЕСПКонтекстноеМеню" id="211"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымДоходыОблагаемыеЕСПРасширеннаяПодсказка" id="212"/>
+								</InputField>
+								<InputField name="РасчетСреднегоПоКалендарнымОсновнойОклад" id="213">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.ОсновнойОклад</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымОсновнойОкладКонтекстноеМеню" id="214"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымОсновнойОкладРасширеннаяПодсказка" id="215"/>
+								</InputField>
+								<InputField name="РасчетСреднегоПоКалендарнымСверхОклада" id="216">
+									<DataPath>Объект.РасчетСреднегоПоКалендарным.СверхОклада</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="РасчетСреднегоПоКалендарнымСверхОкладаКонтекстноеМеню" id="217"/>
+									<ExtendedTooltip name="РасчетСреднегоПоКалендарнымСверхОкладаРасширеннаяПодсказка" id="218"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+						<InputField name="Физлицо" id="67">
+							<DataPath>Объект.Физлицо</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ФизлицоКонтекстноеМеню" id="68"/>
+							<ExtendedTooltip name="ФизлицоРасширеннаяПодсказка" id="69"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<InputField name="Ответственный" id="37">
+			<DataPath>Объект.Ответственный</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="39"/>
+		</InputField>
+		<InputField name="Комментарий" id="22">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="24"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.НачислениеПоБольничномуЛисту</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

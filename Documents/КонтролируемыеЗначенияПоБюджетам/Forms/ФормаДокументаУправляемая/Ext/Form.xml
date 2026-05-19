@@ -1,0 +1,219 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="98">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="99"/>
+			<ChildItems>
+				<UsualGroup name="Группа" id="100">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаРасширеннаяПодсказка" id="101"/>
+					<ChildItems>
+						<InputField name="Номер" id="1">
+							<DataPath>Объект.Number</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+						</InputField>
+						<InputField name="Дата" id="4">
+							<DataPath>Объект.Date</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<InputField name="Сценарий" id="7">
+					<DataPath>Объект.Сценарий</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СценарийКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="СценарийРасширеннаяПодсказка" id="9"/>
+				</InputField>
+				<InputField name="ВидКонтролируемыхЗначений" id="10">
+					<DataPath>Объект.ВидКонтролируемыхЗначений</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ВидКонтролируемыхЗначенийКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ВидКонтролируемыхЗначенийРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="ИспользованиеКонтролируемыхЗначений" id="13">
+					<DataPath>Объект.ИспользованиеКонтролируемыхЗначений</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ИспользованиеКонтролируемыхЗначенийКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ИспользованиеКонтролируемыхЗначенийРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="ВидОграниченияОборотов" id="16">
+					<DataPath>Объект.ВидОграниченияОборотов</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ВидОграниченияОборотовКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ВидОграниченияОборотовРасширеннаяПодсказка" id="18"/>
+				</InputField>
+				<InputField name="КонтролирующийСценарий" id="19">
+					<DataPath>Объект.КонтролирующийСценарий</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КонтролирующийСценарийКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="КонтролирующийСценарийРасширеннаяПодсказка" id="21"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="ГраницыЗначений" id="55">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.ГраницыЗначений</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ГраницыЗначенийКонтекстноеМеню" id="56"/>
+			<AutoCommandBar name="ГраницыЗначенийКоманднаяПанель" id="57"/>
+			<ExtendedTooltip name="ГраницыЗначенийРасширеннаяПодсказка" id="58"/>
+			<SearchStringAddition name="ГраницыЗначенийСтрокаПоиска" id="59">
+				<AdditionSource>
+					<Item>ГраницыЗначений</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ГраницыЗначенийСтрокаПоискаКонтекстноеМеню" id="60"/>
+				<ExtendedTooltip name="ГраницыЗначенийСтрокаПоискаРасширеннаяПодсказка" id="61"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ГраницыЗначенийСостояниеПросмотра" id="62">
+				<AdditionSource>
+					<Item>ГраницыЗначений</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ГраницыЗначенийСостояниеПросмотраКонтекстноеМеню" id="63"/>
+				<ExtendedTooltip name="ГраницыЗначенийСостояниеПросмотраРасширеннаяПодсказка" id="64"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ГраницыЗначенийУправлениеПоиском" id="65">
+				<AdditionSource>
+					<Item>ГраницыЗначений</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ГраницыЗначенийУправлениеПоискомКонтекстноеМеню" id="66"/>
+				<ExtendedTooltip name="ГраницыЗначенийУправлениеПоискомРасширеннаяПодсказка" id="67"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ГраницыЗначенийНомерСтроки" id="68">
+					<DataPath>Объект.ГраницыЗначений.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГраницыЗначенийНомерСтрокиКонтекстноеМеню" id="69"/>
+					<ExtendedTooltip name="ГраницыЗначенийНомерСтрокиРасширеннаяПодсказка" id="70"/>
+				</LabelField>
+				<InputField name="ГраницыЗначенийПериод" id="71">
+					<DataPath>Объект.ГраницыЗначений.Период</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГраницыЗначенийПериодКонтекстноеМеню" id="72"/>
+					<ExtendedTooltip name="ГраницыЗначенийПериодРасширеннаяПодсказка" id="73"/>
+				</InputField>
+				<InputField name="ГраницыЗначенийСтатьяОборотов" id="74">
+					<DataPath>Объект.ГраницыЗначений.СтатьяОборотов</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГраницыЗначенийСтатьяОборотовКонтекстноеМеню" id="75"/>
+					<ExtendedTooltip name="ГраницыЗначенийСтатьяОборотовРасширеннаяПодсказка" id="76"/>
+				</InputField>
+				<InputField name="ГраницыЗначенийЦФО" id="77">
+					<DataPath>Объект.ГраницыЗначений.ЦФО</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГраницыЗначенийЦФОКонтекстноеМеню" id="78"/>
+					<ExtendedTooltip name="ГраницыЗначенийЦФОРасширеннаяПодсказка" id="79"/>
+				</InputField>
+				<InputField name="ГраницыЗначенийПроект" id="80">
+					<DataPath>Объект.ГраницыЗначений.Проект</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГраницыЗначенийПроектКонтекстноеМеню" id="81"/>
+					<ExtendedTooltip name="ГраницыЗначенийПроектРасширеннаяПодсказка" id="82"/>
+				</InputField>
+				<InputField name="ГраницыЗначенийКонтрагент" id="83">
+					<DataPath>Объект.ГраницыЗначений.Контрагент</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГраницыЗначенийКонтрагентКонтекстноеМеню" id="84"/>
+					<ExtendedTooltip name="ГраницыЗначенийКонтрагентРасширеннаяПодсказка" id="85"/>
+				</InputField>
+				<InputField name="ГраницыЗначенийНоменклатура" id="86">
+					<DataPath>Объект.ГраницыЗначений.Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГраницыЗначенийНоменклатураКонтекстноеМеню" id="87"/>
+					<ExtendedTooltip name="ГраницыЗначенийНоменклатураРасширеннаяПодсказка" id="88"/>
+				</InputField>
+				<InputField name="ГраницыЗначенийВидОтклоненияКонтролируемыхЗначений" id="89">
+					<DataPath>Объект.ГраницыЗначений.ВидОтклоненияКонтролируемыхЗначений</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГраницыЗначенийВидОтклоненияКонтролируемыхЗначенийКонтекстноеМеню" id="90"/>
+					<ExtendedTooltip name="ГраницыЗначенийВидОтклоненияКонтролируемыхЗначенийРасширеннаяПодсказка" id="91"/>
+				</InputField>
+				<InputField name="ГраницыЗначенийОтклонение" id="92">
+					<DataPath>Объект.ГраницыЗначений.Отклонение</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГраницыЗначенийОтклонениеКонтекстноеМеню" id="93"/>
+					<ExtendedTooltip name="ГраницыЗначенийОтклонениеРасширеннаяПодсказка" id="94"/>
+				</InputField>
+				<InputField name="ГраницыЗначенийСуммаСценарияКонтроль" id="95">
+					<DataPath>Объект.ГраницыЗначений.СуммаСценарияКонтроль</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ГраницыЗначенийСуммаСценарияКонтрольКонтекстноеМеню" id="96"/>
+					<ExtendedTooltip name="ГраницыЗначенийСуммаСценарияКонтрольРасширеннаяПодсказка" id="97"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Состояние" id="28">
+			<DataPath>Объект.Состояние</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="СостояниеКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="СостояниеРасширеннаяПодсказка" id="30"/>
+		</InputField>
+		<InputField name="Ответственный" id="22">
+			<DataPath>Объект.Ответственный</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<InputField name="Комментарий" id="25">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="27"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.КонтролируемыеЗначенияПоБюджетам</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

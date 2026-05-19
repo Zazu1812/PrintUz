@@ -1,0 +1,610 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="" id="-1"/>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="УзелИнформационнойБазы" id="7">
+			<DataPath>Объект.УзелИнформационнойБазы</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="УзелИнформационнойБазыКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="УзелИнформационнойБазыРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="ТипНастройки" id="10">
+			<DataPath>Объект.ТипНастройки</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ТипНастройкиКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ТипНастройкиРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<CheckBoxField name="ПроизводитьПриемСообщений" id="13">
+			<DataPath>Объект.ПроизводитьПриемСообщений</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПроизводитьПриемСообщенийКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ПроизводитьПриемСообщенийРасширеннаяПодсказка" id="15"/>
+		</CheckBoxField>
+		<CheckBoxField name="ПроизводитьОтправкуСообщений" id="16">
+			<DataPath>Объект.ПроизводитьОтправкуСообщений</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПроизводитьОтправкуСообщенийКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ПроизводитьОтправкуСообщенийРасширеннаяПодсказка" id="18"/>
+		</CheckBoxField>
+		<InputField name="КоличествоЭлементовВТранзакцииНаВыгрузкуДанных" id="19">
+			<DataPath>Объект.КоличествоЭлементовВТранзакцииНаВыгрузкуДанных</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КоличествоЭлементовВТранзакцииНаВыгрузкуДанныхКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="КоличествоЭлементовВТранзакцииНаВыгрузкуДанныхРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="КоличествоЭлементовВТранзакцииНаЗагрузкуДанных" id="22">
+			<DataPath>Объект.КоличествоЭлементовВТранзакцииНаЗагрузкуДанных</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КоличествоЭлементовВТранзакцииНаЗагрузкуДанныхКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="КоличествоЭлементовВТранзакцииНаЗагрузкуДанныхРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<CheckBoxField name="ВыполнятьАрхивациюФайловОбмена" id="25">
+			<DataPath>Объект.ВыполнятьАрхивациюФайловОбмена</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ВыполнятьАрхивациюФайловОбменаКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="ВыполнятьАрхивациюФайловОбменаРасширеннаяПодсказка" id="27"/>
+		</CheckBoxField>
+		<InputField name="ПарольНаОтправку" id="28">
+			<DataPath>Объект.ПарольНаОтправку</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПарольНаОтправкуКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="ПарольНаОтправкуРасширеннаяПодсказка" id="30"/>
+		</InputField>
+		<InputField name="ПарольНаПрием" id="31">
+			<DataPath>Объект.ПарольНаПрием</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПарольНаПриемКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="ПарольНаПриемРасширеннаяПодсказка" id="33"/>
+		</InputField>
+		<InputField name="КаталогОбменаИнформацией" id="34">
+			<DataPath>Объект.КаталогОбменаИнформацией</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КаталогОбменаИнформациейКонтекстноеМеню" id="35"/>
+			<ExtendedTooltip name="КаталогОбменаИнформациейРасширеннаяПодсказка" id="36"/>
+		</InputField>
+		<InputField name="FTPАдресОбмена" id="37">
+			<DataPath>Объект.FTPАдресОбмена</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="FTPАдресОбменаКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="FTPАдресОбменаРасширеннаяПодсказка" id="39"/>
+		</InputField>
+		<InputField name="ПортFTPСоединения" id="40">
+			<DataPath>Объект.ПортFTPСоединения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПортFTPСоединенияКонтекстноеМеню" id="41"/>
+			<ExtendedTooltip name="ПортFTPСоединенияРасширеннаяПодсказка" id="42"/>
+		</InputField>
+		<InputField name="ПользовательFTPСоединения" id="43">
+			<DataPath>Объект.ПользовательFTPСоединения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПользовательFTPСоединенияКонтекстноеМеню" id="44"/>
+			<ExtendedTooltip name="ПользовательFTPСоединенияРасширеннаяПодсказка" id="45"/>
+		</InputField>
+		<InputField name="ПарольFTPСоединения" id="46">
+			<DataPath>Объект.ПарольFTPСоединения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПарольFTPСоединенияКонтекстноеМеню" id="47"/>
+			<ExtendedTooltip name="ПарольFTPСоединенияРасширеннаяПодсказка" id="48"/>
+		</InputField>
+		<InputField name="Комментарий" id="49">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="50"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="51"/>
+		</InputField>
+		<InputField name="МаксимальныйРазмерОтправляемогоПолучаемогоПакетаЧерезFTP" id="52">
+			<DataPath>Объект.МаксимальныйРазмерОтправляемогоПолучаемогоПакетаЧерезFTP</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="МаксимальныйРазмерОтправляемогоПолучаемогоПакетаЧерезFTPКонтекстноеМеню" id="53"/>
+			<ExtendedTooltip name="МаксимальныйРазмерОтправляемогоПолучаемогоПакетаЧерезFTPРасширеннаяПодсказка" id="54"/>
+		</InputField>
+		<CheckBoxField name="ПассивноеFTPСоединение" id="55">
+			<DataPath>Объект.ПассивноеFTPСоединение</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПассивноеFTPСоединениеКонтекстноеМеню" id="56"/>
+			<ExtendedTooltip name="ПассивноеFTPСоединениеРасширеннаяПодсказка" id="57"/>
+		</CheckBoxField>
+		<InputField name="УзелФоновогоОбмена" id="58">
+			<DataPath>Объект.УзелФоновогоОбмена</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="УзелФоновогоОбменаКонтекстноеМеню" id="59"/>
+			<ExtendedTooltip name="УзелФоновогоОбменаРасширеннаяПодсказка" id="60"/>
+		</InputField>
+		<InputField name="ДобавлениеОбъектовИзФоновогоОбмена" id="61">
+			<DataPath>Объект.ДобавлениеОбъектовИзФоновогоОбмена</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДобавлениеОбъектовИзФоновогоОбменаКонтекстноеМеню" id="62"/>
+			<ExtendedTooltip name="ДобавлениеОбъектовИзФоновогоОбменаРасширеннаяПодсказка" id="63"/>
+		</InputField>
+		<InputField name="КоличествоОбъектовДляФоновогоОбмена" id="64">
+			<DataPath>Объект.КоличествоОбъектовДляФоновогоОбмена</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КоличествоОбъектовДляФоновогоОбменаКонтекстноеМеню" id="65"/>
+			<ExtendedTooltip name="КоличествоОбъектовДляФоновогоОбменаРасширеннаяПодсказка" id="66"/>
+		</InputField>
+		<CheckBoxField name="OnLineОбмен" id="67">
+			<DataPath>Объект.OnLineОбмен</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="OnLineОбменКонтекстноеМеню" id="68"/>
+			<ExtendedTooltip name="OnLineОбменРасширеннаяПодсказка" id="69"/>
+		</CheckBoxField>
+		<CheckBoxField name="ТипИнформационнойБазыДляПодключения" id="70">
+			<DataPath>Объект.ТипИнформационнойБазыДляПодключения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ТипИнформационнойБазыДляПодключенияКонтекстноеМеню" id="71"/>
+			<ExtendedTooltip name="ТипИнформационнойБазыДляПодключенияРасширеннаяПодсказка" id="72"/>
+		</CheckBoxField>
+		<InputField name="КаталогИнформационнойБазыДляПодключения" id="73">
+			<DataPath>Объект.КаталогИнформационнойБазыДляПодключения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КаталогИнформационнойБазыДляПодключенияКонтекстноеМеню" id="74"/>
+			<ExtendedTooltip name="КаталогИнформационнойБазыДляПодключенияРасширеннаяПодсказка" id="75"/>
+		</InputField>
+		<InputField name="ИмяСервераИнформационнойБазыДляПодключения" id="76">
+			<DataPath>Объект.ИмяСервераИнформационнойБазыДляПодключения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ИмяСервераИнформационнойБазыДляПодключенияКонтекстноеМеню" id="77"/>
+			<ExtendedTooltip name="ИмяСервераИнформационнойБазыДляПодключенияРасширеннаяПодсказка" id="78"/>
+		</InputField>
+		<InputField name="ИмяИнформационнойБазыНаСервереДляПодключения" id="79">
+			<DataPath>Объект.ИмяИнформационнойБазыНаСервереДляПодключения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ИмяИнформационнойБазыНаСервереДляПодключенияКонтекстноеМеню" id="80"/>
+			<ExtendedTooltip name="ИмяИнформационнойБазыНаСервереДляПодключенияРасширеннаяПодсказка" id="81"/>
+		</InputField>
+		<CheckBoxField name="АутентификацияWindowsИнформационнойБазыДляПодключения" id="82">
+			<DataPath>Объект.АутентификацияWindowsИнформационнойБазыДляПодключения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="АутентификацияWindowsИнформационнойБазыДляПодключенияКонтекстноеМеню" id="83"/>
+			<ExtendedTooltip name="АутентификацияWindowsИнформационнойБазыДляПодключенияРасширеннаяПодсказка" id="84"/>
+		</CheckBoxField>
+		<InputField name="ПользовательИнформационнойБазыДляПодключения" id="85">
+			<DataPath>Объект.ПользовательИнформационнойБазыДляПодключения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПользовательИнформационнойБазыДляПодключенияКонтекстноеМеню" id="86"/>
+			<ExtendedTooltip name="ПользовательИнформационнойБазыДляПодключенияРасширеннаяПодсказка" id="87"/>
+		</InputField>
+		<InputField name="ПарольИнформационнойБазыДляПодключения" id="88">
+			<DataPath>Объект.ПарольИнформационнойБазыДляПодключения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПарольИнформационнойБазыДляПодключенияКонтекстноеМеню" id="89"/>
+			<ExtendedTooltip name="ПарольИнформационнойБазыДляПодключенияРасширеннаяПодсказка" id="90"/>
+		</InputField>
+		<InputField name="ВерсияПлатформыИнформационнойБазыДляПодключения" id="91">
+			<DataPath>Объект.ВерсияПлатформыИнформационнойБазыДляПодключения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВерсияПлатформыИнформационнойБазыДляПодключенияКонтекстноеМеню" id="92"/>
+			<ExtendedTooltip name="ВерсияПлатформыИнформационнойБазыДляПодключенияРасширеннаяПодсказка" id="93"/>
+		</InputField>
+		<CheckBoxField name="РежимОтладкиOnLineОбмена" id="94">
+			<DataPath>Объект.РежимОтладкиOnLineОбмена</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="РежимОтладкиOnLineОбменаКонтекстноеМеню" id="95"/>
+			<ExtendedTooltip name="РежимОтладкиOnLineОбменаРасширеннаяПодсказка" id="96"/>
+		</CheckBoxField>
+		<InputField name="ИмяФайлаПротоколаОбменаOnLineОбмен" id="97">
+			<DataPath>Объект.ИмяФайлаПротоколаОбменаOnLineОбмен</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ИмяФайлаПротоколаОбменаOnLineОбменКонтекстноеМеню" id="98"/>
+			<ExtendedTooltip name="ИмяФайлаПротоколаОбменаOnLineОбменРасширеннаяПодсказка" id="99"/>
+		</InputField>
+		<InputField name="ТипУзлаИнформационнойБазы" id="100">
+			<DataPath>Объект.ТипУзлаИнформационнойБазы</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ТипУзлаИнформационнойБазыКонтекстноеМеню" id="101"/>
+			<ExtendedTooltip name="ТипУзлаИнформационнойБазыРасширеннаяПодсказка" id="102"/>
+		</InputField>
+		<CheckBoxField name="ПослеОшибкиОтложенногоПроведенияПрекратитьОперации" id="103">
+			<DataPath>Объект.ПослеОшибкиОтложенногоПроведенияПрекратитьОперации</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПослеОшибкиОтложенногоПроведенияПрекратитьОперацииКонтекстноеМеню" id="104"/>
+			<ExtendedTooltip name="ПослеОшибкиОтложенногоПроведенияПрекратитьОперацииРасширеннаяПодсказка" id="105"/>
+		</CheckBoxField>
+		<InputField name="КоличествоОшибокОтложенногоПроведенияДляПрекращенияОперации" id="106">
+			<DataPath>Объект.КоличествоОшибокОтложенногоПроведенияДляПрекращенияОперации</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КоличествоОшибокОтложенногоПроведенияДляПрекращенияОперацииКонтекстноеМеню" id="107"/>
+			<ExtendedTooltip name="КоличествоОшибокОтложенногоПроведенияДляПрекращенияОперацииРасширеннаяПодсказка" id="108"/>
+		</InputField>
+		<CheckBoxField name="ВыполнитьОтложенноеПроведениеДокументовПоРасписанию" id="109">
+			<DataPath>Объект.ВыполнитьОтложенноеПроведениеДокументовПоРасписанию</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ВыполнитьОтложенноеПроведениеДокументовПоРасписаниюКонтекстноеМеню" id="110"/>
+			<ExtendedTooltip name="ВыполнитьОтложенноеПроведениеДокументовПоРасписаниюРасширеннаяПодсказка" id="111"/>
+		</CheckBoxField>
+		<InputField name="ПочтовыйАдресПолучателя" id="112">
+			<DataPath>Объект.ПочтовыйАдресПолучателя</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПочтовыйАдресПолучателяКонтекстноеМеню" id="113"/>
+			<ExtendedTooltip name="ПочтовыйАдресПолучателяРасширеннаяПодсказка" id="114"/>
+		</InputField>
+		<InputField name="УчетнаяЗаписьПриемаОтправкиСообщений" id="115">
+			<DataPath>Объект.УчетнаяЗаписьПриемаОтправкиСообщений</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="УчетнаяЗаписьПриемаОтправкиСообщенийКонтекстноеМеню" id="116"/>
+			<ExtendedTooltip name="УчетнаяЗаписьПриемаОтправкиСообщенийРасширеннаяПодсказка" id="117"/>
+		</InputField>
+		<CheckBoxField name="АвтоматическиЗакачиватьПочтуПриОбмене" id="118">
+			<DataPath>Объект.АвтоматическиЗакачиватьПочтуПриОбмене</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="АвтоматическиЗакачиватьПочтуПриОбменеКонтекстноеМеню" id="119"/>
+			<ExtendedTooltip name="АвтоматическиЗакачиватьПочтуПриОбменеРасширеннаяПодсказка" id="120"/>
+		</CheckBoxField>
+		<InputField name="МаксимальныйРазмерОтправляемогоПакетаЧерезПочту" id="121">
+			<DataPath>Объект.МаксимальныйРазмерОтправляемогоПакетаЧерезПочту</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="МаксимальныйРазмерОтправляемогоПакетаЧерезПочтуКонтекстноеМеню" id="122"/>
+			<ExtendedTooltip name="МаксимальныйРазмерОтправляемогоПакетаЧерезПочтуРасширеннаяПодсказка" id="123"/>
+		</InputField>
+		<InputField name="УчетнаяЗаписьОтправкиСообщенияОбОшибке" id="124">
+			<DataPath>Объект.УчетнаяЗаписьОтправкиСообщенияОбОшибке</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="УчетнаяЗаписьОтправкиСообщенияОбОшибкеКонтекстноеМеню" id="125"/>
+			<ExtendedTooltip name="УчетнаяЗаписьОтправкиСообщенияОбОшибкеРасширеннаяПодсказка" id="126"/>
+		</InputField>
+		<InputField name="АдресДляОтправкиСообщенийОбОшибке" id="127">
+			<DataPath>Объект.АдресДляОтправкиСообщенийОбОшибке</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="АдресДляОтправкиСообщенийОбОшибкеКонтекстноеМеню" id="128"/>
+			<ExtendedTooltip name="АдресДляОтправкиСообщенийОбОшибкеРасширеннаяПодсказка" id="129"/>
+		</InputField>
+		<CheckBoxField name="ВыполнятьДействияПодПолнымиПравами" id="130">
+			<DataPath>Объект.ВыполнятьДействияПодПолнымиПравами</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ВыполнятьДействияПодПолнымиПравамиКонтекстноеМеню" id="131"/>
+			<ExtendedTooltip name="ВыполнятьДействияПодПолнымиПравамиРасширеннаяПодсказка" id="132"/>
+		</CheckBoxField>
+		<CheckBoxField name="ПроизводитьОтправкуТолькоПриУспешномПриеме" id="133">
+			<DataPath>Объект.ПроизводитьОтправкуТолькоПриУспешномПриеме</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПроизводитьОтправкуТолькоПриУспешномПриемеКонтекстноеМеню" id="134"/>
+			<ExtendedTooltip name="ПроизводитьОтправкуТолькоПриУспешномПриемеРасширеннаяПодсказка" id="135"/>
+		</CheckBoxField>
+		<InputField name="ПользовательПроксиFTP" id="136">
+			<DataPath>Объект.ПользовательПроксиFTP</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПользовательПроксиFTPКонтекстноеМеню" id="137"/>
+			<ExtendedTooltip name="ПользовательПроксиFTPРасширеннаяПодсказка" id="138"/>
+		</InputField>
+		<InputField name="ПарольПроксиFTP" id="139">
+			<DataPath>Объект.ПарольПроксиFTP</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПарольПроксиFTPКонтекстноеМеню" id="140"/>
+			<ExtendedTooltip name="ПарольПроксиFTPРасширеннаяПодсказка" id="141"/>
+		</InputField>
+		<InputField name="СерверПроксиFTP" id="142">
+			<DataPath>Объект.СерверПроксиFTP</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="СерверПроксиFTPКонтекстноеМеню" id="143"/>
+			<ExtendedTooltip name="СерверПроксиFTPРасширеннаяПодсказка" id="144"/>
+		</InputField>
+		<InputField name="ПортПроксиFTP" id="145">
+			<DataPath>Объект.ПортПроксиFTP</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПортПроксиFTPКонтекстноеМеню" id="146"/>
+			<ExtendedTooltip name="ПортПроксиFTPРасширеннаяПодсказка" id="147"/>
+		</InputField>
+		<InputField name="ПротоколПроксиFTP" id="148">
+			<DataPath>Объект.ПротоколПроксиFTP</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПротоколПроксиFTPКонтекстноеМеню" id="149"/>
+			<ExtendedTooltip name="ПротоколПроксиFTPРасширеннаяПодсказка" id="150"/>
+		</InputField>
+		<Pages name="Страницы" id="151">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+			</Title>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="152"/>
+			<ChildItems>
+				<Page name="ГруппаСообщенияНеЯвляющиесяОшибками" id="153">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сообщения не являющиеся ошибками</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаСообщенияНеЯвляющиесяОшибкамиРасширеннаяПодсказка" id="154"/>
+					<ChildItems>
+						<Table name="СообщенияНеЯвляющиесяОшибками" id="155">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.СообщенияНеЯвляющиесяОшибками</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="СообщенияНеЯвляющиесяОшибкамиКонтекстноеМеню" id="156"/>
+							<AutoCommandBar name="СообщенияНеЯвляющиесяОшибкамиКоманднаяПанель" id="157"/>
+							<ExtendedTooltip name="СообщенияНеЯвляющиесяОшибкамиРасширеннаяПодсказка" id="158"/>
+							<SearchStringAddition name="СообщенияНеЯвляющиесяОшибкамиСтрокаПоиска" id="159">
+								<AdditionSource>
+									<Item>СообщенияНеЯвляющиесяОшибками</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СообщенияНеЯвляющиесяОшибкамиСтрокаПоискаКонтекстноеМеню" id="160"/>
+								<ExtendedTooltip name="СообщенияНеЯвляющиесяОшибкамиСтрокаПоискаРасширеннаяПодсказка" id="161"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СообщенияНеЯвляющиесяОшибкамиСостояниеПросмотра" id="162">
+								<AdditionSource>
+									<Item>СообщенияНеЯвляющиесяОшибками</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СообщенияНеЯвляющиесяОшибкамиСостояниеПросмотраКонтекстноеМеню" id="163"/>
+								<ExtendedTooltip name="СообщенияНеЯвляющиесяОшибкамиСостояниеПросмотраРасширеннаяПодсказка" id="164"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СообщенияНеЯвляющиесяОшибкамиУправлениеПоиском" id="165">
+								<AdditionSource>
+									<Item>СообщенияНеЯвляющиесяОшибками</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СообщенияНеЯвляющиесяОшибкамиУправлениеПоискомКонтекстноеМеню" id="166"/>
+								<ExtendedTooltip name="СообщенияНеЯвляющиесяОшибкамиУправлениеПоискомРасширеннаяПодсказка" id="167"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СообщенияНеЯвляющиесяОшибкамиНомерСтроки" id="168">
+									<DataPath>Объект.СообщенияНеЯвляющиесяОшибками.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СообщенияНеЯвляющиесяОшибкамиНомерСтрокиКонтекстноеМеню" id="169"/>
+									<ExtendedTooltip name="СообщенияНеЯвляющиесяОшибкамиНомерСтрокиРасширеннаяПодсказка" id="170"/>
+								</LabelField>
+								<InputField name="СообщенияНеЯвляющиесяОшибкамиТекстСообщения" id="171">
+									<DataPath>Объект.СообщенияНеЯвляющиесяОшибками.ТекстСообщения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="СообщенияНеЯвляющиесяОшибкамиТекстСообщенияКонтекстноеМеню" id="172"/>
+									<ExtendedTooltip name="СообщенияНеЯвляющиесяОшибкамиТекстСообщенияРасширеннаяПодсказка" id="173"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаНастройкаВариантовПоискаОбъектов" id="174">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка вариантов поиска объектов</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаНастройкаВариантовПоискаОбъектовРасширеннаяПодсказка" id="175"/>
+					<ChildItems>
+						<Table name="НастройкаВариантовПоискаОбъектов" id="176">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.НастройкаВариантовПоискаОбъектов</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="НастройкаВариантовПоискаОбъектовКонтекстноеМеню" id="177"/>
+							<AutoCommandBar name="НастройкаВариантовПоискаОбъектовКоманднаяПанель" id="178"/>
+							<ExtendedTooltip name="НастройкаВариантовПоискаОбъектовРасширеннаяПодсказка" id="179"/>
+							<SearchStringAddition name="НастройкаВариантовПоискаОбъектовСтрокаПоиска" id="180">
+								<AdditionSource>
+									<Item>НастройкаВариантовПоискаОбъектов</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НастройкаВариантовПоискаОбъектовСтрокаПоискаКонтекстноеМеню" id="181"/>
+								<ExtendedTooltip name="НастройкаВариантовПоискаОбъектовСтрокаПоискаРасширеннаяПодсказка" id="182"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="НастройкаВариантовПоискаОбъектовСостояниеПросмотра" id="183">
+								<AdditionSource>
+									<Item>НастройкаВариантовПоискаОбъектов</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НастройкаВариантовПоискаОбъектовСостояниеПросмотраКонтекстноеМеню" id="184"/>
+								<ExtendedTooltip name="НастройкаВариантовПоискаОбъектовСостояниеПросмотраРасширеннаяПодсказка" id="185"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="НастройкаВариантовПоискаОбъектовУправлениеПоиском" id="186">
+								<AdditionSource>
+									<Item>НастройкаВариантовПоискаОбъектов</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="НастройкаВариантовПоискаОбъектовУправлениеПоискомКонтекстноеМеню" id="187"/>
+								<ExtendedTooltip name="НастройкаВариантовПоискаОбъектовУправлениеПоискомРасширеннаяПодсказка" id="188"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="НастройкаВариантовПоискаОбъектовНомерСтроки" id="189">
+									<DataPath>Объект.НастройкаВариантовПоискаОбъектов.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НастройкаВариантовПоискаОбъектовНомерСтрокиКонтекстноеМеню" id="190"/>
+									<ExtendedTooltip name="НастройкаВариантовПоискаОбъектовНомерСтрокиРасширеннаяПодсказка" id="191"/>
+								</LabelField>
+								<InputField name="НастройкаВариантовПоискаОбъектовКодПравилаОбмена" id="192">
+									<DataPath>Объект.НастройкаВариантовПоискаОбъектов.КодПравилаОбмена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НастройкаВариантовПоискаОбъектовКодПравилаОбменаКонтекстноеМеню" id="193"/>
+									<ExtendedTooltip name="НастройкаВариантовПоискаОбъектовКодПравилаОбменаРасширеннаяПодсказка" id="194"/>
+								</InputField>
+								<InputField name="НастройкаВариантовПоискаОбъектовНаименованиеПравилаОбмена" id="195">
+									<DataPath>Объект.НастройкаВариантовПоискаОбъектов.НаименованиеПравилаОбмена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НастройкаВариантовПоискаОбъектовНаименованиеПравилаОбменаКонтекстноеМеню" id="196"/>
+									<ExtendedTooltip name="НастройкаВариантовПоискаОбъектовНаименованиеПравилаОбменаРасширеннаяПодсказка" id="197"/>
+								</InputField>
+								<InputField name="НастройкаВариантовПоискаОбъектовИмяНастройкиДляАлгоритма" id="198">
+									<DataPath>Объект.НастройкаВариантовПоискаОбъектов.ИмяНастройкиДляАлгоритма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НастройкаВариантовПоискаОбъектовИмяНастройкиДляАлгоритмаКонтекстноеМеню" id="199"/>
+									<ExtendedTooltip name="НастройкаВариантовПоискаОбъектовИмяНастройкиДляАлгоритмаРасширеннаяПодсказка" id="200"/>
+								</InputField>
+								<InputField name="НастройкаВариантовПоискаОбъектовИмяНастройкиДляПользователя" id="201">
+									<DataPath>Объект.НастройкаВариантовПоискаОбъектов.ИмяНастройкиДляПользователя</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НастройкаВариантовПоискаОбъектовИмяНастройкиДляПользователяКонтекстноеМеню" id="202"/>
+									<ExtendedTooltip name="НастройкаВариантовПоискаОбъектовИмяНастройкиДляПользователяРасширеннаяПодсказка" id="203"/>
+								</InputField>
+								<InputField name="НастройкаВариантовПоискаОбъектовОписаниеНастройкиДляПользователя" id="204">
+									<DataPath>Объект.НастройкаВариантовПоискаОбъектов.ОписаниеНастройкиДляПользователя</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НастройкаВариантовПоискаОбъектовОписаниеНастройкиДляПользователяКонтекстноеМеню" id="205"/>
+									<ExtendedTooltip name="НастройкаВариантовПоискаОбъектовОписаниеНастройкиДляПользователяРасширеннаяПодсказка" id="206"/>
+								</InputField>
+								<CheckBoxField name="НастройкаВариантовПоискаОбъектовЭтоНастройкаДляВыгрузки" id="207">
+									<DataPath>Объект.НастройкаВариантовПоискаОбъектов.ЭтоНастройкаДляВыгрузки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="НастройкаВариантовПоискаОбъектовЭтоНастройкаДляВыгрузкиКонтекстноеМеню" id="208"/>
+									<ExtendedTooltip name="НастройкаВариантовПоискаОбъектовЭтоНастройкаДляВыгрузкиРасширеннаяПодсказка" id="209"/>
+								</CheckBoxField>
+								<CheckBoxField name="НастройкаВариантовПоискаОбъектовНастройкаНеПоддерживается" id="210">
+									<DataPath>Объект.НастройкаВариантовПоискаОбъектов.НастройкаНеПоддерживается</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="НастройкаВариантовПоискаОбъектовНастройкаНеПоддерживаетсяКонтекстноеМеню" id="211"/>
+									<ExtendedTooltip name="НастройкаВариантовПоискаОбъектовНастройкаНеПоддерживаетсяРасширеннаяПодсказка" id="212"/>
+								</CheckBoxField>
+								<CheckBoxField name="НастройкаВариантовПоискаОбъектовВариантПоискаНеПоддерживается" id="213">
+									<DataPath>Объект.НастройкаВариантовПоискаОбъектов.ВариантПоискаНеПоддерживается</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="НастройкаВариантовПоискаОбъектовВариантПоискаНеПоддерживаетсяКонтекстноеМеню" id="214"/>
+									<ExtendedTooltip name="НастройкаВариантовПоискаОбъектовВариантПоискаНеПоддерживаетсяРасширеннаяПодсказка" id="215"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаНастройкаВыгрузкиДанных" id="216">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка выгрузки данных</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаНастройкаВыгрузкиДанныхРасширеннаяПодсказка" id="217"/>
+					<ChildItems>
+						<Table name="НастройкаВыгрузкиДанных" id="218">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.НастройкаВыгрузкиДанных</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="НастройкаВыгрузкиДанныхКонтекстноеМеню" id="219"/>
+							<AutoCommandBar name="НастройкаВыгрузкиДанныхКоманднаяПанель" id="220"/>
+							<ExtendedTooltip name="НастройкаВыгрузкиДанныхРасширеннаяПодсказка" id="221"/>
+							<SearchStringAddition name="НастройкаВыгрузкиДанныхСтрокаПоиска" id="222">
+								<AdditionSource>
+									<Item>НастройкаВыгрузкиДанных</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НастройкаВыгрузкиДанныхСтрокаПоискаКонтекстноеМеню" id="223"/>
+								<ExtendedTooltip name="НастройкаВыгрузкиДанныхСтрокаПоискаРасширеннаяПодсказка" id="224"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="НастройкаВыгрузкиДанныхСостояниеПросмотра" id="225">
+								<AdditionSource>
+									<Item>НастройкаВыгрузкиДанных</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="НастройкаВыгрузкиДанныхСостояниеПросмотраКонтекстноеМеню" id="226"/>
+								<ExtendedTooltip name="НастройкаВыгрузкиДанныхСостояниеПросмотраРасширеннаяПодсказка" id="227"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="НастройкаВыгрузкиДанныхУправлениеПоиском" id="228">
+								<AdditionSource>
+									<Item>НастройкаВыгрузкиДанных</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="НастройкаВыгрузкиДанныхУправлениеПоискомКонтекстноеМеню" id="229"/>
+								<ExtendedTooltip name="НастройкаВыгрузкиДанныхУправлениеПоискомРасширеннаяПодсказка" id="230"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="НастройкаВыгрузкиДанныхНомерСтроки" id="231">
+									<DataPath>Объект.НастройкаВыгрузкиДанных.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НастройкаВыгрузкиДанныхНомерСтрокиКонтекстноеМеню" id="232"/>
+									<ExtendedTooltip name="НастройкаВыгрузкиДанныхНомерСтрокиРасширеннаяПодсказка" id="233"/>
+								</LabelField>
+								<InputField name="НастройкаВыгрузкиДанныхКодПравилаВыгрузки" id="234">
+									<DataPath>Объект.НастройкаВыгрузкиДанных.КодПравилаВыгрузки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НастройкаВыгрузкиДанныхКодПравилаВыгрузкиКонтекстноеМеню" id="235"/>
+									<ExtendedTooltip name="НастройкаВыгрузкиДанныхКодПравилаВыгрузкиРасширеннаяПодсказка" id="236"/>
+								</InputField>
+								<InputField name="НастройкаВыгрузкиДанныхНаименованиеПравилаВыгрузки" id="237">
+									<DataPath>Объект.НастройкаВыгрузкиДанных.НаименованиеПравилаВыгрузки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НастройкаВыгрузкиДанныхНаименованиеПравилаВыгрузкиКонтекстноеМеню" id="238"/>
+									<ExtendedTooltip name="НастройкаВыгрузкиДанныхНаименованиеПравилаВыгрузкиРасширеннаяПодсказка" id="239"/>
+								</InputField>
+								<InputField name="НастройкаВыгрузкиДанныхКодПравилаОбмена" id="240">
+									<DataPath>Объект.НастройкаВыгрузкиДанных.КодПравилаОбмена</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НастройкаВыгрузкиДанныхКодПравилаОбменаКонтекстноеМеню" id="241"/>
+									<ExtendedTooltip name="НастройкаВыгрузкиДанныхКодПравилаОбменаРасширеннаяПодсказка" id="242"/>
+								</InputField>
+								<CheckBoxField name="НастройкаВыгрузкиДанныхЭтоНастройкаДляВыгрузки" id="243">
+									<DataPath>Объект.НастройкаВыгрузкиДанных.ЭтоНастройкаДляВыгрузки</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="НастройкаВыгрузкиДанныхЭтоНастройкаДляВыгрузкиКонтекстноеМеню" id="244"/>
+									<ExtendedTooltip name="НастройкаВыгрузкиДанныхЭтоНастройкаДляВыгрузкиРасширеннаяПодсказка" id="245"/>
+								</CheckBoxField>
+								<CheckBoxField name="НастройкаВыгрузкиДанныхНастройкаНеПоддерживается" id="246">
+									<DataPath>Объект.НастройкаВыгрузкиДанных.НастройкаНеПоддерживается</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="НастройкаВыгрузкиДанныхНастройкаНеПоддерживаетсяКонтекстноеМеню" id="247"/>
+									<ExtendedTooltip name="НастройкаВыгрузкиДанныхНастройкаНеПоддерживаетсяРасширеннаяПодсказка" id="248"/>
+								</CheckBoxField>
+								<CheckBoxField name="НастройкаВыгрузкиДанныхВыгружатьДанные" id="249">
+									<DataPath>Объект.НастройкаВыгрузкиДанных.ВыгружатьДанные</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="НастройкаВыгрузкиДанныхВыгружатьДанныеКонтекстноеМеню" id="250"/>
+									<ExtendedTooltip name="НастройкаВыгрузкиДанныхВыгружатьДанныеРасширеннаяПодсказка" id="251"/>
+								</CheckBoxField>
+								<CheckBoxField name="НастройкаВыгрузкиДанныхВыгружатьПоСсылке" id="252">
+									<DataPath>Объект.НастройкаВыгрузкиДанных.ВыгружатьПоСсылке</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="НастройкаВыгрузкиДанныхВыгружатьПоСсылкеКонтекстноеМеню" id="253"/>
+									<ExtendedTooltip name="НастройкаВыгрузкиДанныхВыгружатьПоСсылкеРасширеннаяПодсказка" id="254"/>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.НастройкиОбменаДанными</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

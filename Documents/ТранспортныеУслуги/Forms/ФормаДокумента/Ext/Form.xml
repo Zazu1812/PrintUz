@@ -1,0 +1,325 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Popup name="ГруппаПечать" id="81">
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Печать</v8:content>
+					</v8:item>
+				</Title>
+				<Picture>
+					<xr:Ref>StdPicture.Print</xr:Ref>
+					<xr:LoadTransparent>true</xr:LoadTransparent>
+				</Picture>
+				<Representation>PictureAndText</Representation>
+				<ExtendedTooltip name="ГруппаПечатьРасширеннаяПодсказка" id="82"/>
+			</Popup>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаНомерДата" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="48"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>от</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<InputField name="Организация" id="7">
+					<DataPath>Объект.Организация</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПериод" id="89">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа период</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа период</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПериодРасширеннаяПодсказка" id="90"/>
+			<ChildItems>
+				<InputField name="ДатаНачала" id="83">
+					<DataPath>Объект.ДатаНачала</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период с</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="84"/>
+					<ExtendedTooltip name="ДатаНачалаРасширеннаяПодсказка" id="85"/>
+				</InputField>
+				<InputField name="ДатаОкончания" id="86">
+					<DataPath>Объект.ДатаОкончания</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>по</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="87"/>
+					<ExtendedTooltip name="ДатаОкончанияРасширеннаяПодсказка" id="88"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="РасшифровкаУслуг" id="10">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.РасшифровкаУслуг</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="РасшифровкаУслугКонтекстноеМеню" id="11"/>
+			<AutoCommandBar name="РасшифровкаУслугКоманднаяПанель" id="12">
+				<ChildItems>
+					<Button name="РасшифровкаУслугЗаполнитьИзКвитанций" id="79">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ЗаполнитьИзКвитанций</CommandName>
+						<ExtendedTooltip name="РасшифровкаУслугЗаполнитьИзКвитанцийРасширеннаяПодсказка" id="80"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="РасшифровкаУслугРасширеннаяПодсказка" id="13"/>
+			<SearchStringAddition name="РасшифровкаУслугСтрокаПоиска" id="14">
+				<AdditionSource>
+					<Item>РасшифровкаУслуг</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="РасшифровкаУслугСтрокаПоискаКонтекстноеМеню" id="17"/>
+				<ExtendedTooltip name="РасшифровкаУслугСтрокаПоискаРасширеннаяПодсказка" id="18"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="РасшифровкаУслугСостояниеПросмотра" id="19">
+				<AdditionSource>
+					<Item>РасшифровкаУслуг</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="РасшифровкаУслугСостояниеПросмотраКонтекстноеМеню" id="22"/>
+				<ExtendedTooltip name="РасшифровкаУслугСостояниеПросмотраРасширеннаяПодсказка" id="23"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="РасшифровкаУслугУправлениеПоиском" id="24">
+				<AdditionSource>
+					<Item>РасшифровкаУслуг</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="РасшифровкаУслугУправлениеПоискомКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="РасшифровкаУслугУправлениеПоискомРасширеннаяПодсказка" id="28"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="РасшифровкаУслугНомерСтроки" id="29">
+					<DataPath>Объект.РасшифровкаУслуг.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугНомерСтрокиКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="РасшифровкаУслугНомерСтрокиРасширеннаяПодсказка" id="31"/>
+				</LabelField>
+				<LabelField name="РасшифровкаУслугКонтрагентКод" id="55">
+					<DataPath>Объект.РасшифровкаУслуг.Контрагент.Code</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ID</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугКонтрагентКодКонтекстноеМеню" id="56"/>
+					<ExtendedTooltip name="РасшифровкаУслугКонтрагентКодРасширеннаяПодсказка" id="57"/>
+				</LabelField>
+				<InputField name="РасшифровкаУслугАвтотранспорт" id="70">
+					<DataPath>Объект.РасшифровкаУслуг.Автотранспорт</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугАвтотранспортКонтекстноеМеню" id="71"/>
+					<ExtendedTooltip name="РасшифровкаУслугАвтотранспортРасширеннаяПодсказка" id="72"/>
+				</InputField>
+				<InputField name="РасшифровкаУслугВодитель" id="94">
+					<DataPath>Объект.РасшифровкаУслуг.Водитель</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугВодительКонтекстноеМеню" id="95"/>
+					<ExtendedTooltip name="РасшифровкаУслугВодительРасширеннаяПодсказка" id="96"/>
+				</InputField>
+				<InputField name="РасшифровкаУслугКонтрагент" id="32">
+					<DataPath>Объект.РасшифровкаУслуг.Контрагент</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугКонтрагентКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="РасшифровкаУслугКонтрагентРасширеннаяПодсказка" id="34"/>
+					<Events>
+						<Event name="OnChange">РасшифровкаУслугКонтрагентПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="РасшифровкаУслугДоговорКонтрагента" id="35">
+					<DataPath>Объект.РасшифровкаУслуг.ДоговорКонтрагента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугДоговорКонтрагентаКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="РасшифровкаУслугДоговорКонтрагентаРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="РасшифровкаУслугПунктОтправки" id="49">
+					<DataPath>Объект.РасшифровкаУслуг.ПунктОтправки</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугПунктОтправкиКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="РасшифровкаУслугПунктОтправкиРасширеннаяПодсказка" id="51"/>
+				</InputField>
+				<InputField name="РасшифровкаУслугПунктНазначения" id="52">
+					<DataPath>Объект.РасшифровкаУслуг.ПунктНазначения</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугПунктНазначенияКонтекстноеМеню" id="53"/>
+					<ExtendedTooltip name="РасшифровкаУслугПунктНазначенияРасширеннаяПодсказка" id="54"/>
+				</InputField>
+				<InputField name="РасшифровкаУслугПробег" id="38">
+					<DataPath>Объект.РасшифровкаУслуг.Пробег</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугПробегКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="РасшифровкаУслугПробегРасширеннаяПодсказка" id="40"/>
+					<Events>
+						<Event name="OnChange">РасшифровкаУслугПробегПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="РасшифровкаУслугСумма" id="41">
+					<DataPath>Объект.РасшифровкаУслуг.Сумма</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугСуммаКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="РасшифровкаУслугСуммаРасширеннаяПодсказка" id="43"/>
+					<Events>
+						<Event name="OnChange">РасшифровкаУслугСуммаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="РасшифровкаУслугОжидание" id="76">
+					<DataPath>Объект.РасшифровкаУслуг.Ожидание</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугОжиданиеКонтекстноеМеню" id="77"/>
+					<ExtendedTooltip name="РасшифровкаУслугОжиданиеРасширеннаяПодсказка" id="78"/>
+				</InputField>
+				<InputField name="РасшифровкаУслугПассажир" id="44">
+					<DataPath>Объект.РасшифровкаУслуг.Пассажир</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ChoiceButton>true</ChoiceButton>
+					<ChoiceParameterLinks>
+						<xr:Link>
+							<xr:Name>Отбор.ОбъектВладелец</xr:Name>
+							<xr:DataPath xsi:type="xs:string">Items.РасшифровкаУслуг.CurrentData.Контрагент</xr:DataPath>
+							<xr:ValueChange>Clear</xr:ValueChange>
+						</xr:Link>
+					</ChoiceParameterLinks>
+					<ContextMenu name="РасшифровкаУслугПассажирКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="РасшифровкаУслугПассажирРасширеннаяПодсказка" id="46"/>
+					<Events>
+						<Event name="StartChoice">РасшифровкаУслугПассажирНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="РасшифровкаУслугОтдел" id="73">
+					<DataPath>Объект.РасшифровкаУслуг.Отдел</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугОтделКонтекстноеМеню" id="74"/>
+					<ExtendedTooltip name="РасшифровкаУслугОтделРасширеннаяПодсказка" id="75"/>
+				</InputField>
+				<InputField name="РасшифровкаУслугКвитанция" id="64">
+					<DataPath>Объект.РасшифровкаУслуг.Квитанция</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугКвитанцияКонтекстноеМеню" id="65"/>
+					<ExtendedTooltip name="РасшифровкаУслугКвитанцияРасширеннаяПодсказка" id="66"/>
+				</InputField>
+				<InputField name="РасшифровкаУслугВремяПодачи" id="67">
+					<DataPath>Объект.РасшифровкаУслуг.ВремяПодачи</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугВремяПодачиКонтекстноеМеню" id="68"/>
+					<ExtendedTooltip name="РасшифровкаУслугВремяПодачиРасширеннаяПодсказка" id="69"/>
+				</InputField>
+				<InputField name="РасшифровкаУслугДатаЧека" id="91">
+					<DataPath>Объект.РасшифровкаУслуг.ДатаЧека</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РасшифровкаУслугДатаЧекаКонтекстноеМеню" id="92"/>
+					<ExtendedTooltip name="РасшифровкаУслугДатаЧекаРасширеннаяПодсказка" id="93"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Ответственный" id="58">
+			<DataPath>Объект.Ответственный</DataPath>
+			<ReadOnly>true</ReadOnly>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="59"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="60"/>
+		</InputField>
+		<InputField name="Комментарий" id="61">
+			<DataPath>Объект.Комментарий</DataPath>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="62"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="63"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ТранспортныеУслуги</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьИзКвитанций" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить из квитанций</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить из квитанций</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьИзКвитанций</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,240 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Родитель" id="7">
+			<DataPath>Объект.Parent</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="РодительКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="РодительРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<CheckBoxField name="ВходитВХолдинг" id="10">
+			<DataPath>Объект.ВходитВХолдинг</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ВходитВХолдингКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ВходитВХолдингРасширеннаяПодсказка" id="12"/>
+		</CheckBoxField>
+		<InputField name="ГоловнойКонтрагент" id="13">
+			<DataPath>Объект.ГоловнойКонтрагент</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ГоловнойКонтрагентКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ГоловнойКонтрагентРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="ДокументУдостоверяющийЛичность" id="16">
+			<DataPath>Объект.ДокументУдостоверяющийЛичность</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДокументУдостоверяющийЛичностьКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ДокументУдостоверяющийЛичностьРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<CheckBoxField name="ИностраннаяОрганизация" id="19">
+			<DataPath>Объект.ИностраннаяОрганизация</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ИностраннаяОрганизацияКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="ИностраннаяОрганизацияРасширеннаяПодсказка" id="21"/>
+		</CheckBoxField>
+		<InputField name="КодОКОНХ" id="22">
+			<DataPath>Объект.КодОКОНХ</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодОКОНХКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="КодОКОНХРасширеннаяПодсказка" id="24"/>
+		</InputField>
+		<InputField name="КодПоОКПО" id="25">
+			<DataPath>Объект.КодПоОКПО</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодПоОКПОКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="КодПоОКПОРасширеннаяПодсказка" id="27"/>
+		</InputField>
+		<InputField name="Комментарий" id="28">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="29"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="30"/>
+		</InputField>
+		<InputField name="НаименованиеПолноеУдалить" id="31">
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеПолноеУдалитьКонтекстноеМеню" id="32"/>
+			<ExtendedTooltip name="НаименованиеПолноеУдалитьРасширеннаяПодсказка" id="33"/>
+		</InputField>
+		<CheckBoxField name="Налоговая" id="34">
+			<DataPath>Объект.Налоговая</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="НалоговаяКонтекстноеМеню" id="35"/>
+			<ExtendedTooltip name="НалоговаяРасширеннаяПодсказка" id="36"/>
+		</CheckBoxField>
+		<InputField name="СрокЛицензии" id="37">
+			<DataPath>Объект.СрокЛицензии</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="СрокЛицензииКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="СрокЛицензииРасширеннаяПодсказка" id="39"/>
+		</InputField>
+		<InputField name="ОсновноеКонтактноеЛицо" id="40">
+			<DataPath>Объект.ОсновноеКонтактноеЛицо</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОсновноеКонтактноеЛицоКонтекстноеМеню" id="41"/>
+			<ExtendedTooltip name="ОсновноеКонтактноеЛицоРасширеннаяПодсказка" id="42"/>
+		</InputField>
+		<InputField name="ОсновнойБанковскийСчет" id="43">
+			<DataPath>Объект.ОсновнойБанковскийСчет</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОсновнойБанковскийСчетКонтекстноеМеню" id="44"/>
+			<ExtendedTooltip name="ОсновнойБанковскийСчетРасширеннаяПодсказка" id="45"/>
+		</InputField>
+		<InputField name="ОсновнойДоговорКонтрагента" id="46">
+			<DataPath>Объект.ОсновнойДоговорКонтрагента</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОсновнойДоговорКонтрагентаКонтекстноеМеню" id="47"/>
+			<ExtendedTooltip name="ОсновнойДоговорКонтрагентаРасширеннаяПодсказка" id="48"/>
+		</InputField>
+		<InputField name="ОсновнойМенеджерПокупателя" id="49">
+			<DataPath>Объект.ОсновнойМенеджерПокупателя</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОсновнойМенеджерПокупателяКонтекстноеМеню" id="50"/>
+			<ExtendedTooltip name="ОсновнойМенеджерПокупателяРасширеннаяПодсказка" id="51"/>
+		</InputField>
+		<InputField name="Страна" id="52">
+			<DataPath>Объект.Страна</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="СтранаКонтекстноеМеню" id="53"/>
+			<ExtendedTooltip name="СтранаРасширеннаяПодсказка" id="54"/>
+		</InputField>
+		<InputField name="ЮрФизЛицо" id="55">
+			<DataPath>Объект.ЮрФизЛицо</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ЮрФизЛицоКонтекстноеМеню" id="56"/>
+			<ExtendedTooltip name="ЮрФизЛицоРасширеннаяПодсказка" id="57"/>
+		</InputField>
+		<InputField name="ДействуетНаОсновании" id="58">
+			<DataPath>Объект.ДействуетНаОсновании</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ДействуетНаОснованииКонтекстноеМеню" id="59"/>
+			<ExtendedTooltip name="ДействуетНаОснованииРасширеннаяПодсказка" id="60"/>
+		</InputField>
+		<InputField name="Ответственный" id="61">
+			<DataPath>Объект.Ответственный</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="62"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="63"/>
+		</InputField>
+		<CheckBoxField name="Покупатель" id="64">
+			<DataPath>Объект.Покупатель</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПокупательКонтекстноеМеню" id="65"/>
+			<ExtendedTooltip name="ПокупательРасширеннаяПодсказка" id="66"/>
+		</CheckBoxField>
+		<CheckBoxField name="Поставщик" id="67">
+			<DataPath>Объект.Поставщик</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПоставщикКонтекстноеМеню" id="68"/>
+			<ExtendedTooltip name="ПоставщикРасширеннаяПодсказка" id="69"/>
+		</CheckBoxField>
+		<InputField name="УдалитьИНН" id="70">
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="УдалитьИННКонтекстноеМеню" id="71"/>
+			<ExtendedTooltip name="УдалитьИННРасширеннаяПодсказка" id="72"/>
+		</InputField>
+		<InputField name="ИНН" id="73">
+			<DataPath>Объект.ИНН</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ИННКонтекстноеМеню" id="74"/>
+			<ExtendedTooltip name="ИННРасширеннаяПодсказка" id="75"/>
+		</InputField>
+		<InputField name="НаименованиеПолное" id="76">
+			<DataPath>Объект.НаименованиеПолное</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеПолноеКонтекстноеМеню" id="77"/>
+			<ExtendedTooltip name="НаименованиеПолноеРасширеннаяПодсказка" id="78"/>
+		</InputField>
+		<CheckBoxField name="ПравоНаСкидкуАвиакассы" id="79">
+			<DataPath>Объект.ПравоНаСкидкуАвиакассы</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПравоНаСкидкуАвиакассыКонтекстноеМеню" id="80"/>
+			<ExtendedTooltip name="ПравоНаСкидкуАвиакассыРасширеннаяПодсказка" id="81"/>
+		</CheckBoxField>
+		<InputField name="НомерЛицензии" id="82">
+			<DataPath>Объект.НомерЛицензии</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НомерЛицензииКонтекстноеМеню" id="83"/>
+			<ExtendedTooltip name="НомерЛицензииРасширеннаяПодсказка" id="84"/>
+		</InputField>
+		<UsualGroup name="ГруппаДополнительныеРеквизиты" id="85">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительные реквизиты</v8:content>
+				</v8:item>
+			</Title>
+			<HorizontalStretch>true</HorizontalStretch>
+			<Group>Vertical</Group>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<Representation>None</Representation>
+			<ShowLeftMargin>false</ShowLeftMargin>
+			<ExtendedTooltip name="ГруппаДополнительныеРеквизитыExtendedTooltip" id="86"/>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДополнительнаяИнформация" id="87">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительная информация</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дополнительная информация</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Collapsible</Behavior>
+			<Collapsed>true</Collapsed>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<Representation>None</Representation>
+			<ShowLeftMargin>false</ShowLeftMargin>
+			<ExtendedTooltip name="ГруппаДополнительнаяИнформацияРасширеннаяПодсказка" id="88"/>
+			<ChildItems>
+				<InputField name="ДополнительнаяИнформация" id="89">
+					<TitleLocation>None</TitleLocation>
+					<ContextMenu name="ДополнительнаяИнформацияКонтекстноеМеню" id="90"/>
+					<ExtendedTooltip name="ДополнительнаяИнформацияExtendedTooltip" id="91"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.Контрагенты</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

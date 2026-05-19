@@ -1,0 +1,269 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Report uuid="bed41944-931b-4dd3-9946-76d3f4114ee6">
+		<InternalInfo>
+			<xr:GeneratedType name="ReportObject.РегламентированныйОтчетЕНП" category="Object">
+				<xr:TypeId>d893ef8e-409d-4dc0-9e34-ab6104261300</xr:TypeId>
+				<xr:ValueId>6f38d2af-61be-4344-a52d-d3c4f7e7ee9d</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.РегламентированныйОтчетЕНП" category="Manager">
+				<xr:TypeId>73517cf1-8313-42ff-9053-9ceabd83ddae</xr:TypeId>
+				<xr:ValueId>5920d6bc-bb14-4ea5-9731-808104286b17</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>РегламентированныйОтчетЕНП</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Расчет единого налогового платежа</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uz</v8:lang>
+					<v8:content>Ягона солиқ тўлови бўйича ҳисоб китоби</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>false</UseStandardCommands>
+			<DefaultForm>Report.РегламентированныйОтчетЕНП.Form.ОсновнаяФорма</DefaultForm>
+			<AuxiliaryForm/>
+			<MainDataCompositionSchema/>
+			<DefaultSettingsForm/>
+			<AuxiliarySettingsForm/>
+			<DefaultVariantForm/>
+			<VariantsStorage/>
+			<SettingsStorage/>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<ExtendedPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects>
+			<Attribute uuid="3806b67d-61fd-4cc4-9558-a9ed136c015d">
+				<Properties>
+					<Name>Организация</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>ОтборОрганизация</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ташкилот</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="36250aad-1096-45ca-a762-c1d0f20cb3eb">
+				<Properties>
+					<Name>ДатаПодписи</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата подписи</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Дата подписи</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Имзо санаси</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment>Дата подписи</Comment>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>Date</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="9a3f78f3-6a44-404f-9831-b41e6154562d">
+				<Properties>
+					<Name>ЕдиницаИзмерения</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Единица измерения</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Единица измерения</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Ўлчов бирлиги</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>cfg:EnumRef.ПорядкиОкругленияОтчетности</v8:Type>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+				</Properties>
+			</Attribute>
+			<Attribute uuid="84cbc99f-f77d-4a83-a60f-ce28b12fcd76">
+				<Properties>
+					<Name>ТочностьЕдиницыИзмерения</Name>
+					<Synonym>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Точность единицы измерения</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>en</v8:lang>
+							<v8:content>Точность единицы измерения</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uz</v8:lang>
+							<v8:content>Точность единицы измерения</v8:content>
+						</v8:item>
+					</Synonym>
+					<Comment/>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>1</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+					<PasswordMode>false</PasswordMode>
+					<Format/>
+					<EditFormat/>
+					<ToolTip/>
+					<MarkNegatives>false</MarkNegatives>
+					<Mask/>
+					<MultiLine>false</MultiLine>
+					<ExtendedEdit>false</ExtendedEdit>
+					<MinValue xsi:nil="true"/>
+					<MaxValue xsi:nil="true"/>
+					<FillChecking>DontCheck</FillChecking>
+					<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+					<ChoiceParameterLinks/>
+					<ChoiceParameters/>
+					<QuickChoice>Auto</QuickChoice>
+					<CreateOnInput>Auto</CreateOnInput>
+					<ChoiceForm/>
+					<LinkByType/>
+					<ChoiceHistoryOnInput>Auto</ChoiceHistoryOnInput>
+				</Properties>
+			</Attribute>
+			<Form>ОсновнаяФорма</Form>
+			<Form>ФормаОтчета2016Кв1</Form>
+			<Template>СоставПоказателей</Template>
+			<Template>СоставПоказателей2010кв3</Template>
+			<Template>СоставПоказателей2011кв2</Template>
+			<Template>СоставПоказателей2011кв3</Template>
+			<Template>МакетРасшифровки</Template>
+			<Template>ЭФОПоказателиФормаОтчета2011Кв3_10111</Template>
+			<Template>ЭФОПоказателиФормаОтчета2011Кв3_10121</Template>
+			<Template>ЭФОПоказателиФормаОтчета2011Кв3_10120</Template>
+			<Template>ЭФОПоказателиФормаОтчета2011Кв3_10119</Template>
+			<Template>ЭФОПоказателиФормаОтчета2011Кв3_10118</Template>
+			<Template>ЭФОПоказателиФормаОтчета2011Кв3_10110</Template>
+			<Template>ЭФОПоказателиФормаОтчета2011Кв3_10106</Template>
+			<Template>СоставПоказателей2012кв4</Template>
+			<Template>ЭФОПоказателиФормаОтчета2012Кв4_10111</Template>
+			<Template>ЭФОПоказателиФормаОтчета2012Кв4_10121</Template>
+			<Template>ЭФОПоказателиФормаОтчета2012Кв4_10120</Template>
+			<Template>ЭФОПоказателиФормаОтчета2012Кв4_10119</Template>
+			<Template>ЭФОПоказателиФормаОтчета2012Кв4_10118</Template>
+			<Template>ЭФОПоказателиФормаОтчета2012Кв4_10110</Template>
+			<Template>ЭФОПоказателиФормаОтчета2012Кв4_10106</Template>
+			<Template>СоставПоказателей2013кв1</Template>
+			<Template>ЭФОПоказателиФормаОтчета2013Кв1_10125</Template>
+			<Template>ЭФОПоказателиФормаОтчета2013Кв1_10126</Template>
+			<Template>ЭФОПоказателиФормаОтчета2013Кв1_10123</Template>
+			<Template>ЭФОПоказателиФормаОтчета2013Кв1_10127</Template>
+			<Template>СоставПоказателей2014кв2</Template>
+			<Template>ЭФОПоказателиФормаОтчета2014Кв2_10133</Template>
+			<Template>ЭФОПоказателиФормаОтчета2014Кв2_10134</Template>
+			<Template>ЭФОПоказателиФормаОтчета2014Кв2_10123</Template>
+			<Template>ЭФОПоказателиФормаОтчета2014Кв2_10127</Template>
+			<Template>СоставПоказателей2015кв1</Template>
+			<Template>ЭФОПоказателиФормаОтчета2015Кв1_10137</Template>
+			<Template>ЭФОПоказателиФормаОтчета2015Кв1_10136</Template>
+			<Template>ЭФОПоказателиФормаОтчета2015Кв1_10139</Template>
+			<Template>ЭФОПоказателиФормаОтчета2015Кв1_10138</Template>
+			<Template>СоставПоказателейПоНеОсновномуВидуДеятельности2015кв1</Template>
+			<Template>ЭФОПоказателиФормаОтчета2015Кв1__10137</Template>
+			<Template>ЭФОПоказателиФормаОтчета2015Кв1__10136</Template>
+			<Template>СоставПоказателей2016кв1</Template>
+			<Template>СоставПоказателейПоНеОсновномуВидуДеятельности2016кв1</Template>
+			<Template>ЭФОПоказателиФормаОтчета2016Кв1_10140</Template>
+			<Template>ЭФОПоказателиФормаОтчета2016Кв1__10140</Template>
+			<Template>ЭФОПоказателиФормаОтчета2016Кв1_10135</Template>
+			<Template>ЭФОПоказателиФормаОтчета2016Кв1_10123</Template>
+			<Template>ЭФОПоказателиФормаОтчета2016Кв1_10141</Template>
+			<Template>ЭФОПоказателиФормаОтчета2016Кв1__10141</Template>
+			<Template>ЭФОПоказателиФормаОтчета2016Кв1_10142</Template>
+			<Template>ЭФОПоказателиФормаОтчета2016Кв1__10142</Template>
+		</ChildObjects>
+	</Report>
+</MetaDataObject>

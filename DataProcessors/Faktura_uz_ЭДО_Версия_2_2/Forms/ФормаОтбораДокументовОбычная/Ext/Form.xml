@@ -1,0 +1,189 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Тип документа</v8:content>
+		</v8:item>
+	</Title>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<Table name="ТипыОбрабатываемыхДокументов" id="67">
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.ТипыОбрабатываемыхДокументов</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТипыОбрабатываемыхДокументовКонтекстноеМеню" id="68"/>
+			<AutoCommandBar name="ТипыОбрабатываемыхДокументовКоманднаяПанель" id="69">
+				<ChildItems>
+					<Button name="ФормаСохранить" id="65">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Сохранить</CommandName>
+						<ExtendedTooltip name="ФормаСохранитьРасширеннаяПодсказка" id="66"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ТипыОбрабатываемыхДокументовРасширеннаяПодсказка" id="70"/>
+			<SearchStringAddition name="ТипыОбрабатываемыхДокументовСтрокаПоиска" id="71">
+				<AdditionSource>
+					<Item>ТипыОбрабатываемыхДокументов</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТипыОбрабатываемыхДокументовСтрокаПоискаКонтекстноеМеню" id="72"/>
+				<ExtendedTooltip name="ТипыОбрабатываемыхДокументовСтрокаПоискаРасширеннаяПодсказка" id="73"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТипыОбрабатываемыхДокументовСостояниеПросмотра" id="74">
+				<AdditionSource>
+					<Item>ТипыОбрабатываемыхДокументов</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТипыОбрабатываемыхДокументовСостояниеПросмотраКонтекстноеМеню" id="75"/>
+				<ExtendedTooltip name="ТипыОбрабатываемыхДокументовСостояниеПросмотраРасширеннаяПодсказка" id="76"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТипыОбрабатываемыхДокументовУправлениеПоиском" id="77">
+				<AdditionSource>
+					<Item>ТипыОбрабатываемыхДокументов</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТипыОбрабатываемыхДокументовУправлениеПоискомКонтекстноеМеню" id="78"/>
+				<ExtendedTooltip name="ТипыОбрабатываемыхДокументовУправлениеПоискомРасширеннаяПодсказка" id="79"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ТипыОбрабатываемыхДокументовНомерСтроки" id="80">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовНомерСтрокиКонтекстноеМеню" id="81"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовНомерСтрокиРасширеннаяПодсказка" id="82"/>
+				</LabelField>
+				<CheckBoxField name="ТипыОбрабатываемыхДокументовВыгрузить" id="83">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.Выгрузить</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовВыгрузитьКонтекстноеМеню" id="84"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовВыгрузитьРасширеннаяПодсказка" id="85"/>
+				</CheckBoxField>
+				<InputField name="ТипыОбрабатываемыхДокументовИмя" id="86">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.Имя</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовИмяКонтекстноеМеню" id="87"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовИмяРасширеннаяПодсказка" id="88"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовСиноним" id="89">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.Синоним</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовСинонимКонтекстноеМеню" id="90"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовСинонимРасширеннаяПодсказка" id="91"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовИмяРеквизита_ВалютаДокумента" id="92">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.ИмяРеквизита_ВалютаДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовИмяРеквизита_ВалютаДокументаКонтекстноеМеню" id="93"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовИмяРеквизита_ВалютаДокументаРасширеннаяПодсказка" id="94"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовИмяТабличнойЧасти" id="95">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.ИмяТабличнойЧасти</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовИмяТабличнойЧастиКонтекстноеМеню" id="96"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовИмяТабличнойЧастиРасширеннаяПодсказка" id="97"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_Номенклатура" id="98">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.ИмяРеквизитаТЧ_Номенклатура</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_НоменклатураКонтекстноеМеню" id="99"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_НоменклатураРасширеннаяПодсказка" id="100"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_Количество" id="101">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.ИмяРеквизитаТЧ_Количество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_КоличествоКонтекстноеМеню" id="102"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_КоличествоРасширеннаяПодсказка" id="103"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_Цена" id="104">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.ИмяРеквизитаТЧ_Цена</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_ЦенаКонтекстноеМеню" id="105"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_ЦенаРасширеннаяПодсказка" id="106"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_Сумма" id="107">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.ИмяРеквизитаТЧ_Сумма</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СуммаКонтекстноеМеню" id="108"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СуммаРасширеннаяПодсказка" id="109"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СтавкаАкциза" id="110">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.ИмяРеквизитаТЧ_СтавкаАкциза</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СтавкаАкцизаКонтекстноеМеню" id="111"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СтавкаАкцизаРасширеннаяПодсказка" id="112"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СуммаАкциза" id="113">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.ИмяРеквизитаТЧ_СуммаАкциза</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СуммаАкцизаКонтекстноеМеню" id="114"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СуммаАкцизаРасширеннаяПодсказка" id="115"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СтавкаНДС" id="116">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.ИмяРеквизитаТЧ_СтавкаНДС</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СтавкаНДСКонтекстноеМеню" id="117"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СтавкаНДСРасширеннаяПодсказка" id="118"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СуммаНДС" id="119">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.ИмяРеквизитаТЧ_СуммаНДС</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СуммаНДСКонтекстноеМеню" id="120"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_СуммаНДСРасширеннаяПодсказка" id="121"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_Сумма5" id="122">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.ИмяРеквизитаТЧ_Сумма5</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_Сумма5КонтекстноеМеню" id="123"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_Сумма5РасширеннаяПодсказка" id="124"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_Сумма6" id="125">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.ИмяРеквизитаТЧ_Сумма6</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_Сумма6КонтекстноеМеню" id="126"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовИмяРеквизитаТЧ_Сумма6РасширеннаяПодсказка" id="127"/>
+				</InputField>
+				<InputField name="ТипыОбрабатываемыхДокументовСтатус" id="128">
+					<DataPath>Объект.ТипыОбрабатываемыхДокументов.Статус</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТипыОбрабатываемыхДокументовСтатусКонтекстноеМеню" id="129"/>
+					<ExtendedTooltip name="ТипыОбрабатываемыхДокументовСтатусРасширеннаяПодсказка" id="130"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.Faktura_uz_ЭДО_Версия_2_2</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Сохранить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сохранить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сохранить</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

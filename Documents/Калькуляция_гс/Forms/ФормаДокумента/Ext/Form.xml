@@ -1,0 +1,718 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаНомерДата" id="97">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="98"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>от</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Организация" id="7">
+			<DataPath>Объект.Организация</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<UsualGroup name="ГруппаКонтрагент" id="95">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа контрагент</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаКонтрагентРасширеннаяПодсказка" id="96"/>
+			<ChildItems>
+				<InputField name="Контрагент" id="19">
+					<DataPath>Объект.Контрагент</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КонтрагентКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="21"/>
+					<Events>
+						<Event name="OnChange">КонтрагентПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ДоговорКонтрагента" id="25">
+					<DataPath>Объект.ДоговорКонтрагента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДоговорКонтрагентаКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="ДоговорКонтрагентаРасширеннаяПодсказка" id="27"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа1" id="123">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="124"/>
+			<ChildItems>
+				<InputField name="НаименованиеЗаказа" id="22">
+					<DataPath>Объект.НаименованиеЗаказа</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НаименованиеЗаказаКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="НаименованиеЗаказаРасширеннаяПодсказка" id="24"/>
+				</InputField>
+				<InputField name="СтоимостьБумаги" id="125">
+					<DataPath>Объект.СтоимостьБумаги</DataPath>
+					<ContextMenu name="СтоимостьБумагиКонтекстноеМеню" id="126"/>
+					<ExtendedTooltip name="СтоимостьБумагиРасширеннаяПодсказка" id="127"/>
+					<Events>
+						<Event name="OnChange">СтоимостьБумагиПриИзменении</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Полиграфия" id="28">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Полиграфия</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ПолиграфияКонтекстноеМеню" id="29"/>
+			<AutoCommandBar name="ПолиграфияКоманднаяПанель" id="30"/>
+			<ExtendedTooltip name="ПолиграфияРасширеннаяПодсказка" id="31"/>
+			<SearchStringAddition name="ПолиграфияСтрокаПоиска" id="32">
+				<AdditionSource>
+					<Item>Полиграфия</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПолиграфияСтрокаПоискаКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="ПолиграфияСтрокаПоискаРасширеннаяПодсказка" id="34"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПолиграфияСостояниеПросмотра" id="35">
+				<AdditionSource>
+					<Item>Полиграфия</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПолиграфияСостояниеПросмотраКонтекстноеМеню" id="36"/>
+				<ExtendedTooltip name="ПолиграфияСостояниеПросмотраРасширеннаяПодсказка" id="37"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПолиграфияУправлениеПоиском" id="38">
+				<AdditionSource>
+					<Item>Полиграфия</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПолиграфияУправлениеПоискомКонтекстноеМеню" id="39"/>
+				<ExtendedTooltip name="ПолиграфияУправлениеПоискомРасширеннаяПодсказка" id="40"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="OnStartEdit">ПолиграфияПриНачалеРедактирования</Event>
+			</Events>
+			<ChildItems>
+				<LabelField name="ПолиграфияНомерСтроки" id="41">
+					<DataPath>Объект.Полиграфия.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолиграфияНомерСтрокиКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ПолиграфияНомерСтрокиРасширеннаяПодсказка" id="43"/>
+				</LabelField>
+				<InputField name="ПолиграфияНаименование" id="99">
+					<DataPath>Объект.Полиграфия.Наименование</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>25</Width>
+					<ContextMenu name="ПолиграфияНаименованиеКонтекстноеМеню" id="100"/>
+					<ExtendedTooltip name="ПолиграфияНаименованиеРасширеннаяПодсказка" id="101"/>
+				</InputField>
+				<InputField name="ПолиграфияФорматПечати" id="111">
+					<DataPath>Объект.Полиграфия.ВидПечати</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoChoiceIncomplete>true</AutoChoiceIncomplete>
+					<ContextMenu name="ПолиграфияФорматПечатиКонтекстноеМеню" id="112"/>
+					<ExtendedTooltip name="ПолиграфияФорматПечатиРасширеннаяПодсказка" id="113"/>
+					<Events>
+						<Event name="OnChange">ПолиграфияВидПечатиПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ПолиграфияКоличествоФорм" id="50">
+					<DataPath>Объект.Полиграфия.КоличествоФорма</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолиграфияКоличествоФормКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ПолиграфияКоличествоФормРасширеннаяПодсказка" id="52"/>
+					<Events>
+						<Event name="OnChange">ПолиграфияКоличествоФормПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ПолиграфияСуммаФорма" id="208">
+					<DataPath>Объект.Полиграфия.СуммаФорма</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолиграфияСуммаФормаКонтекстноеМеню" id="209"/>
+					<ExtendedTooltip name="ПолиграфияСуммаФормаРасширеннаяПодсказка" id="210"/>
+				</InputField>
+				<InputField name="ПолиграфияКоличество" id="47">
+					<DataPath>Объект.Полиграфия.Количество</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>6</Width>
+					<ContextMenu name="ПолиграфияКоличествоКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ПолиграфияКоличествоРасширеннаяПодсказка" id="49"/>
+					<Events>
+						<Event name="OnChange">ПолиграфияКоличествоПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ПолиграфияСуммаПечать" id="65">
+					<DataPath>Объект.Полиграфия.СуммаПечать</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолиграфияСуммаПечатьКонтекстноеМеню" id="66"/>
+					<ExtendedTooltip name="ПолиграфияСуммаПечатьРасширеннаяПодсказка" id="67"/>
+				</InputField>
+				<ColumnGroup name="ПолиграфияГруппаБумага" id="106">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Бумага</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Полиграфия группа после печати</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+					<ExtendedTooltip name="ПолиграфияГруппаБумагаРасширеннаяПодсказка" id="107"/>
+					<ChildItems>
+						<InputField name="ПолиграфияВидБумаги" id="211">
+							<DataPath>Объект.Полиграфия.ВидБумаги</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияВидБумагиКонтекстноеМеню" id="212"/>
+							<ExtendedTooltip name="ПолиграфияВидБумагиРасширеннаяПодсказка" id="213"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияВидБумагиПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПолиграфияФорматБумаги" id="68">
+							<DataPath>Объект.Полиграфия.ФорматБумаги</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoChoiceIncomplete>true</AutoChoiceIncomplete>
+							<AutoMarkIncomplete>true</AutoMarkIncomplete>
+							<ContextMenu name="ПолиграфияФорматБумагиКонтекстноеМеню" id="69"/>
+							<ExtendedTooltip name="ПолиграфияФорматБумагиРасширеннаяПодсказка" id="70"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияФорматБумагиПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПолиграфияГраммажБумаги" id="71">
+							<DataPath>Объект.Полиграфия.ГраммажБумаги</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<AutoChoiceIncomplete>true</AutoChoiceIncomplete>
+							<ContextMenu name="ПолиграфияГраммажБумагиКонтекстноеМеню" id="72"/>
+							<ExtendedTooltip name="ПолиграфияГраммажБумагиРасширеннаяПодсказка" id="73"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияГраммажБумагиПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПолиграфияСуммаБумага" id="214">
+							<DataPath>Объект.Полиграфия.СуммаБумага</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияСуммаБумагаКонтекстноеМеню" id="215"/>
+							<ExtendedTooltip name="ПолиграфияСуммаБумагаРасширеннаяПодсказка" id="216"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ГруппаПостпечать1" id="128">
+					<EnableContentChange>true</EnableContentChange>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Постпечать1</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+					<ExtendedTooltip name="ГруппаПостпечать1РасширеннаяПодсказка" id="129"/>
+					<ChildItems>
+						<InputField name="ПолиграфияПостпечать1" id="130">
+							<DataPath>Объект.Полиграфия.Постпечать1</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияПостпечать1КонтекстноеМеню" id="131"/>
+							<ExtendedTooltip name="ПолиграфияПостпечать1РасширеннаяПодсказка" id="132"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПолиграфияКоличествоПостпечать1" id="133">
+							<DataPath>Объект.Полиграфия.КоличествоПостпечать1</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияКоличествоПостпечать1КонтекстноеМеню" id="134"/>
+							<ExtendedTooltip name="ПолиграфияКоличествоПостпечать1РасширеннаяПодсказка" id="135"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияКоличествоПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ГруппаПостпечать2" id="136">
+					<EnableContentChange>true</EnableContentChange>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Постпечать2</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа постпечать2</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+					<ExtendedTooltip name="ГруппаПостпечать2РасширеннаяПодсказка" id="137"/>
+					<ChildItems>
+						<InputField name="ПолиграфияПостпечать2" id="205">
+							<DataPath>Объект.Полиграфия.Постпечать2</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияПостпечать2КонтекстноеМеню" id="206"/>
+							<ExtendedTooltip name="ПолиграфияПостпечать2РасширеннаяПодсказка" id="207"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПолиграфияКоличествоПостпечать2" id="154">
+							<DataPath>Объект.Полиграфия.КоличествоПостпечать2</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияКоличествоПостпечать2КонтекстноеМеню" id="155"/>
+							<ExtendedTooltip name="ПолиграфияКоличествоПостпечать2РасширеннаяПодсказка" id="156"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияКоличествоПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ГруппаПостпечать3" id="138">
+					<EnableContentChange>true</EnableContentChange>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Постпечать3</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа постпечать2</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+					<ExtendedTooltip name="ГруппаПостпечать3РасширеннаяПодсказка" id="139"/>
+					<ChildItems>
+						<InputField name="ПолиграфияПостпечать3" id="202">
+							<DataPath>Объект.Полиграфия.Постпечать3</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияПостпечать3КонтекстноеМеню" id="203"/>
+							<ExtendedTooltip name="ПолиграфияПостпечать3РасширеннаяПодсказка" id="204"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПолиграфияКоличествоПостпечать3" id="157">
+							<DataPath>Объект.Полиграфия.КоличествоПостпечать3</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияКоличествоПостпечать3КонтекстноеМеню" id="158"/>
+							<ExtendedTooltip name="ПолиграфияКоличествоПостпечать3РасширеннаяПодсказка" id="159"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияКоличествоПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ГруппаПостпечать4" id="140">
+					<EnableContentChange>true</EnableContentChange>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Постпечать4</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа постпечать2</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+					<ExtendedTooltip name="ГруппаПостпечать4РасширеннаяПодсказка" id="141"/>
+					<ChildItems>
+						<InputField name="ПолиграфияПостпечать4" id="199">
+							<DataPath>Объект.Полиграфия.Постпечать4</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияПостпечать4КонтекстноеМеню" id="200"/>
+							<ExtendedTooltip name="ПолиграфияПостпечать4РасширеннаяПодсказка" id="201"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПолиграфияКоличествоПостпечать4" id="160">
+							<DataPath>Объект.Полиграфия.КоличествоПостпечать4</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияКоличествоПостпечать4КонтекстноеМеню" id="161"/>
+							<ExtendedTooltip name="ПолиграфияКоличествоПостпечать4РасширеннаяПодсказка" id="162"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияКоличествоПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ГруппаПостпечать5" id="142">
+					<EnableContentChange>true</EnableContentChange>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Постпечать5</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа постпечать2</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+					<ExtendedTooltip name="ГруппаПостпечать5РасширеннаяПодсказка" id="143"/>
+					<ChildItems>
+						<InputField name="ПолиграфияПостпечать5" id="196">
+							<DataPath>Объект.Полиграфия.Постпечать5</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияПостпечать5КонтекстноеМеню" id="197"/>
+							<ExtendedTooltip name="ПолиграфияПостпечать5РасширеннаяПодсказка" id="198"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПолиграфияКоличествоПостпечать5" id="163">
+							<DataPath>Объект.Полиграфия.КоличествоПостпечать5</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияКоличествоПостпечать5КонтекстноеМеню" id="164"/>
+							<ExtendedTooltip name="ПолиграфияКоличествоПостпечать5РасширеннаяПодсказка" id="165"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияКоличествоПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ГруппаПостпечать6" id="144">
+					<EnableContentChange>true</EnableContentChange>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Постпечать6</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа постпечать2</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+					<ExtendedTooltip name="ГруппаПостпечать6РасширеннаяПодсказка" id="145"/>
+					<ChildItems>
+						<InputField name="ПолиграфияПостпечать6" id="193">
+							<DataPath>Объект.Полиграфия.Постпечать6</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияПостпечать6КонтекстноеМеню" id="194"/>
+							<ExtendedTooltip name="ПолиграфияПостпечать6РасширеннаяПодсказка" id="195"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПолиграфияКоличествоПостпечать6" id="166">
+							<DataPath>Объект.Полиграфия.КоличествоПостпечать6</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияКоличествоПостпечать6КонтекстноеМеню" id="167"/>
+							<ExtendedTooltip name="ПолиграфияКоличествоПостпечать6РасширеннаяПодсказка" id="168"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияКоличествоПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ГруппаПостпечать7" id="146">
+					<EnableContentChange>true</EnableContentChange>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Постпечать7</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа постпечать2</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+					<ExtendedTooltip name="ГруппаПостпечать7РасширеннаяПодсказка" id="147"/>
+					<ChildItems>
+						<InputField name="ПолиграфияПостпечать7" id="190">
+							<DataPath>Объект.Полиграфия.Постпечать7</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияПостпечать7КонтекстноеМеню" id="191"/>
+							<ExtendedTooltip name="ПолиграфияПостпечать7РасширеннаяПодсказка" id="192"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПолиграфияКоличествоПостпечать7" id="169">
+							<DataPath>Объект.Полиграфия.КоличествоПостпечать7</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияКоличествоПостпечать7КонтекстноеМеню" id="170"/>
+							<ExtendedTooltip name="ПолиграфияКоличествоПостпечать7РасширеннаяПодсказка" id="171"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияКоличествоПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ГруппаПостпечать8" id="148">
+					<EnableContentChange>true</EnableContentChange>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Постпечать8</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа постпечать2</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+					<ExtendedTooltip name="ГруппаПостпечать8РасширеннаяПодсказка" id="149"/>
+					<ChildItems>
+						<InputField name="ПолиграфияПостпечать8" id="187">
+							<DataPath>Объект.Полиграфия.Постпечать8</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияПостпечать8КонтекстноеМеню" id="188"/>
+							<ExtendedTooltip name="ПолиграфияПостпечать8РасширеннаяПодсказка" id="189"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПолиграфияКоличествоПостпечать8" id="172">
+							<DataPath>Объект.Полиграфия.КоличествоПостпечать8</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияКоличествоПостпечать8КонтекстноеМеню" id="173"/>
+							<ExtendedTooltip name="ПолиграфияКоличествоПостпечать8РасширеннаяПодсказка" id="174"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияКоличествоПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ГруппаПостпечать9" id="150">
+					<EnableContentChange>true</EnableContentChange>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Постпечать9</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа постпечать2</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+					<ExtendedTooltip name="ГруппаПостпечать9РасширеннаяПодсказка" id="151"/>
+					<ChildItems>
+						<InputField name="ПолиграфияПостпечать9" id="184">
+							<DataPath>Объект.Полиграфия.Постпечать9</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияПостпечать9КонтекстноеМеню" id="185"/>
+							<ExtendedTooltip name="ПолиграфияПостпечать9РасширеннаяПодсказка" id="186"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПолиграфияКоличествоПостпечать9" id="175">
+							<DataPath>Объект.Полиграфия.КоличествоПостпечать9</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияКоличествоПостпечать9КонтекстноеМеню" id="176"/>
+							<ExtendedTooltip name="ПолиграфияКоличествоПостпечать9РасширеннаяПодсказка" id="177"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияКоличествоПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ГруппаПостпечать10" id="152">
+					<EnableContentChange>true</EnableContentChange>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Постпечать10</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа постпечать2</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<ShowInHeader>true</ShowInHeader>
+					<HeaderHorizontalAlign>Center</HeaderHorizontalAlign>
+					<ExtendedTooltip name="ГруппаПостпечать10РасширеннаяПодсказка" id="153"/>
+					<ChildItems>
+						<InputField name="ПолиграфияПостпечать10" id="181">
+							<DataPath>Объект.Полиграфия.Постпечать10</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияПостпечать10КонтекстноеМеню" id="182"/>
+							<ExtendedTooltip name="ПолиграфияПостпечать10РасширеннаяПодсказка" id="183"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+						<InputField name="ПолиграфияКоличествоПостпечать10" id="178">
+							<DataPath>Объект.Полиграфия.КоличествоПостпечать10</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПолиграфияКоличествоПостпечать10КонтекстноеМеню" id="179"/>
+							<ExtendedTooltip name="ПолиграфияКоличествоПостпечать10РасширеннаяПодсказка" id="180"/>
+							<Events>
+								<Event name="OnChange">ПолиграфияКоличествоПостпечатьПриИзменении</Event>
+							</Events>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+				<InputField name="ПолиграфияДоля" id="86">
+					<DataPath>Объект.Полиграфия.Доля</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<Width>6</Width>
+					<ContextMenu name="ПолиграфияДоляКонтекстноеМеню" id="87"/>
+					<ExtendedTooltip name="ПолиграфияДоляРасширеннаяПодсказка" id="88"/>
+					<Events>
+						<Event name="OnChange">ПолиграфияДоляПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ПолиграфияНаценка" id="92">
+					<DataPath>Объект.Полиграфия.Наценка</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолиграфияНаценкаКонтекстноеМеню" id="93"/>
+					<ExtendedTooltip name="ПолиграфияНаценкаРасширеннаяПодсказка" id="94"/>
+					<Events>
+						<Event name="OnChange">ПолиграфияНаценкаПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="ПолиграфияЦена" id="89">
+					<DataPath>Объект.Полиграфия.Цена</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолиграфияЦенаКонтекстноеМеню" id="90"/>
+					<ExtendedTooltip name="ПолиграфияЦенаРасширеннаяПодсказка" id="91"/>
+				</InputField>
+				<InputField name="ПолиграфияСумма" id="44">
+					<DataPath>Объект.Полиграфия.Сумма</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолиграфияСуммаКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ПолиграфияСуммаРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="ПолиграфияСуммаПеречисление" id="118">
+					<DataPath>Объект.Полиграфия.СуммаПеречисление</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолиграфияСуммаПеречислениеКонтекстноеМеню" id="119"/>
+					<ExtendedTooltip name="ПолиграфияСуммаПеречислениеРасширеннаяПодсказка" id="120"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<UsualGroup name="ГруппаПодвал" id="121">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа подвал</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПодвалРасширеннаяПодсказка" id="122"/>
+			<ChildItems>
+				<InputField name="Комментарий" id="13">
+					<DataPath>Объект.Комментарий</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="Ответственный" id="10">
+					<DataPath>Объект.Ответственный</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="12"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.Калькуляция_гс</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.Полиграфия"/>
+			</Columns>
+		</Attribute>
+	</Attributes>
+</Form>

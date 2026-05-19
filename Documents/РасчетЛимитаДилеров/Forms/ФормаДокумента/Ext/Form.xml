@@ -1,0 +1,215 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="МенеджерыЗаполнитьТЧ" id="15">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЗаполнитьТЧ</CommandName>
+				<ExtendedTooltip name="МенеджерыЗаполнитьТЧРасширеннаяПодсказка" id="84"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаНомерДата" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="85"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="86"/>
+				</InputField>
+				<InputField name="Дата" id="3">
+					<DataPath>Объект.Date</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>от</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="87"/>
+				</InputField>
+				<InputField name="Организация" id="114">
+					<DataPath>Объект.Организация</DataPath>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="115"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="116"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПараметры" id="106">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа параметры</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа параметры</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПараметрыРасширеннаяПодсказка" id="107"/>
+			<ChildItems>
+				<InputField name="ЖелаемаяОборачиваемость" id="74">
+					<DataPath>Объект.ЖелаемаяОборачиваемость</DataPath>
+					<ContextMenu name="ЖелаемаяОборачиваемостьКонтекстноеМеню" id="75"/>
+					<ExtendedTooltip name="ЖелаемаяОборачиваемостьРасширеннаяПодсказка" id="88"/>
+				</InputField>
+				<InputField name="МаксимальнаяСуммаЛимита" id="108">
+					<DataPath>Объект.МаксимальнаяСуммаЛимита</DataPath>
+					<ContextMenu name="МаксимальнаяСуммаЛимитаКонтекстноеМеню" id="109"/>
+					<ExtendedTooltip name="МаксимальнаяСуммаЛимитаРасширеннаяПодсказка" id="110"/>
+				</InputField>
+				<CheckBoxField name="ВключатьБумагу" id="111">
+					<DataPath>Объект.ВключатьБумагу</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ВключатьБумагуКонтекстноеМеню" id="112"/>
+					<ExtendedTooltip name="ВключатьБумагуРасширеннаяПодсказка" id="113"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Контрагенты" id="5">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Контрагенты</DataPath>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="КонтрагентыКонтекстноеМеню" id="6"/>
+			<AutoCommandBar name="КонтрагентыКоманднаяПанель" id="7">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="КонтрагентыРасширеннаяПодсказка" id="89"/>
+			<SearchStringAddition name="КонтрагентыСтрокаПоиска" id="90">
+				<AdditionSource>
+					<Item>Контрагенты</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КонтрагентыСтрокаПоискаКонтекстноеМеню" id="91"/>
+				<ExtendedTooltip name="КонтрагентыСтрокаПоискаРасширеннаяПодсказка" id="92"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="КонтрагентыСостояниеПросмотра" id="93">
+				<AdditionSource>
+					<Item>Контрагенты</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КонтрагентыСостояниеПросмотраКонтекстноеМеню" id="94"/>
+				<ExtendedTooltip name="КонтрагентыСостояниеПросмотраРасширеннаяПодсказка" id="95"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="КонтрагентыУправлениеПоиском" id="96">
+				<AdditionSource>
+					<Item>Контрагенты</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="КонтрагентыУправлениеПоискомКонтекстноеМеню" id="97"/>
+				<ExtendedTooltip name="КонтрагентыУправлениеПоискомРасширеннаяПодсказка" id="98"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="МенеджерыНомерСтроки" id="72">
+					<DataPath>Объект.Контрагенты.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МенеджерыНомерСтрокиКонтекстноеМеню" id="73"/>
+					<ExtendedTooltip name="МенеджерыНомерСтрокиРасширеннаяПодсказка" id="99"/>
+				</LabelField>
+				<InputField name="МенеджерыКонтрагент" id="68">
+					<DataPath>Объект.Контрагенты.Контрагент</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МенеджерыКонтрагентКонтекстноеМеню" id="69"/>
+					<ExtendedTooltip name="МенеджерыКонтрагентРасширеннаяПодсказка" id="100"/>
+				</InputField>
+				<InputField name="КонтрагентыПродажи" id="80">
+					<DataPath>Объект.Контрагенты.Продажи</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КонтрагентыПродажиКонтекстноеМеню" id="81"/>
+					<ExtendedTooltip name="КонтрагентыПродажиРасширеннаяПодсказка" id="101"/>
+				</InputField>
+				<InputField name="КонтрагентыДебиторская" id="82">
+					<DataPath>Объект.Контрагенты.Дебиторская</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КонтрагентыДебиторскаяКонтекстноеМеню" id="83"/>
+					<ExtendedTooltip name="КонтрагентыДебиторскаяРасширеннаяПодсказка" id="102"/>
+				</InputField>
+				<InputField name="КонтрагентыОборачиваемость" id="78">
+					<DataPath>Объект.Контрагенты.Оборачиваемость</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КонтрагентыОборачиваемостьКонтекстноеМеню" id="79"/>
+					<ExtendedTooltip name="КонтрагентыОборачиваемостьРасширеннаяПодсказка" id="103"/>
+				</InputField>
+				<InputField name="КонтрагентыМаксимальнаяДебиторская" id="76">
+					<DataPath>Объект.Контрагенты.МаксимальнаяДебиторская</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КонтрагентыМаксимальнаяДебиторскаяКонтекстноеМеню" id="77"/>
+					<ExtendedTooltip name="КонтрагентыМаксимальнаяДебиторскаяРасширеннаяПодсказка" id="104"/>
+				</InputField>
+				<InputField name="МенеджерыСумма" id="70">
+					<DataPath>Объект.Контрагенты.Сумма</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МенеджерыСуммаКонтекстноеМеню" id="71"/>
+					<ExtendedTooltip name="МенеджерыСуммаРасширеннаяПодсказка" id="105"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.РасчетЛимитаДилеров</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьТЧ" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассчитать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить ТЧ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьТЧ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

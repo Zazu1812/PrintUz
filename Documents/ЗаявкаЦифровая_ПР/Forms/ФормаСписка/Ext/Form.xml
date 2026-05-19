@@ -1,0 +1,365 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаБыстрыеОтборы" id="55">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Быстрые отборы</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаБыстрыеОтборыExtendedTooltip" id="56"/>
+		</UsualGroup>
+		<CommandBar name="ГруппаКоманднаяПанель" id="57">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Командная панель</v8:content>
+				</v8:item>
+			</Title>
+			<CommandSource>Form</CommandSource>
+			<ExtendedTooltip name="ГруппаКоманднаяПанельExtendedTooltip" id="58"/>
+			<ChildItems>
+				<ButtonGroup name="ГруппаВажныеКоманды" id="59">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Важные команды</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаВажныеКомандыРасширеннаяПодсказка" id="60"/>
+					<ChildItems>
+						<Button name="ФормаОбщаяКомандаПоказатьДвиженияДокумента" id="61">
+							<Type>CommandBarButton</Type>
+							<CommandName>CommonCommand.ПоказатьДвиженияДокумента</CommandName>
+							<ExtendedTooltip name="ФормаОбщаяКомандаПоказатьДвиженияДокументаРасширеннаяПодсказка" id="62"/>
+						</Button>
+						<Popup name="ГруппаПечать" id="63">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Печать</v8:content>
+								</v8:item>
+							</Title>
+							<Picture>
+								<xr:Ref>StdPicture.Print</xr:Ref>
+								<xr:LoadTransparent>true</xr:LoadTransparent>
+							</Picture>
+							<Representation>PictureAndText</Representation>
+							<ExtendedTooltip name="ГруппаПечатьРасширеннаяПодсказка" id="64"/>
+						</Popup>
+					</ChildItems>
+				</ButtonGroup>
+				<ButtonGroup name="ГруппаГлобальныеКоманды" id="67">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Глобальные команды</v8:content>
+						</v8:item>
+					</Title>
+					<CommandSource>FormCommandPanelGlobalCommands</CommandSource>
+					<ExtendedTooltip name="ГруппаГлобальныеКомандыРасширеннаяПодсказка" id="68"/>
+					<ChildItems>
+						<Button name="ОбщаяКомандаСтруктураПодчиненности" id="69">
+							<Type>CommandBarButton</Type>
+							<CommandName>CommonCommand.СтруктураПодчиненности</CommandName>
+							<ExtendedTooltip name="ОбщаяКомандаСтруктураПодчиненностиРасширеннаяПодсказка" id="70"/>
+						</Button>
+						<Button name="ОбщаяКомандаДополнительныеСведенияКоманднаяПанель" id="71">
+							<Type>CommandBarButton</Type>
+							<CommandName>CommonCommand.ДополнительныеСведенияКоманднаяПанель</CommandName>
+							<ExtendedTooltip name="ОбщаяКомандаДополнительныеСведенияКоманднаяПанельРасширеннаяПодсказка" id="72"/>
+						</Button>
+					</ChildItems>
+				</ButtonGroup>
+			</ChildItems>
+		</CommandBar>
+		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа пользовательских настроек</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="2"/>
+		</UsualGroup>
+		<Table name="Список" id="3">
+			<Representation>List</Representation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<DefaultItem>true</DefaultItem>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="4"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="5">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="6"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="7">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="8"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="9"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="10">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="11"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="12"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="13">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="14"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="15"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="Дата" id="16">
+					<DataPath>Список.Дата</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="18"/>
+				</LabelField>
+				<LabelField name="Номер" id="19">
+					<DataPath>Список.Номер</DataPath>
+					<ContextMenu name="НомерКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="21"/>
+				</LabelField>
+				<LabelField name="Организация" id="22">
+					<DataPath>Список.Организация</DataPath>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="24"/>
+				</LabelField>
+				<LabelField name="Контрагент" id="25">
+					<DataPath>Список.Контрагент</DataPath>
+					<ContextMenu name="КонтрагентКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="КонтрагентРасширеннаяПодсказка" id="27"/>
+				</LabelField>
+				<LabelField name="ДоговорКонтрагента" id="28">
+					<DataPath>Список.ДоговорКонтрагента</DataPath>
+					<ContextMenu name="ДоговорКонтрагентаКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="ДоговорКонтрагентаРасширеннаяПодсказка" id="30"/>
+				</LabelField>
+				<LabelField name="СуммаДокумента" id="37">
+					<DataPath>Список.СуммаДокумента</DataPath>
+					<ContextMenu name="СуммаДокументаКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="СуммаДокументаРасширеннаяПодсказка" id="39"/>
+				</LabelField>
+				<LabelField name="СуммаДокументаДизайн" id="76">
+					<DataPath>Список.СуммаДокументаДизайн</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дизайн</v8:content>
+						</v8:item>
+					</Title>
+					<TextColor>style:NegativeTextColor</TextColor>
+					<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<ContextMenu name="СуммаДокументаДизайнКонтекстноеМеню" id="77"/>
+					<ExtendedTooltip name="СуммаДокументаДизайнРасширеннаяПодсказка" id="78"/>
+				</LabelField>
+				<CheckBoxField name="Проверено" id="79">
+					<DataPath>Список.Проверено</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПровереноКонтекстноеМеню" id="80"/>
+					<ExtendedTooltip name="ПровереноРасширеннаяПодсказка" id="81"/>
+				</CheckBoxField>
+				<LabelField name="Оплата" id="52">
+					<DataPath>Список.Оплата</DataPath>
+					<ContextMenu name="ОплатаКонтекстноеМеню" id="53"/>
+					<ExtendedTooltip name="ОплатаРасширеннаяПодсказка" id="54"/>
+				</LabelField>
+				<LabelField name="ПоРознице" id="73">
+					<DataPath>Список.ПоРознице</DataPath>
+					<ContextMenu name="ПоРозницеКонтекстноеМеню" id="74"/>
+					<ExtendedTooltip name="ПоРозницеРасширеннаяПодсказка" id="75"/>
+				</LabelField>
+				<LabelField name="Наличные" id="46">
+					<DataPath>Список.Наличные</DataPath>
+					<ContextMenu name="НаличныеКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="НаличныеРасширеннаяПодсказка" id="48"/>
+				</LabelField>
+				<LabelField name="Безналичные" id="49">
+					<DataPath>Список.Безналичные</DataPath>
+					<ContextMenu name="БезналичныеКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="БезналичныеРасширеннаяПодсказка" id="51"/>
+				</LabelField>
+				<LabelField name="Терминал" id="43">
+					<DataPath>Список.Терминал</DataPath>
+					<ContextMenu name="ТерминалКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ТерминалРасширеннаяПодсказка" id="45"/>
+				</LabelField>
+				<LabelField name="ПодразделениеОрганизации" id="40">
+					<DataPath>Список.ПодразделениеОрганизации</DataPath>
+					<ContextMenu name="ПодразделениеОрганизацииКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="ПодразделениеОрганизацииРасширеннаяПодсказка" id="42"/>
+				</LabelField>
+				<LabelField name="Ответственный" id="31">
+					<DataPath>Список.Ответственный</DataPath>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="33"/>
+				</LabelField>
+				<LabelField name="Комментарий" id="34">
+					<DataPath>Список.Комментарий</DataPath>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="36"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	ДокументЗаявкаЦифровая_ПР.Ссылка КАК Ссылка,
+	ДокументЗаявкаЦифровая_ПР.ПометкаУдаления КАК ПометкаУдаления,
+	ДокументЗаявкаЦифровая_ПР.Номер КАК Номер,
+	ДокументЗаявкаЦифровая_ПР.Дата КАК Дата,
+	ДокументЗаявкаЦифровая_ПР.Проведен КАК Проведен,
+	ДокументЗаявкаЦифровая_ПР.Организация КАК Организация,
+	ДокументЗаявкаЦифровая_ПР.Контрагент КАК Контрагент,
+	ДокументЗаявкаЦифровая_ПР.ДоговорКонтрагента КАК ДоговорКонтрагента,
+	ДокументЗаявкаЦифровая_ПР.Ответственный КАК Ответственный,
+	ДокументЗаявкаЦифровая_ПР.Комментарий КАК Комментарий,
+	ДокументЗаявкаЦифровая_ПР.СуммаДокумента КАК СуммаДокумента,
+	ДокументЗаявкаЦифровая_ПР.ПодразделениеОрганизации КАК ПодразделениеОрганизации,
+	ВложенныйЗапрос.Оплата КАК Оплата,
+	ВложенныйЗапрос.Безналичные КАК Безналичные,
+	ВложенныйЗапрос.Наличные КАК Наличные,
+	ВложенныйЗапрос.Терминал КАК Терминал,
+	ВложенныйЗапрос.ПоРознице КАК ПоРознице,
+	ДокументЗаявкаЦифровая_ПР.СуммаДокументаДизайн КАК СуммаДокументаДизайн,
+	ДокументЗаявкаЦифровая_ПР.Проверено КАК Проверено
+ИЗ
+	Документ.ЗаявкаЦифровая_ПР КАК ДокументЗаявкаЦифровая_ПР
+		ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			ВложенныйЗапрос.Ссылка КАК Ссылка,
+			СУММА(-ХозрасчетныйОбороты.СуммаОборот) КАК Оплата,
+			СУММА(ВЫБОР
+					КОГДА ХозрасчетныйОбороты.Регистратор ССЫЛКА Документ.ПлатежноеПоручениеВходящее
+						ТОГДА -ХозрасчетныйОбороты.СуммаОборот
+					ИНАЧЕ 0
+				КОНЕЦ) КАК Безналичные,
+			СУММА(ВЫБОР
+					КОГДА ХозрасчетныйОбороты.Регистратор ССЫЛКА Документ.ПриходныйКассовыйОрдер
+						ТОГДА -ХозрасчетныйОбороты.СуммаОборот
+					ИНАЧЕ 0
+				КОНЕЦ) КАК Наличные,
+			СУММА(ВЫБОР
+					КОГДА ХозрасчетныйОбороты.Регистратор ССЫЛКА Документ.ПлатежныйОрдерПоступлениеДенежныхСредств
+						ТОГДА -ХозрасчетныйОбороты.СуммаОборот
+					ИНАЧЕ 0
+				КОНЕЦ) КАК Терминал,
+			СУММА(ЕСТЬNULL(ОтчетОРознПродажах.СуммаДокумента, 0)) КАК ПоРознице
+		ИЗ
+			(ВЫБРАТЬ
+				ВложенныйЗапрос.ДоговорКонтрагента КАК ДоговорКонтрагента,
+				ВложенныйЗапрос.Ссылка КАК Ссылка,
+				ВложенныйЗапрос.Контрагент КАК Контрагент
+			ИЗ
+				(ВЫБРАТЬ
+					ДокументЗаявкаЦифровая_ПР.Контрагент КАК Контрагент,
+					ДокументЗаявкаЦифровая_ПР.ДоговорКонтрагента КАК ДоговорКонтрагента,
+					ДокументЗаявкаЦифровая_ПР.Ссылка КАК Ссылка
+				ИЗ
+					Документ.ЗаявкаЦифровая_ПР КАК ДокументЗаявкаЦифровая_ПР) КАК ВложенныйЗапрос
+			
+			СГРУППИРОВАТЬ ПО
+				ВложенныйЗапрос.ДоговорКонтрагента,
+				ВложенныйЗапрос.Ссылка,
+				ВложенныйЗапрос.Контрагент) КАК ВложенныйЗапрос
+				ЛЕВОЕ СОЕДИНЕНИЕ РегистрБухгалтерии.Хозрасчетный.Обороты(
+						,
+						,
+						Регистратор,
+						Счет В ИЕРАРХИИ (&amp;СчетаЗадолженности),
+						&amp;МассивСубконто,
+						,
+						КорСчет В ИЕРАРХИИ (&amp;СчетаДенег)
+							ИЛИ КорСчет В ИЕРАРХИИ (&amp;СчетаЗадолженности),
+						) КАК ХозрасчетныйОбороты
+				ПО ВложенныйЗапрос.Контрагент = ХозрасчетныйОбороты.Субконто1
+					И ВложенныйЗапрос.ДоговорКонтрагента = ХозрасчетныйОбороты.Субконто2
+				ЛЕВОЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+					ОтчетОРозничныхПродажах.ДоговорКонтрагента КАК ДоговорКонтрагента,
+					ОтчетОРозничныхПродажах.Контрагент КАК Контрагент,
+					СУММА(ОтчетОРозничныхПродажах.СуммаДокумента) КАК СуммаДокумента
+				ИЗ
+					Документ.ОтчетОРозничныхПродажах КАК ОтчетОРозничныхПродажах
+				ГДЕ
+					ОтчетОРозничныхПродажах.Проведен
+				
+				СГРУППИРОВАТЬ ПО
+					ОтчетОРозничныхПродажах.Контрагент,
+					ОтчетОРозничныхПродажах.ДоговорКонтрагента) КАК ОтчетОРознПродажах
+				ПО ВложенныйЗапрос.Контрагент = ОтчетОРознПродажах.Контрагент
+					И ВложенныйЗапрос.ДоговорКонтрагента = ОтчетОРознПродажах.ДоговорКонтрагента
+		
+		СГРУППИРОВАТЬ ПО
+			ВложенныйЗапрос.Ссылка) КАК ВложенныйЗапрос
+		ПО ДокументЗаявкаЦифровая_ПР.Ссылка = ВложенныйЗапрос.Ссылка</QueryText>
+				<MainTable>Document.ЗаявкаЦифровая_ПР</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+	</Attributes>
+</Form>

@@ -1,0 +1,200 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="48"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаШапкаЛеваяКолонка" id="49">
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа шапка левая колонка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаШапкаЛеваяКолонкаРасширеннаяПодсказка" id="50"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНомерДата" id="51">
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа номер дата</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="52"/>
+							<ChildItems>
+								<PictureField name="СостояниеДокумента" id="53">
+									<DataPath>2</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<Width>2</Width>
+									<Height>1</Height>
+									<HorizontalStretch>false</HorizontalStretch>
+									<VerticalStretch>false</VerticalStretch>
+									<ValuesPicture>
+										<xr:Ref>CommonPicture.СостоянияДокумента</xr:Ref>
+										<xr:LoadTransparent>true</xr:LoadTransparent>
+									</ValuesPicture>
+									<Border width="1">
+										<v8ui:style xsi:type="v8ui:ControlBorderType">WithoutBorder</v8ui:style>
+									</Border>
+									<FileDragMode>AsFile</FileDragMode>
+									<ContextMenu name="СостояниеДокументаКонтекстноеМеню" id="54">
+										<Autofill>false</Autofill>
+									</ContextMenu>
+									<ExtendedTooltip name="СостояниеДокументаРасширеннаяПодсказка" id="55"/>
+								</PictureField>
+								<LabelDecoration name="ДекорацияРазделительПустая" id="56">
+									<Width>1</Width>
+									<ContextMenu name="ДекорацияРазделительПустаяКонтекстноеМеню" id="57"/>
+									<ExtendedTooltip name="ДекорацияРазделительПустаяРасширеннаяПодсказка" id="58"/>
+								</LabelDecoration>
+								<InputField name="Номер" id="1">
+									<DataPath>Объект.Number</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+									<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+								</InputField>
+								<InputField name="Дата" id="4">
+									<DataPath>Объект.Date</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+									<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="ГруппаШапкаПраваяКолонка" id="59">
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа шапка левая колонка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Vertical</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаШапкаПраваяКолонкаРасширеннаяПодсказка" id="60"/>
+					<ChildItems>
+						<InputField name="Организация" id="7">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="НачисленияКОплате" id="16">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.НачисленияКОплате</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="НачисленияКОплатеКонтекстноеМеню" id="17"/>
+			<AutoCommandBar name="НачисленияКОплатеКоманднаяПанель" id="18"/>
+			<ExtendedTooltip name="НачисленияКОплатеРасширеннаяПодсказка" id="19"/>
+			<SearchStringAddition name="НачисленияКОплатеСтрокаПоиска" id="20">
+				<AdditionSource>
+					<Item>НачисленияКОплате</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="НачисленияКОплатеСтрокаПоискаКонтекстноеМеню" id="21"/>
+				<ExtendedTooltip name="НачисленияКОплатеСтрокаПоискаРасширеннаяПодсказка" id="22"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="НачисленияКОплатеСостояниеПросмотра" id="23">
+				<AdditionSource>
+					<Item>НачисленияКОплате</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="НачисленияКОплатеСостояниеПросмотраКонтекстноеМеню" id="24"/>
+				<ExtendedTooltip name="НачисленияКОплатеСостояниеПросмотраРасширеннаяПодсказка" id="25"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="НачисленияКОплатеУправлениеПоиском" id="26">
+				<AdditionSource>
+					<Item>НачисленияКОплате</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="НачисленияКОплатеУправлениеПоискомКонтекстноеМеню" id="27"/>
+				<ExtendedTooltip name="НачисленияКОплатеУправлениеПоискомРасширеннаяПодсказка" id="28"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="НачисленияКОплатеНомерСтроки" id="29">
+					<DataPath>Объект.НачисленияКОплате.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НачисленияКОплатеНомерСтрокиКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="НачисленияКОплатеНомерСтрокиРасширеннаяПодсказка" id="31"/>
+				</LabelField>
+				<InputField name="НачисленияКОплатеКонтрагент" id="32">
+					<DataPath>Объект.НачисленияКОплате.Контрагент</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НачисленияКОплатеКонтрагентКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="НачисленияКОплатеКонтрагентРасширеннаяПодсказка" id="34"/>
+				</InputField>
+				<InputField name="НачисленияКОплатеДоговорКонтрагента" id="35">
+					<DataPath>Объект.НачисленияКОплате.ДоговорКонтрагента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НачисленияКОплатеДоговорКонтрагентаКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="НачисленияКОплатеДоговорКонтрагентаРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="НачисленияКОплатеЗадолженность" id="38">
+					<DataPath>Объект.НачисленияКОплате.Задолженность</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НачисленияКОплатеЗадолженностьКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="НачисленияКОплатеЗадолженностьРасширеннаяПодсказка" id="40"/>
+				</InputField>
+				<InputField name="НачисленияКОплатеНачисленнаяСуииа" id="41">
+					<DataPath>Объект.НачисленияКОплате.НачисленнаяСуииа</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НачисленияКОплатеНачисленнаяСуииаКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="НачисленияКОплатеНачисленнаяСуииаРасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="НачисленияКОплатеСуммаКОплатеЗаПериод" id="44">
+					<DataPath>Объект.НачисленияКОплате.СуммаКОплатеЗаПериод</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НачисленияКОплатеСуммаКОплатеЗаПериодКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="НачисленияКОплатеСуммаКОплатеЗаПериодРасширеннаяПодсказка" id="46"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ТекушиеНачисленияКОплатеОснДолга</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

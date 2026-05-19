@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="" id="-1"/>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<Table name="СвязываемыеПоля" id="7">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.СвязываемыеПоля</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="СвязываемыеПоляКонтекстноеМеню" id="8"/>
+			<AutoCommandBar name="СвязываемыеПоляКоманднаяПанель" id="9"/>
+			<ExtendedTooltip name="СвязываемыеПоляРасширеннаяПодсказка" id="10"/>
+			<SearchStringAddition name="СвязываемыеПоляСтрокаПоиска" id="11">
+				<AdditionSource>
+					<Item>СвязываемыеПоля</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СвязываемыеПоляСтрокаПоискаКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="СвязываемыеПоляСтрокаПоискаРасширеннаяПодсказка" id="13"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СвязываемыеПоляСостояниеПросмотра" id="14">
+				<AdditionSource>
+					<Item>СвязываемыеПоля</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СвязываемыеПоляСостояниеПросмотраКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="СвязываемыеПоляСостояниеПросмотраРасширеннаяПодсказка" id="16"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СвязываемыеПоляУправлениеПоиском" id="17">
+				<AdditionSource>
+					<Item>СвязываемыеПоля</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СвязываемыеПоляУправлениеПоискомКонтекстноеМеню" id="18"/>
+				<ExtendedTooltip name="СвязываемыеПоляУправлениеПоискомРасширеннаяПодсказка" id="19"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="СвязываемыеПоляНомерСтроки" id="20">
+					<DataPath>Объект.СвязываемыеПоля.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СвязываемыеПоляНомерСтрокиКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="СвязываемыеПоляНомерСтрокиРасширеннаяПодсказка" id="22"/>
+				</LabelField>
+				<InputField name="СвязываемыеПоляПараметрНоменклатуры" id="23">
+					<DataPath>Объект.СвязываемыеПоля.ПараметрНоменклатуры</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СвязываемыеПоляПараметрНоменклатурыКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="СвязываемыеПоляПараметрНоменклатурыРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<InputField name="СвязываемыеПоляПолеТСД" id="26">
+					<DataPath>Объект.СвязываемыеПоля.ПолеТСД</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СвязываемыеПоляПолеТСДКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="СвязываемыеПоляПолеТСДРасширеннаяПодсказка" id="28"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ТСДФорматыДанных</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

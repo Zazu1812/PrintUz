@@ -1,0 +1,352 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<ScalingMode>Normal</ScalingMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Table name="Список" id="1">
+			<CommandBarLocation>None</CommandBarLocation>
+			<SkipOnInput>false</SkipOnInput>
+			<DefaultItem>true</DefaultItem>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="2">
+				<ChildItems>
+					<Button name="СписокКонтекстноеМенюИзменитьВыделенные" id="26">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.ИзменитьВыделенные</CommandName>
+						<ExtendedTooltip name="СписокКонтекстноеМенюИзменитьВыделенныеExtendedTooltip" id="27"/>
+					</Button>
+				</ChildItems>
+			</ContextMenu>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокExtendedTooltip" id="28"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="46">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="47"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="48"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="49">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="50"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="51"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="52">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="53"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="54"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="Код" id="6">
+					<DataPath>Список.Code</DataPath>
+					<Width>12</Width>
+					<HorizontalStretch>false</HorizontalStretch>
+					<ContextMenu name="КодКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="КодExtendedTooltip" id="30"/>
+				</LabelField>
+				<LabelField name="Наименование" id="4">
+					<DataPath>Список.Description</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<Width>20</Width>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="НаименованиеExtendedTooltip" id="29"/>
+				</LabelField>
+				<LabelField name="НаименованиеПолное" id="34">
+					<DataPath>Список.НаименованиеПолное</DataPath>
+					<ContextMenu name="НаименованиеПолноеКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="НаименованиеПолноеРасширеннаяПодсказка" id="36"/>
+				</LabelField>
+				<LabelField name="ИНН" id="31">
+					<DataPath>Список.ИНН</DataPath>
+					<ContextMenu name="ИННКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ИННРасширеннаяПодсказка" id="33"/>
+				</LabelField>
+				<LabelField name="ОсновнойДоговорКонтрагента" id="37">
+					<DataPath>Список.ОсновнойДоговорКонтрагента</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основной договор</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ОсновнойДоговорКонтрагентаКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="ОсновнойДоговорКонтрагентаРасширеннаяПодсказка" id="39"/>
+				</LabelField>
+				<LabelField name="ОсновнойМенеджерПокупателя" id="55">
+					<DataPath>Список.ОсновнойМенеджерПокупателя</DataPath>
+					<ContextMenu name="ОсновнойМенеджерПокупателяКонтекстноеМеню" id="56"/>
+					<ExtendedTooltip name="ОсновнойМенеджерПокупателяРасширеннаяПодсказка" id="57"/>
+				</LabelField>
+				<LabelField name="ОсновноеКонтактноеЛицо" id="67">
+					<DataPath>Список.ОсновноеКонтактноеЛицо</DataPath>
+					<ContextMenu name="ОсновноеКонтактноеЛицоКонтекстноеМеню" id="68"/>
+					<ExtendedTooltip name="ОсновноеКонтактноеЛицоРасширеннаяПодсказка" id="69"/>
+				</LabelField>
+				<LabelField name="ОсновнойБанковскийСчет" id="64">
+					<DataPath>Список.ОсновнойБанковскийСчет</DataPath>
+					<ContextMenu name="ОсновнойБанковскийСчетКонтекстноеМеню" id="65"/>
+					<ExtendedTooltip name="ОсновнойБанковскийСчетРасширеннаяПодсказка" id="66"/>
+				</LabelField>
+				<LabelField name="ЮрФизЛицо" id="70">
+					<DataPath>Список.ЮрФизЛицо</DataPath>
+					<ContextMenu name="ЮрФизЛицоКонтекстноеМеню" id="71"/>
+					<ExtendedTooltip name="ЮрФизЛицоРасширеннаяПодсказка" id="72"/>
+				</LabelField>
+				<LabelField name="Адрес" id="58">
+					<DataPath>Список.Адрес</DataPath>
+					<ContextMenu name="АдресКонтекстноеМеню" id="59"/>
+					<ExtendedTooltip name="АдресРасширеннаяПодсказка" id="60"/>
+				</LabelField>
+				<LabelField name="Телефон" id="61">
+					<DataPath>Список.Телефон</DataPath>
+					<ContextMenu name="ТелефонКонтекстноеМеню" id="62"/>
+					<ExtendedTooltip name="ТелефонРасширеннаяПодсказка" id="63"/>
+				</LabelField>
+				<LabelField name="ДеньНедели" id="73">
+					<DataPath>Список.ДеньНедели</DataPath>
+					<ContextMenu name="ДеньНеделиКонтекстноеМеню" id="74"/>
+					<ExtendedTooltip name="ДеньНеделиРасширеннаяПодсказка" id="75"/>
+				</LabelField>
+				<LabelField name="Регион" id="76">
+					<DataPath>Список.Регион</DataPath>
+					<ContextMenu name="РегионКонтекстноеМеню" id="77"/>
+					<ExtendedTooltip name="РегионРасширеннаяПодсказка" id="78"/>
+				</LabelField>
+				<LabelField name="Район" id="88">
+					<DataPath>~Список.Район</DataPath>
+					<ContextMenu name="РайонКонтекстноеМеню" id="89"/>
+					<ExtendedTooltip name="РайонРасширеннаяПодсказка" id="90"/>
+				</LabelField>
+				<LabelField name="ТипКонтрагента" id="79">
+					<DataPath>Список.ТипКонтрагента</DataPath>
+					<ContextMenu name="ТипКонтрагентаКонтекстноеМеню" id="80"/>
+					<ExtendedTooltip name="ТипКонтрагентаРасширеннаяПодсказка" id="81"/>
+				</LabelField>
+				<LabelField name="ТипТорговойТочки" id="82">
+					<DataPath>Список.ТипТорговойТочки</DataPath>
+					<ContextMenu name="ТипТорговойТочкиКонтекстноеМеню" id="83"/>
+					<ExtendedTooltip name="ТипТорговойТочкиРасширеннаяПодсказка" id="84"/>
+				</LabelField>
+				<LabelField name="Агент" id="85">
+					<DataPath>Список.Агент</DataPath>
+					<ContextMenu name="АгентКонтекстноеМеню" id="86"/>
+					<ExtendedTooltip name="АгентРасширеннаяПодсказка" id="87"/>
+				</LabelField>
+				<CheckBoxField name="ОтказалсяОтСотрудничества" id="91">
+					<DataPath>Список.ОтказалсяОтСотрудничества</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ОтказалсяОтСотрудничестваКонтекстноеМеню" id="92"/>
+					<ExtendedTooltip name="ОтказалсяОтСотрудничестваРасширеннаяПодсказка" id="93"/>
+				</CheckBoxField>
+				<LabelField name="ГоловнойКонтрагент" id="94">
+					<DataPath>Список.ГоловнойКонтрагент</DataPath>
+					<ContextMenu name="ГоловнойКонтрагентКонтекстноеМеню" id="95"/>
+					<ExtendedTooltip name="ГоловнойКонтрагентРасширеннаяПодсказка" id="96"/>
+				</LabelField>
+				<LabelField name="Ответственный" id="43">
+					<DataPath>Список.Ответственный</DataPath>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="45"/>
+				</LabelField>
+				<LabelField name="Комментарий" id="40">
+					<DataPath>Список.Комментарий</DataPath>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="42"/>
+				</LabelField>
+				<LabelField name="Ссылка" id="97">
+					<DataPath>Список.Ref</DataPath>
+					<UserVisible>
+						<xr:Common>false</xr:Common>
+					</UserVisible>
+					<ContextMenu name="СсылкаКонтекстноеМеню" id="98"/>
+					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="99"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>Список.IsFolder</Field>
+				<Field>Список.Ref</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	СправочникКонтрагенты.Ссылка,
+	СправочникКонтрагенты.ПометкаУдаления,
+	СправочникКонтрагенты.Родитель,
+	СправочникКонтрагенты.ЭтоГруппа,
+	СправочникКонтрагенты.Код,
+	СправочникКонтрагенты.Наименование,
+	СправочникКонтрагенты.ВходитВХолдинг,
+	СправочникКонтрагенты.ГоловнойКонтрагент,
+	СправочникКонтрагенты.ДокументУдостоверяющийЛичность,
+	СправочникКонтрагенты.ИностраннаяОрганизация,
+	СправочникКонтрагенты.КодОКОНХ,
+	СправочникКонтрагенты.КодПоОКПО,
+	СправочникКонтрагенты.Комментарий,
+	СправочникКонтрагенты.Налоговая,
+	СправочникКонтрагенты.СрокЛицензии,
+	СправочникКонтрагенты.ОсновноеКонтактноеЛицо,
+	СправочникКонтрагенты.ОсновнойБанковскийСчет,
+	СправочникКонтрагенты.ОсновнойДоговорКонтрагента,
+	СправочникКонтрагенты.ОсновнойМенеджерПокупателя,
+	СправочникКонтрагенты.Страна,
+	СправочникКонтрагенты.ЮрФизЛицо,
+	СправочникКонтрагенты.ДействуетНаОсновании,
+	СправочникКонтрагенты.Ответственный,
+	СправочникКонтрагенты.Покупатель,
+	СправочникКонтрагенты.Поставщик,
+	СправочникКонтрагенты.ИНН,
+	СправочникКонтрагенты.НаименованиеПолное,
+	СправочникКонтрагенты.ПравоНаСкидкуАвиакассы,
+	СправочникКонтрагенты.НомерЛицензии,
+	СправочникКонтрагенты.Предопределенный,
+	СправочникКонтрагенты.ИмяПредопределенныхДанных,
+	ВложенныйЗапрос.Адрес,
+	ВложенныйЗапрос.Телефон,
+	СправочникКонтрагенты.ТипКонтрагента,
+	СправочникКонтрагенты.Агент,
+	СправочникКонтрагенты.ДеньНедели,
+	СправочникКонтрагенты.Регион,
+	СправочникКонтрагенты.ТипТорговойТочки,
+	СправочникКонтрагенты.ОтказалсяОтСотрудничества,
+	СправочникКонтрагенты.РегулярностьЗакупок
+ИЗ
+	Справочник.Контрагенты КАК СправочникКонтрагенты
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ (ВЫБРАТЬ
+			Контрагенты.Ссылка КАК Ссылка,
+			МАКСИМУМ(ВЫБОР
+					КОГДА КонтактнаяИнформация.Вид = ЗНАЧЕНИЕ(Справочник.ВидыКонтактнойИнформации.ЮрАдресКонтрагента)
+						ТОГДА ВЫРАЗИТЬ(КонтактнаяИнформация.Представление КАК СТРОКА(150))
+					ИНАЧЕ ""
+				КОНЕЦ) КАК Адрес,
+			МАКСИМУМ(ВЫБОР
+					КОГДА КонтактнаяИнформация.Вид = ЗНАЧЕНИЕ(Справочник.ВидыКонтактнойИнформации.ТелефонКонтрагента)
+						ТОГДА ВЫРАЗИТЬ(КонтактнаяИнформация.Представление КАК СТРОКА(150))
+					ИНАЧЕ ""
+				КОНЕЦ) КАК Телефон
+		ИЗ
+			Справочник.Контрагенты КАК Контрагенты
+				ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.КонтактнаяИнформация КАК КонтактнаяИнформация
+				ПО (КонтактнаяИнформация.Объект = Контрагенты.Ссылка)
+					И (КонтактнаяИнформация.Вид = ЗНАЧЕНИЕ(Справочник.ВидыКонтактнойИнформации.ТелефонКонтрагента)
+						ИЛИ КонтактнаяИнформация.Вид = ЗНАЧЕНИЕ(Справочник.ВидыКонтактнойИнформации.ЮрАдресКонтрагента))
+		
+		СГРУППИРОВАТЬ ПО
+			Контрагенты.Ссылка) КАК ВложенныйЗапрос
+		ПО СправочникКонтрагенты.Ссылка = ВложенныйЗапрос.Ссылка</QueryText>
+				<MainTable>Catalog.Контрагенты</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ИзменитьВыделенные" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить выделенные...</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Изменить выделенные объекты</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ИзменитьВыделенные</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="СписокКонтрагентов" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список контрагентов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список контрагентов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СписокКонтрагентов</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>0:d03bac41-9cc6-4555-a82b-66e009fdd35f</Command>
+				<Type>Added</Type>
+				<CommandGroup>FormNavigationPanelGoTo</CommandGroup>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+			<Item>
+				<Command>Catalog.ТипыЦенНоменклатуры.StandardCommand.OpenList</Command>
+				<Type>Added</Type>
+				<CommandGroup>FormNavigationPanelGoTo</CommandGroup>
+				<Index>1</Index>
+				<DefaultVisible>false</DefaultVisible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

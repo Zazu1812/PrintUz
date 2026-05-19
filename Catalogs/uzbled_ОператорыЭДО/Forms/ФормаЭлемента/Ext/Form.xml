@@ -1,0 +1,273 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаПараметрыСоединения" id="88">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Параметры соединения</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа параметры соединения</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Collapsible</Behavior>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<Representation>StrongSeparation</Representation>
+			<ExtendedTooltip name="ГруппаПараметрыСоединенияРасширеннаяПодсказка" id="89"/>
+			<ChildItems>
+				<InputField name="Сервер" id="10">
+					<DataPath>Объект.Сервер</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СерверКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="СерверРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="СерверТест" id="13">
+					<DataPath>Объект.СерверТест</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СерверТестКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="СерверТестРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<UsualGroup name="ГруппаПараметрыСоединения1" id="90">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа параметры соединения1</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа параметры соединения1</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаПараметрыСоединения1РасширеннаяПодсказка" id="91"/>
+					<ChildItems>
+						<InputField name="ПортПодключения" id="16">
+							<DataPath>Объект.ПортПодключения</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПортПодключенияКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ПортПодключенияРасширеннаяПодсказка" id="18"/>
+						</InputField>
+						<InputField name="Таймаут" id="19">
+							<DataPath>Объект.Таймаут</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ТаймаутКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="ТаймаутРасширеннаяПодсказка" id="21"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаАдресаРесурсов" id="92">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адреса ресурсов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа адреса ресурсов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Behavior>Collapsible</Behavior>
+			<ControlRepresentation>Picture</ControlRepresentation>
+			<Representation>StrongSeparation</Representation>
+			<ExtendedTooltip name="ГруппаАдресаРесурсовРасширеннаяПодсказка" id="93"/>
+			<ChildItems>
+				<InputField name="ПолучениеИдентификатораДляАвторизации" id="22">
+					<DataPath>Объект.ПолучениеИдентификатораДляАвторизации</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолучениеИдентификатораДляАвторизацииКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ПолучениеИдентификатораДляАвторизацииРасширеннаяПодсказка" id="24"/>
+				</InputField>
+				<InputField name="Регистрация" id="25">
+					<DataPath>Объект.Регистрация</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="РегистрацияКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="РегистрацияРасширеннаяПодсказка" id="27"/>
+				</InputField>
+				<InputField name="Авторизация" id="28">
+					<DataPath>Объект.Авторизация</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="АвторизацияКонтекстноеМеню" id="29"/>
+					<ExtendedTooltip name="АвторизацияРасширеннаяПодсказка" id="30"/>
+				</InputField>
+				<InputField name="ПолучениеИнформацииОПрофиле" id="31">
+					<DataPath>Объект.ПолучениеИнформацииОПрофиле</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолучениеИнформацииОПрофилеКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ПолучениеИнформацииОПрофилеРасширеннаяПодсказка" id="33"/>
+				</InputField>
+				<InputField name="ПолучениеДанныхПрофиля" id="34">
+					<DataPath>Объект.ПолучениеДанныхПрофиля</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолучениеДанныхПрофиляКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ПолучениеДанныхПрофиляРасширеннаяПодсказка" id="36"/>
+				</InputField>
+				<InputField name="ОбновлениеДанныхПрофиля" id="37">
+					<DataPath>Объект.ОбновлениеДанныхПрофиля</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОбновлениеДанныхПрофиляКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="ОбновлениеДанныхПрофиляРасширеннаяПодсказка" id="39"/>
+				</InputField>
+				<InputField name="ПолучениеДанныхОрганизации" id="40">
+					<DataPath>Объект.ПолучениеДанныхОрганизации</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолучениеДанныхОрганизацииКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="ПолучениеДанныхОрганизацииРасширеннаяПодсказка" id="42"/>
+				</InputField>
+				<InputField name="ПолучениеТаймштампа" id="43">
+					<DataPath>Объект.ПолучениеТаймштампа</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолучениеТаймштампаКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ПолучениеТаймштампаРасширеннаяПодсказка" id="45"/>
+				</InputField>
+				<InputField name="ПолучениеКодаЕдиницыИзмерения" id="46">
+					<DataPath>Объект.ПолучениеКодаЕдиницыИзмерения</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолучениеКодаЕдиницыИзмеренияКонтекстноеМеню" id="47"/>
+					<ExtendedTooltip name="ПолучениеКодаЕдиницыИзмеренияРасширеннаяПодсказка" id="48"/>
+				</InputField>
+				<InputField name="ПолучениеСпискаКодовПоКаталогуТоваров" id="94">
+					<DataPath>Объект.ПолучениеСпискаКодовПоКаталогуТоваров</DataPath>
+					<ContextMenu name="ПолучениеСпискаКодовПоКаталогуТоваровКонтекстноеМеню" id="95"/>
+					<ExtendedTooltip name="ПолучениеСпискаКодовПоКаталогуТоваровРасширеннаяПодсказка" id="96"/>
+				</InputField>
+				<InputField name="ПолучениеПечатнойФормыДокумента" id="49">
+					<DataPath>Объект.ПолучениеПечатнойФормыДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолучениеПечатнойФормыДокументаКонтекстноеМеню" id="50"/>
+					<ExtendedTooltip name="ПолучениеПечатнойФормыДокументаРасширеннаяПодсказка" id="51"/>
+				</InputField>
+				<InputField name="ПолучениеИдНовогоДокумента" id="52">
+					<DataPath>Объект.ПолучениеИдНовогоДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолучениеИдНовогоДокументаКонтекстноеМеню" id="53"/>
+					<ExtendedTooltip name="ПолучениеИдНовогоДокументаРасширеннаяПодсказка" id="54"/>
+				</InputField>
+				<InputField name="ПолучениеДанныхДокумента" id="55">
+					<DataPath>Объект.ПолучениеДанныхДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолучениеДанныхДокументаКонтекстноеМеню" id="56"/>
+					<ExtendedTooltip name="ПолучениеДанныхДокументаРасширеннаяПодсказка" id="57"/>
+				</InputField>
+				<InputField name="ПолучениеСтрокиДляПодписи" id="58">
+					<DataPath>Объект.ПолучениеСтрокиДляПодписи</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолучениеСтрокиДляПодписиКонтекстноеМеню" id="59"/>
+					<ExtendedTooltip name="ПолучениеСтрокиДляПодписиРасширеннаяПодсказка" id="60"/>
+				</InputField>
+				<InputField name="ПолучениеОбновленийПоДокументам" id="61">
+					<DataPath>Объект.ПолучениеОбновленийПоДокументам</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПолучениеОбновленийПоДокументамКонтекстноеМеню" id="62"/>
+					<ExtendedTooltip name="ПолучениеОбновленийПоДокументамРасширеннаяПодсказка" id="63"/>
+				</InputField>
+				<InputField name="СозданиеДокументаPdf" id="64">
+					<DataPath>Объект.СозданиеДокументаPdf</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СозданиеДокументаPdfКонтекстноеМеню" id="65"/>
+					<ExtendedTooltip name="СозданиеДокументаPdfРасширеннаяПодсказка" id="66"/>
+				</InputField>
+				<InputField name="СозданиеДокумента" id="67">
+					<DataPath>Объект.СозданиеДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="СозданиеДокументаКонтекстноеМеню" id="68"/>
+					<ExtendedTooltip name="СозданиеДокументаРасширеннаяПодсказка" id="69"/>
+				</InputField>
+				<InputField name="ОтправкаДокумента" id="70">
+					<DataPath>Объект.ОтправкаДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтправкаДокументаКонтекстноеМеню" id="71"/>
+					<ExtendedTooltip name="ОтправкаДокументаРасширеннаяПодсказка" id="72"/>
+				</InputField>
+				<InputField name="ПодписаниеДокумента" id="73">
+					<DataPath>Объект.ПодписаниеДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПодписаниеДокументаКонтекстноеМеню" id="74"/>
+					<ExtendedTooltip name="ПодписаниеДокументаРасширеннаяПодсказка" id="75"/>
+				</InputField>
+				<InputField name="ПринятиеДокумента" id="76">
+					<DataPath>Объект.ПринятиеДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ПринятиеДокументаКонтекстноеМеню" id="77"/>
+					<ExtendedTooltip name="ПринятиеДокументаРасширеннаяПодсказка" id="78"/>
+				</InputField>
+				<InputField name="ОтказДокумента" id="79">
+					<DataPath>Объект.ОтказДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтказДокументаКонтекстноеМеню" id="80"/>
+					<ExtendedTooltip name="ОтказДокументаРасширеннаяПодсказка" id="81"/>
+				</InputField>
+				<InputField name="ОтменаДокумента" id="82">
+					<DataPath>Объект.ОтменаДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтменаДокументаКонтекстноеМеню" id="83"/>
+					<ExtendedTooltip name="ОтменаДокументаРасширеннаяПодсказка" id="84"/>
+				</InputField>
+				<InputField name="УдалениеДокумента" id="85">
+					<DataPath>Объект.УдалениеДокумента</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="УдалениеДокументаКонтекстноеМеню" id="86"/>
+					<ExtendedTooltip name="УдалениеДокументаРасширеннаяПодсказка" id="87"/>
+				</InputField>
+				<InputField name="ПоискПоКлассификаторуНоменклатур" id="97">
+					<DataPath>Объект.ПоискПоКлассификаторуНоменклатур</DataPath>
+					<ContextMenu name="ПоискПоКлассификаторуНоменклатурКонтекстноеМеню" id="98"/>
+					<ExtendedTooltip name="ПоискПоКлассификаторуНоменклатурРасширеннаяПодсказка" id="99"/>
+				</InputField>
+				<InputField name="УдалитьИзИзбранногоВКлассификатореНоменклатур" id="100">
+					<DataPath>Объект.УдалитьИзИзбранногоВКлассификатореНоменклатур</DataPath>
+					<ContextMenu name="УдалитьИзИзбранногоВКлассификатореНоменклатурКонтекстноеМеню" id="101"/>
+					<ExtendedTooltip name="УдалитьИзИзбранногоВКлассификатореНоменклатурРасширеннаяПодсказка" id="102"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ТипАвторизации" id="7">
+			<DataPath>Объект.ТипАвторизации</DataPath>
+			<Visible>false</Visible>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ТипАвторизацииКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ТипАвторизацииРасширеннаяПодсказка" id="9"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.uzbled_ОператорыЭДО</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

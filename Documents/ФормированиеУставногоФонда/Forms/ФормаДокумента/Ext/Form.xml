@@ -1,0 +1,226 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаНомер" id="47">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНомерРасширеннаяПодсказка" id="48"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>от</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<InputField name="Организация" id="7">
+					<DataPath>Объект.Организация</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="ГруппаСтраницы" id="51">
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыРасширеннаяПодсказка" id="52"/>
+			<ChildItems>
+				<Page name="ГруппаУчредители" id="53">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учредители</v8:content>
+						</v8:item>
+					</Title>
+					<TitleDataPath>Объект.Учредители.RowsCount</TitleDataPath>
+					<ExtendedTooltip name="ГруппаУчредителиРасширеннаяПодсказка" id="54"/>
+					<ChildItems>
+						<Table name="Учредители" id="22">
+							<Representation>List</Representation>
+							<AutoInsertNewRow>true</AutoInsertNewRow>
+							<EnableStartDrag>true</EnableStartDrag>
+							<EnableDrag>true</EnableDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>Объект.Учредители</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Учредители</v8:content>
+								</v8:item>
+							</ToolTip>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="УчредителиКонтекстноеМеню" id="23"/>
+							<AutoCommandBar name="УчредителиКоманднаяПанель" id="24"/>
+							<ExtendedTooltip name="УчредителиРасширеннаяПодсказка" id="25"/>
+							<SearchStringAddition name="УчредителиСтрокаПоиска" id="26">
+								<AdditionSource>
+									<Item>Учредители</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="УчредителиСтрокаПоискаКонтекстноеМеню" id="27"/>
+								<ExtendedTooltip name="УчредителиСтрокаПоискаРасширеннаяПодсказка" id="28"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="УчредителиСостояниеПросмотра" id="29">
+								<AdditionSource>
+									<Item>Учредители</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="УчредителиСостояниеПросмотраКонтекстноеМеню" id="30"/>
+								<ExtendedTooltip name="УчредителиСостояниеПросмотраРасширеннаяПодсказка" id="31"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="УчредителиУправлениеПоиском" id="32">
+								<AdditionSource>
+									<Item>Учредители</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="УчредителиУправлениеПоискомКонтекстноеМеню" id="33"/>
+								<ExtendedTooltip name="УчредителиУправлениеПоискомРасширеннаяПодсказка" id="34"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="УчредителиНомерСтроки" id="35">
+									<DataPath>Объект.Учредители.LineNumber</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УчредителиНомерСтрокиКонтекстноеМеню" id="36"/>
+									<ExtendedTooltip name="УчредителиНомерСтрокиРасширеннаяПодсказка" id="37"/>
+								</LabelField>
+								<InputField name="УчредителиКонтрагент" id="38">
+									<DataPath>Объект.Учредители.Контрагент</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УчредителиКонтрагентКонтекстноеМеню" id="39"/>
+									<ExtendedTooltip name="УчредителиКонтрагентРасширеннаяПодсказка" id="40"/>
+								</InputField>
+								<InputField name="УчредителиДоговорКонтрагента" id="57">
+									<DataPath>Объект.Учредители.ДоговорКонтрагента</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УчредителиДоговорКонтрагентаКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="УчредителиДоговорКонтрагентаРасширеннаяПодсказка" id="59"/>
+									<Events>
+										<Event name="OnChange">УчредителиДоговорКонтрагентаПриИзменении</Event>
+									</Events>
+								</InputField>
+								<LabelField name="УчредителиДоговорКонтрагентаВалютаВзаиморасчетов" id="66">
+									<DataPath>Объект.Учредители.ДоговорКонтрагента.ВалютаВзаиморасчетов</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Валюта</v8:content>
+										</v8:item>
+									</Title>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УчредителиДоговорКонтрагентаВалютаВзаиморасчетовКонтекстноеМеню" id="67"/>
+									<ExtendedTooltip name="УчредителиДоговорКонтрагентаВалютаВзаиморасчетовРасширеннаяПодсказка" id="68"/>
+								</LabelField>
+								<InputField name="УчредителиКурсВзаиморасчетов" id="60">
+									<DataPath>Объект.Учредители.КурсВзаиморасчетов</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УчредителиКурсВзаиморасчетовКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="УчредителиКурсВзаиморасчетовРасширеннаяПодсказка" id="62"/>
+								</InputField>
+								<InputField name="УчредителиКратностьВзаиморасчетов" id="63">
+									<DataPath>Объект.Учредители.КратностьВзаиморасчетов</DataPath>
+									<UserVisible>
+										<xr:Common>false</xr:Common>
+									</UserVisible>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УчредителиКратностьВзаиморасчетовКонтекстноеМеню" id="64"/>
+									<ExtendedTooltip name="УчредителиКратностьВзаиморасчетовРасширеннаяПодсказка" id="65"/>
+								</InputField>
+								<InputField name="УчредителиСумма" id="44">
+									<DataPath>Объект.Учредители.Сумма</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="УчредителиСуммаКонтекстноеМеню" id="45"/>
+									<ExtendedTooltip name="УчредителиСуммаРасширеннаяПодсказка" id="46"/>
+								</InputField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСчетаУчета" id="55">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Счета учета</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаСчетаУчетаРасширеннаяПодсказка" id="56"/>
+					<ChildItems>
+						<InputField name="СчетЗадолженности" id="13">
+							<DataPath>Объект.СчетЗадолженности</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Счет учета задолженности учредителей в уставный капитал (46.10)</v8:content>
+								</v8:item>
+							</ToolTip>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СчетЗадолженностиКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="СчетЗадолженностиРасширеннаяПодсказка" id="15"/>
+						</InputField>
+						<InputField name="СчетУставногоКапитала" id="10">
+							<DataPath>Объект.СчетУставногоКапитала</DataPath>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Счет учета Уставного капитала (83)</v8:content>
+								</v8:item>
+							</ToolTip>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СчетУставногоКапиталаКонтекстноеМеню" id="11"/>
+							<ExtendedTooltip name="СчетУставногоКапиталаРасширеннаяПодсказка" id="12"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="ГруппаПодвал" id="49">
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаПодвалРасширеннаяПодсказка" id="50"/>
+			<ChildItems>
+				<InputField name="Комментарий" id="19">
+					<DataPath>Объект.Комментарий</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="21"/>
+				</InputField>
+				<InputField name="Ответственный" id="16">
+					<DataPath>Объект.Ответственный</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ОтветственныйКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="18"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ФормированиеУставногоФонда</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+			<Columns>
+				<AdditionalColumns table="Объект.Учредители"/>
+			</Columns>
+		</Attribute>
+	</Attributes>
+</Form>

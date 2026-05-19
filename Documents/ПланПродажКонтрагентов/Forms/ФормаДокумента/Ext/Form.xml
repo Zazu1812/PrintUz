@@ -1,0 +1,209 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="МенеджерыЗаполнитьТЧ" id="15">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ЗаполнитьТЧ</CommandName>
+				<ExtendedTooltip name="МенеджерыЗаполнитьТЧРасширеннаяПодсказка" id="84"/>
+			</Button>
+			<Button name="ФормаПечать" id="109">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Печать</CommandName>
+				<ExtendedTooltip name="ФормаПечатьРасширеннаяПодсказка" id="110"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="ГруппаНомерДата" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа номер дата</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНомерДатаРасширеннаяПодсказка" id="85"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="86"/>
+				</InputField>
+				<InputField name="Дата" id="3">
+					<DataPath>Объект.Date</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>от</v8:content>
+						</v8:item>
+					</Title>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="87"/>
+				</InputField>
+				<InputField name="Коэффициент" id="106">
+					<DataPath>Объект.Коэффициент</DataPath>
+					<ContextMenu name="КоэффициентКонтекстноеМеню" id="107"/>
+					<ExtendedTooltip name="КоэффициентРасширеннаяПодсказка" id="108"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Контрагенты" id="5">
+			<Representation>List</Representation>
+			<Footer>true</Footer>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.Контрагенты</DataPath>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="КонтрагентыКонтекстноеМеню" id="6">
+				<ChildItems>
+					<Button name="КонтрагентыКонтекстноеМенюНайти" id="117">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Контрагенты.StandardCommand.Find</CommandName>
+						<ExtendedTooltip name="КонтрагентыКонтекстноеМенюНайтиРасширеннаяПодсказка" id="118"/>
+					</Button>
+					<Button name="КонтрагентыКонтекстноеМенюОтменитьПоиск" id="115">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Контрагенты.StandardCommand.CancelSearch</CommandName>
+						<ExtendedTooltip name="КонтрагентыКонтекстноеМенюОтменитьПоискРасширеннаяПодсказка" id="116"/>
+					</Button>
+					<Button name="КонтрагентыКонтекстноеМенюСортироватьСписокПоВозрастанию" id="111">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Контрагенты.StandardCommand.SortListAsc</CommandName>
+						<ExtendedTooltip name="КонтрагентыКонтекстноеМенюСортироватьСписокПоВозрастаниюРасширеннаяПодсказка" id="112"/>
+					</Button>
+					<Button name="КонтрагентыКонтекстноеМенюСортироватьСписокПоУбыванию" id="113">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Контрагенты.StandardCommand.SortListDesc</CommandName>
+						<ExtendedTooltip name="КонтрагентыКонтекстноеМенюСортироватьСписокПоУбываниюРасширеннаяПодсказка" id="114"/>
+					</Button>
+				</ChildItems>
+			</ContextMenu>
+			<AutoCommandBar name="КонтрагентыКоманднаяПанель" id="7">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="КонтрагентыРасширеннаяПодсказка" id="89"/>
+			<SearchStringAddition name="КонтрагентыСтрокаПоиска" id="90">
+				<AdditionSource>
+					<Item>Контрагенты</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КонтрагентыСтрокаПоискаКонтекстноеМеню" id="91"/>
+				<ExtendedTooltip name="КонтрагентыСтрокаПоискаРасширеннаяПодсказка" id="92"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="КонтрагентыСостояниеПросмотра" id="93">
+				<AdditionSource>
+					<Item>Контрагенты</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="КонтрагентыСостояниеПросмотраКонтекстноеМеню" id="94"/>
+				<ExtendedTooltip name="КонтрагентыСостояниеПросмотраРасширеннаяПодсказка" id="95"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="КонтрагентыУправлениеПоиском" id="96">
+				<AdditionSource>
+					<Item>Контрагенты</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="КонтрагентыУправлениеПоискомКонтекстноеМеню" id="97"/>
+				<ExtendedTooltip name="КонтрагентыУправлениеПоискомРасширеннаяПодсказка" id="98"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="МенеджерыНомерСтроки" id="72">
+					<DataPath>Объект.Контрагенты.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МенеджерыНомерСтрокиКонтекстноеМеню" id="73"/>
+					<ExtendedTooltip name="МенеджерыНомерСтрокиРасширеннаяПодсказка" id="99"/>
+				</LabelField>
+				<InputField name="МенеджерыКонтрагент" id="68">
+					<DataPath>Объект.Контрагенты.Контрагент</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="МенеджерыКонтрагентКонтекстноеМеню" id="69"/>
+					<ExtendedTooltip name="МенеджерыКонтрагентРасширеннаяПодсказка" id="100"/>
+				</InputField>
+				<InputField name="МенеджерыСумма" id="70">
+					<DataPath>Объект.Контрагенты.Сумма</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<FooterDataPath>Объект.Контрагенты.TotalСумма</FooterDataPath>
+					<FooterFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<ContextMenu name="МенеджерыСуммаКонтекстноеМеню" id="71"/>
+					<ExtendedTooltip name="МенеджерыСуммаРасширеннаяПодсказка" id="105"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<InputField name="Ответственный" id="119">
+			<DataPath>Объект.Ответственный</DataPath>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="120"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="121"/>
+		</InputField>
+		<InputField name="Комментарий" id="122">
+			<DataPath>Объект.Комментарий</DataPath>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="123"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="124"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ПланПродажКонтрагентов</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьТЧ" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Рассчитать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить ТЧ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ЗаполнитьТЧ</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Печать" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Печать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПечатьОтчета</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

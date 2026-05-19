@@ -1,0 +1,88 @@
+﻿<package xmlns="http://v8.1c.ru/8.1/xdto" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" targetNamespace="kansler">
+	<import namespace="http://v8.1c.ru/8.1/data/core"/>
+	<import namespace="http://v8.1c.ru/8.1/data/enterprise/current-config"/>
+	<objectType name="DocumentObject.ЦеныНоменклатуры">
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/core" name="Ref" type="d3p1:UUID"/>
+		<property name="DeletionMark" type="xs:boolean"/>
+		<property name="Date" type="xs:dateTime"/>
+		<property name="Number" type="xs:string"/>
+		<property name="Posted" type="xs:boolean"/>
+		<property xmlns:d3p1="kansler" name="Цены" type="d3p1:Цены" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Цены">
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="ТипЦен" type="d3p1:CatalogRef.ТипыЦенНоменклатуры"/>
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Номенклатура" type="d3p1:CatalogRef.Номенклатура"/>
+		<property name="Цена" type="xs:decimal"/>
+	</objectType>
+	<objectType name="DocumentObject.ОстаткиНоменклатуры">
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/core" name="Ref" type="d3p1:UUID"/>
+		<property name="DeletionMark" type="xs:boolean"/>
+		<property name="Date" type="xs:dateTime"/>
+		<property name="Number" type="xs:string"/>
+		<property name="Posted" type="xs:boolean"/>
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Склад" type="d3p1:CatalogRef.Склады"/>
+		<property xmlns:d3p1="kansler" name="Товары" type="d3p1:Товары" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="Товары">
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Номенклатура" type="d3p1:CatalogRef.Номенклатура"/>
+		<property name="Количество" type="xs:decimal"/>
+	</objectType>
+	<objectType name="DocumentObject.ПродажиПлан">
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/core" name="Ref" type="d3p1:UUID"/>
+		<property name="DeletionMark" type="xs:boolean"/>
+		<property name="Date" type="xs:dateTime"/>
+		<property name="Number" type="xs:string"/>
+		<property name="Posted" type="xs:boolean"/>
+		<property xmlns:d3p1="kansler" name="ПродажиПлан" type="d3p1:ПродажиПлан" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="ПродажиПлан">
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Контрагент" type="d3p1:CatalogRef.Контрагенты"/>
+		<property name="Продажи" type="xs:decimal"/>
+		<property name="План" type="xs:decimal"/>
+	</objectType>
+	<objectType name="DocumentObject.ПоступлениеТоваровУслуг">
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Ref" type="d3p1:DocumentRef.ПоступлениеТоваровУслуг"/>
+		<property name="DeletionMark" type="xs:boolean"/>
+		<property name="Date" type="xs:dateTime"/>
+		<property name="Number" type="xs:string"/>
+		<property name="Posted" type="xs:boolean"/>
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Контрагент" type="d3p1:CatalogRef.Контрагенты"/>
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="ДоговорКонтрагента" type="d3p1:CatalogRef.ДоговорыКонтрагентов"/>
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="ВалютаДокумента" type="d3p1:CatalogRef.Валюты"/>
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Подразделение" type="d3p1:CatalogRef.Подразделения"/>
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="СкладОрдер" type="d3p1:CatalogRef.Склады"/>
+		<property name="СуммаДокумента" type="xs:decimal"/>
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Ответственный" type="d3p1:CatalogRef.Пользователи"/>
+		<property name="Комментарий" type="xs:string"/>
+		<property xmlns:d3p1="kansler" name="Товары" type="d3p1:DocumentTabularSectionRow.ПоступлениеТоваровУслуг.Товары"/>
+	</objectType>
+	<objectType name="DocumentTabularSectionRow.ПоступлениеТоваровУслуг.Товары.Row">
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Номенклатура" type="d3p1:CatalogRef.Номенклатура"/>
+		<property name="Количество" type="xs:decimal"/>
+		<property name="Цена" type="xs:decimal"/>
+		<property name="Сумма" type="xs:decimal"/>
+	</objectType>
+	<objectType name="DocumentTabularSectionRow.ПоступлениеТоваровУслуг.Товары">
+		<property xmlns:d3p1="kansler" name="Row" type="d3p1:DocumentTabularSectionRow.ПоступлениеТоваровУслуг.Товары.Row" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="DocumentObject.ПеремещениеТоваров">
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Ref" type="d3p1:DocumentRef.ПоступлениеТоваровУслуг"/>
+		<property name="DeletionMark" type="xs:boolean"/>
+		<property name="Date" type="xs:dateTime"/>
+		<property name="Number" type="xs:string"/>
+		<property name="Posted" type="xs:boolean"/>
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Подразделение" type="d3p1:CatalogRef.Подразделения"/>
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="СкладОтправитель" type="d3p1:CatalogRef.Склады"/>
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="СкладПолучатель" type="d3p1:CatalogRef.Склады"/>
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Ответственный" type="d3p1:CatalogRef.Пользователи"/>
+		<property name="Комментарий" type="xs:string"/>
+		<property xmlns:d3p1="kansler" name="Товары" type="d3p1:DocumentTabularSectionRow.ПеремещениеТоваров.Товары"/>
+	</objectType>
+	<objectType name="DocumentTabularSectionRow.ПеремещениеТоваров.Товары">
+		<property xmlns:d3p1="kansler" name="Row" type="d3p1:DocumentTabularSectionRow.ПеремещениеТоваров.Товары.Row" lowerBound="0" upperBound="-1"/>
+	</objectType>
+	<objectType name="DocumentTabularSectionRow.ПеремещениеТоваров.Товары.Row">
+		<property xmlns:d3p1="http://v8.1c.ru/8.1/data/enterprise/current-config" name="Номенклатура" type="d3p1:CatalogRef.Номенклатура"/>
+		<property name="Количество" type="xs:decimal"/>
+	</objectType>
+</package>

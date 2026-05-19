@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="" id="-1"/>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="Родитель" id="7">
+			<DataPath>Объект.Parent</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="РодительКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="РодительРасширеннаяПодсказка" id="9"/>
+		</InputField>
+		<InputField name="ВидРаспределения" id="10">
+			<DataPath>Объект.ВидРаспределения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ВидРаспределенияКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ВидРаспределенияРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="ИзмерениеБюджетирования" id="13">
+			<DataPath>Объект.ИзмерениеБюджетирования</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ИзмерениеБюджетированияКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ИзмерениеБюджетированияРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="ИсточникДанных" id="16">
+			<DataPath>Объект.ИсточникДанных</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ИсточникДанныхКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ИсточникДанныхРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="ПоказательИсточника" id="19">
+			<DataPath>Объект.ПоказательИсточника</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПоказательИсточникаКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="ПоказательИсточникаРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<CheckBoxField name="ПоВсемЭлементам" id="22">
+			<DataPath>Объект.ПоВсемЭлементам</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ПоВсемЭлементамКонтекстноеМеню" id="23"/>
+			<ExtendedTooltip name="ПоВсемЭлементамРасширеннаяПодсказка" id="24"/>
+		</CheckBoxField>
+		<Table name="ЭлементыДляРаспределения" id="25">
+			<Representation>List</Representation>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Объект.ЭлементыДляРаспределения</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ЭлементыДляРаспределенияКонтекстноеМеню" id="26"/>
+			<AutoCommandBar name="ЭлементыДляРаспределенияКоманднаяПанель" id="27"/>
+			<ExtendedTooltip name="ЭлементыДляРаспределенияРасширеннаяПодсказка" id="28"/>
+			<SearchStringAddition name="ЭлементыДляРаспределенияСтрокаПоиска" id="29">
+				<AdditionSource>
+					<Item>ЭлементыДляРаспределения</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЭлементыДляРаспределенияСтрокаПоискаКонтекстноеМеню" id="30"/>
+				<ExtendedTooltip name="ЭлементыДляРаспределенияСтрокаПоискаРасширеннаяПодсказка" id="31"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ЭлементыДляРаспределенияСостояниеПросмотра" id="32">
+				<AdditionSource>
+					<Item>ЭлементыДляРаспределения</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ЭлементыДляРаспределенияСостояниеПросмотраКонтекстноеМеню" id="33"/>
+				<ExtendedTooltip name="ЭлементыДляРаспределенияСостояниеПросмотраРасширеннаяПодсказка" id="34"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ЭлементыДляРаспределенияУправлениеПоиском" id="35">
+				<AdditionSource>
+					<Item>ЭлементыДляРаспределения</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ЭлементыДляРаспределенияУправлениеПоискомКонтекстноеМеню" id="36"/>
+				<ExtendedTooltip name="ЭлементыДляРаспределенияУправлениеПоискомРасширеннаяПодсказка" id="37"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ЭлементыДляРаспределенияНомерСтроки" id="38">
+					<DataPath>Объект.ЭлементыДляРаспределения.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЭлементыДляРаспределенияНомерСтрокиКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ЭлементыДляРаспределенияНомерСтрокиРасширеннаяПодсказка" id="40"/>
+				</LabelField>
+				<InputField name="ЭлементыДляРаспределенияЭлементУправленческойАналитики" id="41">
+					<DataPath>Объект.ЭлементыДляРаспределения.ЭлементУправленческойАналитики</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЭлементыДляРаспределенияЭлементУправленческойАналитикиКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ЭлементыДляРаспределенияЭлементУправленческойАналитикиРасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="ЭлементыДляРаспределенияПроцентДляРаспределения" id="44">
+					<DataPath>Объект.ЭлементыДляРаспределения.ПроцентДляРаспределения</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ЭлементыДляРаспределенияПроцентДляРаспределенияКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ЭлементыДляРаспределенияПроцентДляРаспределенияРасширеннаяПодсказка" id="46"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ПрофилиИзмененияПлановПоИзмерениям</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>

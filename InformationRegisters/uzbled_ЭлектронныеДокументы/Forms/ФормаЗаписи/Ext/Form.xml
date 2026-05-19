@@ -1,0 +1,267 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаОткрытьЭД" id="44">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.ОткрытьЭД</CommandName>
+				<ExtendedTooltip name="ФормаОткрытьЭДРасширеннаяПодсказка" id="45"/>
+			</Button>
+			<Button name="ФормаПодписатьЭД" id="46">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ПодписатьЭД</CommandName>
+				<ExtendedTooltip name="ФормаПодписатьЭДРасширеннаяПодсказка" id="47"/>
+			</Button>
+			<Button name="ФормаОтказОтПодписиЭД" id="48">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОтказОтПодписиЭД</CommandName>
+				<ExtendedTooltip name="ФормаОтказОтПодписиЭДРасширеннаяПодсказка" id="49"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаВидЭДОператор" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа вид ЭДОператор</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа вид ЭДОператор</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаВидЭДОператорРасширеннаяПодсказка" id="43"/>
+			<ChildItems>
+				<LabelField name="ОператорЭДО" id="10">
+					<DataPath>Запись.ОператорЭДО</DataPath>
+					<TitleTextColor>style:FieldSelectionBackColor</TitleTextColor>
+					<TitleFont ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<TextColor>style:FieldSelectionBackColor</TextColor>
+					<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<ContextMenu name="ОператорЭДОКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ОператорЭДОРасширеннаяПодсказка" id="12"/>
+				</LabelField>
+				<LabelField name="ВидЭД" id="16">
+					<DataPath>Запись.ВидЭД</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;Вид ЭД&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>None</TitleLocation>
+					<TextColor>style:ToolTipTextColor</TextColor>
+					<Font ref="style:NormalTextFont" height="16" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+					<ContextMenu name="ВидЭДКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ВидЭДРасширеннаяПодсказка" id="18"/>
+				</LabelField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаИд" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа ид</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа ид</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаИдРасширеннаяПодсказка" id="41"/>
+			<ChildItems>
+				<InputField name="ИдДокументаУОператораЭДО" id="7">
+					<DataPath>Запись.ИдДокументаУОператораЭДО</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ИД у оператора</v8:content>
+						</v8:item>
+					</Title>
+					<TitleTextColor>style:FieldSelectionBackColor</TitleTextColor>
+					<TextColor>style:FieldSelectionBackColor</TextColor>
+					<BorderColor>#FFFFFF</BorderColor>
+					<ContextMenu name="ИдДокументаУОператораЭДОКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ИдДокументаУОператораЭДОРасширеннаяПодсказка" id="9"/>
+				</InputField>
+				<InputField name="ИдДокументаУОператораРоуминга" id="4">
+					<DataPath>Запись.ИдДокументаУОператораРоуминга</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ИД у роуминга</v8:content>
+						</v8:item>
+					</Title>
+					<TitleTextColor>style:FieldSelectionBackColor</TitleTextColor>
+					<TextColor>style:FieldSelectionBackColor</TextColor>
+					<BorderColor>#FFFFFF</BorderColor>
+					<ContextMenu name="ИдДокументаУОператораРоумингаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ИдДокументаУОператораРоумингаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<LabelField name="Организация" id="1">
+			<DataPath>Запись.Организация</DataPath>
+			<ContextMenu name="ОрганизацияКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="3"/>
+		</LabelField>
+		<LabelField name="НаправлениеЭД" id="13">
+			<DataPath>Запись.НаправлениеЭД</DataPath>
+			<ContextMenu name="НаправлениеЭДКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="НаправлениеЭДРасширеннаяПодсказка" id="15"/>
+		</LabelField>
+		<UsualGroup name="ГруппаДокументУчета" id="50">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа документ учета</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа документ учета</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>StrongSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаДокументУчетаРасширеннаяПодсказка" id="51"/>
+			<ChildItems>
+				<LabelField name="ДокументУчета" id="52">
+					<DataPath>Запись.ДокументУчета</DataPath>
+					<Hiperlink>true</Hiperlink>
+					<ContextMenu name="ДокументУчетаКонтекстноеМеню" id="53"/>
+					<ExtendedTooltip name="ДокументУчетаРасширеннаяПодсказка" id="54"/>
+				</LabelField>
+				<LabelDecoration name="СвязатьСДокументомУчета" id="55">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Связать с документом учета</v8:content>
+						</v8:item>
+					</Title>
+					<Hyperlink>true</Hyperlink>
+					<ContextMenu name="СвязатьСДокументомУчетаКонтекстноеМеню" id="56"/>
+					<ExtendedTooltip name="СвязатьСДокументомУчетаРасширеннаяПодсказка" id="57"/>
+					<Events>
+						<Event name="Click">СвязатьСДокументомУчетаНажатие</Event>
+					</Events>
+				</LabelDecoration>
+				<LabelDecoration name="СоздатьДокументУчета" id="58">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Создать документ учета</v8:content>
+						</v8:item>
+					</Title>
+					<Hyperlink>true</Hyperlink>
+					<ContextMenu name="СоздатьДокументУчетаКонтекстноеМеню" id="59"/>
+					<ExtendedTooltip name="СоздатьДокументУчетаРасширеннаяПодсказка" id="60"/>
+					<Events>
+						<Event name="Click">СоздатьДокументУчетаНажатие</Event>
+					</Events>
+				</LabelDecoration>
+				<Button name="НастройкиСозданияДокументовУчета" id="61">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.НастройкиСозданияДокументовУчета</CommandName>
+					<ExtendedTooltip name="НастройкиСозданияДокументовУчетаРасширеннаяПодсказка" id="62"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Запись" id="1">
+			<Type>
+				<v8:Type>cfg:InformationRegisterRecordManager.uzbled_ЭлектронныеДокументы</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОткрытьЭД" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть ЭД</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьЭД</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПодписатьЭД" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подписать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подписать ЭД</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодписатьЭД</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОтказОтПодписиЭД" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отказать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отказ от подписи ЭД</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтказОтПодписиЭД</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="НастройкиСозданияДокументовУчета" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки создания документов учета</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Настройки создания документов учета</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>НастройкиСозданияДокументовУчета</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

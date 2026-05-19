@@ -1,0 +1,586 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Width>40</Width>
+	<EnterKeyBehavior>DefaultButton</EnterKeyBehavior>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<SaveDataInSettings>UseList</SaveDataInSettings>
+	<HorizontalAlign>Center</HorizontalAlign>
+	<VerticalAlign>Center</VerticalAlign>
+	<ChildItemsWidth>LeftNarrow</ChildItemsWidth>
+	<CommandBarLocation>Top</CommandBarLocation>
+	<VerticalScroll>useWithoutStretch</VerticalScroll>
+	<ScalingMode>Normal</ScalingMode>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="Группа1" id="21">
+			<Width>20</Width>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="22"/>
+			<ChildItems>
+				<Page name="ВходМеню" id="23">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вход меню</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вход меню</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ВходМенюРасширеннаяПодсказка" id="24"/>
+					<ChildItems>
+						<UsualGroup name="Группа12" id="99">
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="Группа12РасширеннаяПодсказка" id="100"/>
+							<ChildItems>
+								<UsualGroup name="Группа11" id="97">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Пользователя</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ExtendedTooltip name="Группа11РасширеннаяПодсказка" id="98"/>
+									<ChildItems>
+										<InputField name="ИмяПользователя" id="1">
+											<DataPath>Объект.ИмяПользователя</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ContextMenu name="ИмяПользователяКонтекстноеМеню" id="2"/>
+											<ExtendedTooltip name="ИмяПользователяРасширеннаяПодсказка" id="3"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа7" id="95">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Пароль</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ExtendedTooltip name="Группа7РасширеннаяПодсказка" id="96"/>
+									<ChildItems>
+										<InputField name="Пароль" id="4">
+											<DataPath>Объект.Пароль</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>   </v8:content>
+												</v8:item>
+											</Title>
+											<TitleLocation>None</TitleLocation>
+											<PasswordMode>true</PasswordMode>
+											<ContextMenu name="ПарольКонтекстноеМеню" id="5"/>
+											<ExtendedTooltip name="ПарольРасширеннаяПодсказка" id="6"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<LabelField name="СтатусВвода" id="54">
+									<DataPath>СтатусВвода</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<HorizontalAlign>Right</HorizontalAlign>
+									<TextColor>#FF0000</TextColor>
+									<ContextMenu name="СтатусВводаКонтекстноеМеню" id="55"/>
+									<ExtendedTooltip name="СтатусВводаРасширеннаяПодсказка" id="56"/>
+								</LabelField>
+							</ChildItems>
+						</UsualGroup>
+						<CommandBar name="Группа2" id="19">
+							<VerticalStretch>false</VerticalStretch>
+							<GroupVerticalAlign>Top</GroupVerticalAlign>
+							<HorizontalLocation>Right</HorizontalLocation>
+							<CommandSource>FormCommandPanelGlobalCommands</CommandSource>
+							<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="20"/>
+							<ChildItems>
+								<Button name="Выполнить" id="13">
+									<Type>CommandBarButton</Type>
+									<DefaultButton>true</DefaultButton>
+									<CommandName>Form.Command.Выполнить</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Выполнить</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ВыполнитьРасширеннаяПодсказка" id="14"/>
+								</Button>
+								<Button name="Закрыть" id="15">
+									<Type>CommandBarButton</Type>
+									<Representation>PictureAndText</Representation>
+									<CommandName>Form.StandardCommand.Close</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Закрыть</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="ЗакрытьРасширеннаяПодсказка" id="16"/>
+								</Button>
+							</ChildItems>
+						</CommandBar>
+					</ChildItems>
+				</Page>
+				<Page name="ВыборОрганизацияМеню" id="28">
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выбор Организация</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выбор организация меню</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ВыборОрганизацияМенюРасширеннаяПодсказка" id="29"/>
+					<ChildItems>
+						<UsualGroup name="Группа10" id="90">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Организация в Faktura.uz</v8:content>
+								</v8:item>
+							</Title>
+							<ExtendedTooltip name="Группа10РасширеннаяПодсказка" id="91"/>
+							<ChildItems>
+								<InputField name="СписокОрганизация" id="33">
+									<DataPath>ОрганизацияФактура</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<DropListButton>true</DropListButton>
+									<ChoiceButton>false</ChoiceButton>
+									<ContextMenu name="СписокОрганизацияКонтекстноеМеню" id="34"/>
+									<ExtendedTooltip name="СписокОрганизацияРасширеннаяПодсказка" id="35"/>
+									<Events>
+										<Event name="OnChange">СписокОрганизацияПриИзменении</Event>
+									</Events>
+								</InputField>
+								<UsualGroup name="Группа5" id="52">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Организация в 1С(Текущая система)</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<BackColor>style:ReportGroup2BackColor</BackColor>
+									<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="53"/>
+									<ChildItems>
+										<LabelField name="Организация" id="45">
+											<DataPath>Объект.Организация</DataPath>
+											<ContextMenu name="ОрганизацияКонтекстноеМеню" id="46"/>
+											<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="47"/>
+										</LabelField>
+										<Button name="Создать" id="48">
+											<Type>UsualButton</Type>
+											<Visible>false</Visible>
+											<CommandName>Form.Command.Создать</CommandName>
+											<ExtendedTooltip name="СоздатьРасширеннаяПодсказка" id="49"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<LabelField name="Пустой" id="57">
+									<DataPath>Пустой</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<Height>1</Height>
+									<ContextMenu name="ПустойКонтекстноеМеню" id="58"/>
+									<ExtendedTooltip name="ПустойРасширеннаяПодсказка" id="59"/>
+								</LabelField>
+								<CommandBar name="Группа3" id="43">
+									<HorizontalLocation>Right</HorizontalLocation>
+									<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="44"/>
+									<ChildItems>
+										<Button name="ВходФактура" id="39">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Command.Вход</CommandName>
+											<ExtendedTooltip name="ВходФактураРасширеннаяПодсказка" id="40"/>
+										</Button>
+										<Button name="Закрыть1" id="41">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Command.Закрыть</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Назад</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="Закрыть1РасширеннаяПодсказка" id="42"/>
+										</Button>
+									</ChildItems>
+								</CommandBar>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="Настройка" id="60">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="НастройкаРасширеннаяПодсказка" id="61"/>
+					<ChildItems>
+						<CheckBoxField name="ИспользоватТест" id="83">
+							<DataPath>ИспользоватТест</DataPath>
+							<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+							<CheckBoxType>Auto</CheckBoxType>
+							<BorderColor>style:ToolTipTextColor</BorderColor>
+							<ContextMenu name="ИспользоватТестКонтекстноеМеню" id="84"/>
+							<ExtendedTooltip name="ИспользоватТестРасширеннаяПодсказка" id="85"/>
+						</CheckBoxField>
+						<UsualGroup name="Группа8" id="86">
+							<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+							<Representation>None</Representation>
+							<United>false</United>
+							<ShowTitle>false</ShowTitle>
+							<BackColor>style:ReportGroup2BackColor</BackColor>
+							<ExtendedTooltip name="Группа8РасширеннаяПодсказка" id="87"/>
+							<ChildItems>
+								<CheckBoxField name="ИспользованиеПрокси" id="78">
+									<DataPath>ИспользованиеПрокси</DataPath>
+									<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ИспользованиеПроксиКонтекстноеМеню" id="79"/>
+									<ExtendedTooltip name="ИспользованиеПроксиРасширеннаяПодсказка" id="80"/>
+									<Events>
+										<Event name="OnChange">ИспользованиеПроксиПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<UsualGroup name="Группа4" id="68">
+									<Enabled>false</Enabled>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Прокси</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="69"/>
+									<ChildItems>
+										<InputField name="Прокси" id="62">
+											<DataPath>Прокси</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Сервер</v8:content>
+												</v8:item>
+											</Title>
+											<Width>3</Width>
+											<Mask>@@@.@@@.@@@.@@@</Mask>
+											<ContextMenu name="ПроксиКонтекстноеМеню" id="63"/>
+											<ExtendedTooltip name="ПроксиРасширеннаяПодсказка" id="64"/>
+										</InputField>
+										<InputField name="Порт" id="65">
+											<DataPath>Порт</DataPath>
+											<Width>2</Width>
+											<ContextMenu name="ПортКонтекстноеМеню" id="66"/>
+											<ExtendedTooltip name="ПортРасширеннаяПодсказка" id="67"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="Группа6" id="76">
+									<Enabled>false</Enabled>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Авторизация</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ExtendedTooltip name="Группа6РасширеннаяПодсказка" id="77"/>
+									<ChildItems>
+										<InputField name="Пользователь" id="70">
+											<DataPath>Пользователь</DataPath>
+											<ContextMenu name="ПользовательКонтекстноеМеню" id="71"/>
+											<ExtendedTooltip name="ПользовательРасширеннаяПодсказка" id="72"/>
+										</InputField>
+										<InputField name="Пароль1" id="73">
+											<DataPath>Пароль</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Пароль          </v8:content>
+												</v8:item>
+											</Title>
+											<PasswordMode>true</PasswordMode>
+											<ContextMenu name="Пароль1КонтекстноеМеню" id="74"/>
+											<ExtendedTooltip name="Пароль1РасширеннаяПодсказка" id="75"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.Faktura_uz_ЭДО_Версия_2_2</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Save>
+				<Field>Объект.ИмяПользователя</Field>
+				<Field>Объект.КонецПериода</Field>
+				<Field>Объект.НачалоПериода</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="СписокОрганизация" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список организация</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="ОрганизацияФактура" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Организация фактура</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СтатусВвода" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус ввода</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВходВFaktura" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вход в faktura</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Пустой" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пустой</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Прокси" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прокси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>16</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<Save>
+				<Field>Прокси</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Порт" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Порт</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>3</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<Save>
+				<Field>Порт</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Пользователь" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пользователь</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<Save>
+				<Field>Пользователь</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Пароль" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пароль</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<Save>
+				<Field>Пароль</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ИспользованиеПрокси" id="13">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использование прокси</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>ИспользованиеПрокси</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ИспользоватТест" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тест сервер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<Save>
+				<Field>ИспользоватТест</Field>
+			</Save>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Выполнить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выполнить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыполнитКоманда</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Закрыть" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Закрыть</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Закрыта</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Создать" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Создать</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Вход" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вход</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вход</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Вход</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

@@ -1,0 +1,751 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ГруппаСтраницыФормы" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы формы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы формы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnLeftHorizontal</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыФормыРасширеннаяПодсказка" id="5"/>
+			<ChildItems>
+				<Page name="ГруппаСтраницаНастройкиКриптографии" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Криптография</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница настройки криптографии</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаНастройкиКриптографииРасширеннаяПодсказка" id="7"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаКаталогУстановкиКомпонентыКриптографии" id="8">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Каталог установки компоненты криптографии</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа каталог установки компоненты криптографии</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ToolTipRepresentation>None</ToolTipRepresentation>
+							<Group>Vertical</Group>
+							<ChildrenAlign>None</ChildrenAlign>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="ГруппаКаталогУстановкиКомпонентыКриптографииРасширеннаяПодсказка" id="9"/>
+							<ChildItems>
+								<InputField name="Константыuzbled_КаталогУстановкиКомпонентыКриптографии" id="13">
+									<DataPath>НаборКонстант.uzbled_КаталогУстановкиКомпонентыКриптографии</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<ChoiceButton>true</ChoiceButton>
+									<ContextMenu name="Константыuzbled_КаталогУстановкиКомпонентыКриптографииКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="Константыuzbled_КаталогУстановкиКомпонентыКриптографииРасширеннаяПодсказка" id="15"/>
+									<Events>
+										<Event name="OnChange">Константыuzbled_КаталогУстановкиКомпонентыКриптографииПриИзменении</Event>
+										<Event name="StartChoice">КаталогУстановкиКомпонентыКриптографииНачалоВыбораНачало</Event>
+									</Events>
+								</InputField>
+								<LabelDecoration name="ДекорацияКаталогУстановкиКомпонентыКриптографии" id="60">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<AutoMaxHeight>false</AutoMaxHeight>
+									<TextColor>style:FieldSelectionBackColor</TextColor>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>В целях оптимизации процесса документооборота следует указать постоянный каталог для компоненты криптографии</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияКаталогУстановкиКомпонентыКриптографииКонтекстноеМеню" id="61"/>
+									<ExtendedTooltip name="ДекорацияКаталогУстановкиКомпонентыКриптографииРасширеннаяПодсказка" id="62"/>
+								</LabelDecoration>
+								<UsualGroup name="ГруппаКомандыУстановкиПодключенияКомпоненты" id="20">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа команды установки подключения компоненты</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа команды установки подключения компоненты</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаКомандыУстановкиПодключенияКомпонентыРасширеннаяПодсказка" id="21"/>
+									<ChildItems>
+										<Button name="УстановитьКомпоненту" id="16">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.УстановитьКомпоненту</CommandName>
+											<ExtendedTooltip name="УстановитьКомпонентуРасширеннаяПодсказка" id="17"/>
+										</Button>
+										<Button name="ПодулючитьсяККомпоненте" id="18">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ПодключитьсяККомпоненте</CommandName>
+											<ExtendedTooltip name="ПодулючитьсяККомпонентеРасширеннаяПодсказка" id="19"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаОКомпоненте" id="22">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Что такое компонента криптографии?</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа о компоненте</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Behavior>Collapsible</Behavior>
+									<Collapsed>true</Collapsed>
+									<Representation>NormalSeparation</Representation>
+									<ExtendedTooltip name="ГруппаОКомпонентеРасширеннаяПодсказка" id="23"/>
+									<ChildItems>
+										<LabelDecoration name="ДекорацияНадписьОКомпоненте" id="24">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Компонента криптографии - это приложение позволяющее работать с E-Imzo из 1С.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияНадписьОКомпонентеКонтекстноеМеню" id="25"/>
+											<ExtendedTooltip name="ДекорацияНадписьОКомпонентеРасширеннаяПодсказка" id="26"/>
+										</LabelDecoration>
+										<LabelDecoration name="ДекорацияНадписьТребованияДляРаботыКомпоненты" id="27">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Для работы компоненты криптографии следующие приложения должны быть установлены на ваш компьютер:</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияНадписьТребованияДляРаботыКомпонентыКонтекстноеМеню" id="28"/>
+											<ExtendedTooltip name="ДекорацияНадписьТребованияДляРаботыКомпонентыРасширеннаяПодсказка" id="29"/>
+										</LabelDecoration>
+										<UsualGroup name="ГруппаJDK" id="30">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа JDK</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа JDK</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаJDKРасширеннаяПодсказка" id="31"/>
+											<ChildItems>
+												<LabelDecoration name="ДекорацияНадписьJDK" id="32">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>- JDK 1.8 (Java SE Development Kit) или JRE 1.8 (Java SE Runtime Environment)</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияНадписьJDKКонтекстноеМеню" id="33"/>
+													<ExtendedTooltip name="ДекорацияНадписьJDKРасширеннаяПодсказка" id="34"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаEImzo" id="35">
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа e imzo</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Группа e imzo</v8:content>
+												</v8:item>
+											</ToolTip>
+											<Group>Horizontal</Group>
+											<Representation>None</Representation>
+											<ShowTitle>false</ShowTitle>
+											<ExtendedTooltip name="ГруппаEImzoРасширеннаяПодсказка" id="36"/>
+											<ChildItems>
+												<LabelDecoration name="ДекорацияНадписьEImzo" id="37">
+													<Title formatted="false">
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>- E-Imzo-v3.41</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ДекорацияНадписьEImzoКонтекстноеМеню" id="38"/>
+													<ExtendedTooltip name="ДекорацияНадписьEImzoРасширеннаяПодсказка" id="39"/>
+												</LabelDecoration>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаСтраницаНастройкиКриптографииПрочее" id="124">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Прочее</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа ЭДО</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="ГруппаСтраницаНастройкиКриптографииПрочееРасширеннаяПодсказка" id="125"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаПодключатьсяККомпонентеКриптографииПриЗапуске" id="126">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа это тест</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа это тест</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПодключатьсяККомпонентеКриптографииПриЗапускеРасширеннаяПодсказка" id="127"/>
+									<ChildItems>
+										<CheckBoxField name="НаборКонстантuzbled_ПодключатьсяККомпонентеКриптографииПриЗапуске" id="134">
+											<DataPath>НаборКонстант.uzbled_ПодключатьсяККомпонентеКриптографииПриЗапуске</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Подключаться к компоненте криптографии при запуске</v8:content>
+												</v8:item>
+											</Title>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="НаборКонстантuzbled_ПодключатьсяККомпонентеКриптографииПриЗапускеКонтекстноеМеню" id="135"/>
+											<ExtendedTooltip name="НаборКонстантuzbled_ПодключатьсяККомпонентеКриптографииПриЗапускеРасширеннаяПодсказка" id="136"/>
+											<Events>
+												<Event name="OnChange">НаборКонстантuzbled_ПодключатьсяККомпонентеКриптографииПриЗапускеПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<LabelDecoration name="ДекорацияПодключатьсяККомпонентеКриптографииПриЗапуске" id="131">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<AutoMaxHeight>false</AutoMaxHeight>
+											<TextColor>style:FieldSelectionBackColor</TextColor>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>При включенном флажке происходит автоматическое подключение к компоненте при запуске 1C</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияПодключатьсяККомпонентеКриптографииПриЗапускеКонтекстноеМеню" id="132"/>
+											<ExtendedTooltip name="ДекорацияПодключатьсяККомпонентеКриптографииПриЗапускеРасширеннаяПодсказка" id="133"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаНастройкиЭДО" id="40">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ЭДО</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница настройки ЭДО</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаНастройкиЭДОРасширеннаяПодсказка" id="41"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаИспользоватьКонструкторЭД" id="63">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Конструктор электронных документов</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа использовать конструктор ЭД</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="ГруппаИспользоватьКонструкторЭДРасширеннаяПодсказка" id="64"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаКонструкторЭД" id="71">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа конструктор ЭД</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа конструктор ЭД</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаКонструкторЭДРасширеннаяПодсказка" id="72"/>
+									<ChildItems>
+										<CheckBoxField name="Константыuzbled_ИспользоватьКонструкторЭД" id="45">
+											<DataPath>НаборКонстант.uzbled_ИспользоватьКонструкторЭД</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="Константыuzbled_ИспользоватьКонструкторЭДКонтекстноеМеню" id="46"/>
+											<ExtendedTooltip name="Константыuzbled_ИспользоватьКонструкторЭДРасширеннаяПодсказка" id="47"/>
+											<Events>
+												<Event name="OnChange">Константыuzbled_ИспользоватьКонструкторЭДПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<Button name="ОткрытьКонструкторЭД" id="73">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ОткрытьКонструкторЭД</CommandName>
+											<ExtendedTooltip name="ОткрытьКонструкторЭДРасширеннаяПодсказка" id="74"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<LabelDecoration name="ДекорацияКонструкторЭлектронныхДокументов" id="68">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<AutoMaxHeight>false</AutoMaxHeight>
+									<TextColor>style:FieldSelectionBackColor</TextColor>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Необходимо включать для использования ручной настройки для формирования электронных документов.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияКонструкторЭлектронныхДокументовКонтекстноеМеню" id="69"/>
+									<ExtendedTooltip name="ДекорацияКонструкторЭлектронныхДокументовРасширеннаяПодсказка" id="70"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаЭД" id="99">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Электронный документ</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа использовать конструктор ЭД</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="ГруппаЭДРасширеннаяПодсказка" id="100"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаОткрытьЭДПослеОтправки" id="111">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа открыть ЭДПосле отправки</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа открыть ЭДПосле отправки</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаОткрытьЭДПослеОтправкиРасширеннаяПодсказка" id="112"/>
+									<ChildItems>
+										<CheckBoxField name="Константыuzbled_ОткрытьЭДПослеОтправки" id="103">
+											<DataPath>НаборКонстант.uzbled_ОткрытьЭДПослеОтправки</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="Константыuzbled_ОткрытьЭДПослеОтправкиКонтекстноеМеню" id="104"/>
+											<ExtendedTooltip name="Константыuzbled_ОткрытьЭДПослеОтправкиРасширеннаяПодсказка" id="105"/>
+											<Events>
+												<Event name="OnChange">Константыuzbled_ОткрытьЭДПослеОтправкиПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<LabelDecoration name="ДекорацияОткрытьЭДПослеОтправки" id="108">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<AutoMaxHeight>false</AutoMaxHeight>
+											<TextColor>style:FieldSelectionBackColor</TextColor>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>При включенном флажке после отправки открывается pdf-файл отправленного электронного документа. При множественной отправке все успешно отправленные документы из выбранного списка открываются одним pdf-файлом.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияОткрытьЭДПослеОтправкиКонтекстноеМеню" id="109"/>
+											<ExtendedTooltip name="ДекорацияОткрытьЭДПослеОтправкиРасширеннаяПодсказка" id="110"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаСохранитьФайлЭДПослеОтправкиНаДиск" id="113">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Открыть ЭДПосле отправки</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Открыть ЭДПосле отправки</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаСохранитьФайлЭДПослеОтправкиНаДискРасширеннаяПодсказка" id="114"/>
+									<ChildItems>
+										<CheckBoxField name="Константыuzbled_СохранитьФайлЭДПослеОтправкиНаДиск" id="115">
+											<DataPath>НаборКонстант.uzbled_СохранитьФайлЭДПослеОтправкиНаДиск</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="Константыuzbled_СохранитьФайлЭДПослеОтправкиНаДискКонтекстноеМеню" id="116"/>
+											<ExtendedTooltip name="Константыuzbled_СохранитьФайлЭДПослеОтправкиНаДискРасширеннаяПодсказка" id="117"/>
+											<Events>
+												<Event name="OnChange">Константыuzbled_СохранитьФайлЭДПослеОтправкиНаДискПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<LabelDecoration name="ДекорацияСохранитьФайлЭДПослеОтправкиНаДиск" id="118">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<AutoMaxHeight>false</AutoMaxHeight>
+											<TextColor>style:FieldSelectionBackColor</TextColor>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>При включенном флажке pdf-файл отправленного электронного документа сохраняется в следующий каталог.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияСохранитьФайлЭДПослеОтправкиНаДискКонтекстноеМеню" id="119"/>
+											<ExtendedTooltip name="ДекорацияСохранитьФайлЭДПослеОтправкиНаДискРасширеннаяПодсказка" id="120"/>
+										</LabelDecoration>
+										<InputField name="Константыuzbled_КаталогСохраненияЭД" id="121">
+											<DataPath>НаборКонстант.uzbled_КаталогСохраненияЭД</DataPath>
+											<ChoiceButton>true</ChoiceButton>
+											<ContextMenu name="Константыuzbled_КаталогСохраненияЭДКонтекстноеМеню" id="122"/>
+											<ExtendedTooltip name="Константыuzbled_КаталогСохраненияЭДРасширеннаяПодсказка" id="123"/>
+											<Events>
+												<Event name="OnChange">Константыuzbled_КаталогСохраненияЭДПриИзменении</Event>
+												<Event name="StartChoice">Константыuzbled_КаталогСохраненияЭДНачалоВыбораНачало</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаОсновныеУчетныеЗаписиЭДО" id="75">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Основные учетные записи ЭДО</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа основные учетные записи ЭДО</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="ГруппаОсновныеУчетныеЗаписиЭДОРасширеннаяПодсказка" id="76"/>
+							<ChildItems>
+								<Table name="ТаблицаОсновныхУчетныхЗаписейЭДО" id="77">
+									<Representation>List</Representation>
+									<AutoInsertNewRow>true</AutoInsertNewRow>
+									<VerticalStretch>false</VerticalStretch>
+									<EnableStartDrag>true</EnableStartDrag>
+									<EnableDrag>true</EnableDrag>
+									<FileDragMode>AsFile</FileDragMode>
+									<DataPath>ТаблицаОсновныхУчетныхЗаписейЭДО</DataPath>
+									<RowFilter xsi:nil="true"/>
+									<ContextMenu name="ТаблицаОсновныхУчетныхЗаписейЭДОКонтекстноеМеню" id="78"/>
+									<AutoCommandBar name="ТаблицаОсновныхУчетныхЗаписейЭДОКоманднаяПанель" id="79"/>
+									<ExtendedTooltip name="ТаблицаОсновныхУчетныхЗаписейЭДОРасширеннаяПодсказка" id="80"/>
+									<SearchStringAddition name="ТаблицаОсновныхУчетныхЗаписейЭДОСтрокаПоиска" id="81">
+										<AdditionSource>
+											<Item>ТаблицаОсновныхУчетныхЗаписейЭДО</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ТаблицаОсновныхУчетныхЗаписейЭДОСтрокаПоискаКонтекстноеМеню" id="82"/>
+										<ExtendedTooltip name="ТаблицаОсновныхУчетныхЗаписейЭДОСтрокаПоискаРасширеннаяПодсказка" id="83"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="ТаблицаОсновныхУчетныхЗаписейЭДОСостояниеПросмотра" id="84">
+										<AdditionSource>
+											<Item>ТаблицаОсновныхУчетныхЗаписейЭДО</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="ТаблицаОсновныхУчетныхЗаписейЭДОСостояниеПросмотраКонтекстноеМеню" id="85"/>
+										<ExtendedTooltip name="ТаблицаОсновныхУчетныхЗаписейЭДОСостояниеПросмотраРасширеннаяПодсказка" id="86"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="ТаблицаОсновныхУчетныхЗаписейЭДОУправлениеПоиском" id="87">
+										<AdditionSource>
+											<Item>ТаблицаОсновныхУчетныхЗаписейЭДО</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="ТаблицаОсновныхУчетныхЗаписейЭДОУправлениеПоискомКонтекстноеМеню" id="88"/>
+										<ExtendedTooltip name="ТаблицаОсновныхУчетныхЗаписейЭДОУправлениеПоискомРасширеннаяПодсказка" id="89"/>
+									</SearchControlAddition>
+									<Events>
+										<Event name="BeforeDeleteRow">ТаблицаОсновныхУчетныхЗаписейЭДОПередУдалением</Event>
+										<Event name="OnChange">ТаблицаОсновныхУчетныхЗаписейЭДОПриИзменении</Event>
+									</Events>
+									<ChildItems>
+										<InputField name="ТаблицаОсновныхУчетныхЗаписейЭДООрганизация" id="90">
+											<DataPath>ТаблицаОсновныхУчетныхЗаписейЭДО.Организация</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ТаблицаОсновныхУчетныхЗаписейЭДООрганизацияКонтекстноеМеню" id="91"/>
+											<ExtendedTooltip name="ТаблицаОсновныхУчетныхЗаписейЭДООрганизацияРасширеннаяПодсказка" id="92"/>
+										</InputField>
+										<InputField name="ТаблицаОсновныхУчетныхЗаписейЭДОУчетнаяЗаписьЭДО" id="93">
+											<DataPath>ТаблицаОсновныхУчетныхЗаписейЭДО.УчетнаяЗаписьЭДО</DataPath>
+											<EditMode>EnterOnInput</EditMode>
+											<ContextMenu name="ТаблицаОсновныхУчетныхЗаписейЭДОУчетнаяЗаписьЭДОКонтекстноеМеню" id="94"/>
+											<ExtendedTooltip name="ТаблицаОсновныхУчетныхЗаписейЭДОУчетнаяЗаписьЭДОРасширеннаяПодсказка" id="95"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+								<LabelDecoration name="ДекорацияТаблицаОсновныхУчетныхЗаписейЭДО" id="96">
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<AutoMaxHeight>false</AutoMaxHeight>
+									<TextColor>style:FieldSelectionBackColor</TextColor>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>При указании основной учетной записи для организации, программа автоматически будет отправлять электронный документ через выбранную учетную запись. Необходимо использовать в том случае, если в программе есть несколько учетных записей по организациям.</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ДекорацияТаблицаОсновныхУчетныхЗаписейЭДОКонтекстноеМеню" id="97"/>
+									<ExtendedTooltip name="ДекорацияТаблицаОсновныхУчетныхЗаписейЭДОРасширеннаяПодсказка" id="98"/>
+								</LabelDecoration>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаНастройкиАдминистрирования" id="48">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Администрирование</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница настройки администрирования</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаНастройкиАдминистрированияРасширеннаяПодсказка" id="49"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаЭДО" id="58">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ЭДО</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа ЭДО</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="ГруппаЭДОРасширеннаяПодсказка" id="59"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаЭтоТест" id="53">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа это тест</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа это тест</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаЭтоТестРасширеннаяПодсказка" id="54"/>
+									<ChildItems>
+										<CheckBoxField name="НаборКонстантuzbled_ЭтоТест" id="50">
+											<DataPath>НаборКонстант.uzbled_ЭтоТест</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направить запросы в тестовые среды операторов</v8:content>
+												</v8:item>
+											</Title>
+											<CheckBoxType>Auto</CheckBoxType>
+											<ContextMenu name="НаборКонстантuzbled_ЭтоТестКонтекстноеМеню" id="51"/>
+											<ExtendedTooltip name="НаборКонстантuzbled_ЭтоТестРасширеннаяПодсказка" id="52"/>
+											<Events>
+												<Event name="OnChange">НаборКонстантuzbled_ЭтоТестПриИзменении</Event>
+											</Events>
+										</CheckBoxField>
+										<LabelDecoration name="ДекорацияЭтоТест" id="55">
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<AutoMaxHeight>false</AutoMaxHeight>
+											<TextColor>style:FieldSelectionBackColor</TextColor>
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Необходимо включать в процессе тестирования функциональности ЭДО. Для технических специалистов.</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ДекорацияЭтоТестКонтекстноеМеню" id="56"/>
+											<ExtendedTooltip name="ДекорацияЭтоТестРасширеннаяПодсказка" id="57"/>
+										</LabelDecoration>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="НаборКонстант" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Набор констант</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:ConstantsSet</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ТаблицаОсновныхУчетныхЗаписейЭДО" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Таблица основных учетных записей ЭДО</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="Организация" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+					</Type>
+				</Column>
+				<Column name="УчетнаяЗаписьЭДО" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учетная запись ЭДО</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.uzbled_УчетныеЗаписиЭДО</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="УстановитьКомпоненту" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить компоненту</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Установить компоненту</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УстановитьКомпонентуНачало</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ПодключитьсяККомпоненте" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подключиться</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Подключиться к компоненте</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПодключитьсяККомпонентеНачало</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОткрытьКонструкторЭД" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть конструктор</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть конструктор ЭД</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьКонструкторЭД</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

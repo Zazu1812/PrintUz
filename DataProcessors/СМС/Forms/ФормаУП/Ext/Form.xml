@@ -1,0 +1,434 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>СМС для 1С (версия 1.0.3 от 20.09.2011)</v8:content>
+		</v8:item>
+	</Title>
+	<AutoSaveDataInSettings>Use</AutoSaveDataInSettings>
+	<VerticalScroll>useIfNecessary</VerticalScroll>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="ГруппаСтраницаПриемОтправка" id="34">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страница прием отправка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страница прием отправка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницаПриемОтправкаРасширеннаяПодсказка" id="40"/>
+			<ChildItems>
+				<Page name="ГруппаПоляНомерТекст" id="35">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Прием/Отправка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа поля номер текст</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаПоляНомерТекстРасширеннаяПодсказка" id="41"/>
+					<ChildItems>
+						<InputField name="НомерТелефона" id="1">
+							<DataPath>НомерТелефона</DataPath>
+							<ContextMenu name="НомерТелефонаКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НомерТелефонаРасширеннаяПодсказка" id="42"/>
+						</InputField>
+						<InputField name="ТекстСообщения" id="3">
+							<DataPath>ТекстСообщения</DataPath>
+							<Height>10</Height>
+							<ContextMenu name="ТекстСообщенияКонтекстноеМеню" id="4"/>
+							<ExtendedTooltip name="ТекстСообщенияРасширеннаяПодсказка" id="43"/>
+						</InputField>
+						<UsualGroup name="ГруппаФлаги" id="28">
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="ГруппаФлагиРасширеннаяПодсказка" id="44"/>
+							<ChildItems>
+								<CheckBoxField name="Транслитерация" id="17">
+									<DataPath>Транслитерация</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ТранслитерацияКонтекстноеМеню" id="18"/>
+									<ExtendedTooltip name="ТранслитерацияРасширеннаяПодсказка" id="45"/>
+								</CheckBoxField>
+								<CheckBoxField name="FlashFlag" id="19">
+									<DataPath>FlashFlag</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="FlashFlagКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="FlashFlagРасширеннаяПодсказка" id="46"/>
+								</CheckBoxField>
+								<CheckBoxField name="StatusReportFlag" id="21">
+									<DataPath>StatusReportFlag</DataPath>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="StatusReportFlagКонтекстноеМеню" id="22"/>
+									<ExtendedTooltip name="StatusReportFlagРасширеннаяПодсказка" id="47"/>
+								</CheckBoxField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаКнопкиПриемОтправка" id="27">
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ExtendedTooltip name="ГруппаКнопкиПриемОтправкаРасширеннаяПодсказка" id="48"/>
+							<ChildItems>
+								<Button name="КомандаПолучитьСМС" id="6">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.КомандаПолучитьСМС</CommandName>
+									<ExtendedTooltip name="КомандаПолучитьСМСРасширеннаяПодсказка" id="49"/>
+								</Button>
+								<Button name="КомандаОтправитьСМС" id="5">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.КомандаОтправитьСМС</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Отправить СМС</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КомандаОтправитьСМСРасширеннаяПодсказка" id="50"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаНастройки" id="36">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница настройки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаНастройкиРасширеннаяПодсказка" id="51"/>
+					<ChildItems>
+						<UsualGroup name="ГруппаНастройки" id="29">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>COM порт</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа настройки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Vertical</Group>
+							<Representation>StrongSeparation</Representation>
+							<ExtendedTooltip name="ГруппаНастройкиРасширеннаяПодсказка" id="52"/>
+							<ChildItems>
+								<Button name="КомандаОпределениеНомераПорта" id="25">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.КомандаОпределениеНомераПорта</CommandName>
+									<ExtendedTooltip name="КомандаОпределениеНомераПортаРасширеннаяПодсказка" id="53"/>
+								</Button>
+								<InputField name="ПортНомер" id="23">
+									<DataPath>ПортНомер</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Номер</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ПортНомерКонтекстноеМеню" id="24"/>
+									<ExtendedTooltip name="ПортНомерРасширеннаяПодсказка" id="54"/>
+								</InputField>
+								<LabelDecoration name="Декорация1" id="30">
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>(рекомендуемое значение: 1-16, ограничение MSCOMM32.OCX)</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="Декорация1КонтекстноеМеню" id="31"/>
+									<ExtendedTooltip name="Декорация1РасширеннаяПодсказка" id="55"/>
+								</LabelDecoration>
+								<LabelField name="НаименованиеМодема" id="32">
+									<DataPath>НаименованиеМодема</DataPath>
+									<TitleLocation>None</TitleLocation>
+									<ContextMenu name="НаименованиеМодемаКонтекстноеМеню" id="33"/>
+									<ExtendedTooltip name="НаименованиеМодемаРасширеннаяПодсказка" id="56"/>
+								</LabelField>
+								<Button name="КомандаСбросМодема" id="16">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.КомандаСбросМодема</CommandName>
+									<ExtendedTooltip name="КомандаСбросМодемаРасширеннаяПодсказка" id="57"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаИнформация" id="37">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Информация</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница информация</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаИнформацияРасширеннаяПодсказка" id="58"/>
+					<ChildItems>
+						<LabelField name="Информация" id="38">
+							<DataPath>Информация</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<WarningOnEditRepresentation>Show</WarningOnEditRepresentation>
+							<Height>4</Height>
+							<ContextMenu name="ИнформацияКонтекстноеМеню" id="39"/>
+							<ExtendedTooltip name="ИнформацияРасширеннаяПодсказка" id="59"/>
+						</LabelField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.СМС</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="НомерТелефона" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер телефона</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>16</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>НомерТелефона</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ТекстСообщения" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Текст сообщения</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>ТекстСообщения</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Транслитерация" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>транслитерация</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>Транслитерация</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="FlashFlag" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Flash</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>FlashFlag</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="StatusReportFlag" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>с подтверждением о доставке</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>StatusReportFlag</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="ПортНомер" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Порт номер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+			<SavedData>true</SavedData>
+			<Save>
+				<Field>ПортНомер</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="НаименованиеМодема" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наименование модема</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+			<Save>
+				<Field>НаименованиеМодема</Field>
+			</Save>
+		</Attribute>
+		<Attribute name="Информация" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Информация</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИмяОбработки" id="10">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Имя обработки</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="КомандаОтправитьСМС" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить СМС</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить СМС</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаОтправитьСМС</Action>
+			<Representation>TextPicture</Representation>
+		</Command>
+		<Command name="КомандаПолучитьСМС" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить СМС</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить СМС</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаПолучитьСМС</Action>
+		</Command>
+		<Command name="КомандаСбросМодема" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сброс модема</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сброс модема</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаСбросМодема</Action>
+		</Command>
+		<Command name="КомандаОпределениеНомераПорта" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Определение номера порта</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Определение номера порта</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>КомандаОпределениеНомераПорта</Action>
+		</Command>
+	</Commands>
+</Form>

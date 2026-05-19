@@ -1,0 +1,293 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="70">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="71"/>
+			<ChildItems>
+				<UsualGroup name="ГруппаДата" id="72">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа дата</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДатаРасширеннаяПодсказка" id="73"/>
+					<ChildItems>
+						<InputField name="Номер" id="1">
+							<DataPath>Объект.Number</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+							<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+						</InputField>
+						<InputField name="Дата" id="4">
+							<DataPath>Объект.Date</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+						</InputField>
+						<InputField name="Организация" id="7">
+							<DataPath>Объект.Организация</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОрганизацияКонтекстноеМеню" id="8"/>
+							<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="9"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа1Строка" id="74">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа1 строка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа1 строка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа1СтрокаРасширеннаяПодсказка" id="75"/>
+					<ChildItems>
+						<InputField name="Поверх" id="19">
+							<DataPath>Объект.Поверх</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПоверхКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="ПоверхРасширеннаяПодсказка" id="21"/>
+						</InputField>
+						<InputField name="Подз" id="22">
+							<DataPath>Объект.Подз</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ПодзКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="ПодзРасширеннаяПодсказка" id="24"/>
+						</InputField>
+						<InputField name="ВсегоВоды" id="25">
+							<DataPath>Объект.ВсегоВоды</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ВсегоВодыКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="ВсегоВодыРасширеннаяПодсказка" id="27"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа2Строка" id="76">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа2 строка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа2 строка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2СтрокаРасширеннаяПодсказка" id="77"/>
+					<ChildItems>
+						<InputField name="НеОблПоверх" id="28">
+							<DataPath>Объект.НеОблПоверх</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НеОблПоверхКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="НеОблПоверхРасширеннаяПодсказка" id="30"/>
+						</InputField>
+						<InputField name="НеОблПодз" id="31">
+							<DataPath>Объект.НеОблПодз</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НеОблПодзКонтекстноеМеню" id="32"/>
+							<ExtendedTooltip name="НеОблПодзРасширеннаяПодсказка" id="33"/>
+						</InputField>
+						<InputField name="НеОблВсего" id="34">
+							<DataPath>Объект.НеОблВсего</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НеОблВсегоКонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="НеОблВсегоРасширеннаяПодсказка" id="36"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа3Строка" id="78">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа3 строка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа3 строка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа3СтрокаРасширеннаяПодсказка" id="79"/>
+					<ChildItems>
+						<InputField name="ОблПоверх" id="37">
+							<DataPath>Объект.ОблПоверх</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОблПоверхКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="ОблПоверхРасширеннаяПодсказка" id="39"/>
+						</InputField>
+						<InputField name="ОблПодз" id="40">
+							<DataPath>Объект.ОблПодз</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОблПодзКонтекстноеМеню" id="41"/>
+							<ExtendedTooltip name="ОблПодзРасширеннаяПодсказка" id="42"/>
+						</InputField>
+						<InputField name="ОблВсего" id="43">
+							<DataPath>Объект.ОблВсего</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="ОблВсегоКонтекстноеМеню" id="44"/>
+							<ExtendedTooltip name="ОблВсегоРасширеннаяПодсказка" id="45"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа4Строка" id="80">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа4 строка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа4 строка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа4СтрокаРасширеннаяПодсказка" id="81"/>
+					<ChildItems>
+						<InputField name="СтавкаПоверх" id="64">
+							<DataPath>Объект.СтавкаПоверх</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СтавкаПоверхКонтекстноеМеню" id="65"/>
+							<ExtendedTooltip name="СтавкаПоверхРасширеннаяПодсказка" id="66"/>
+						</InputField>
+						<InputField name="СтавкаПодз" id="61">
+							<DataPath>Объект.СтавкаПодз</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="СтавкаПодзКонтекстноеМеню" id="62"/>
+							<ExtendedTooltip name="СтавкаПодзРасширеннаяПодсказка" id="63"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<UsualGroup name="Группа5Строка" id="82">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа5 строка</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа5 строка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа5СтрокаРасширеннаяПодсказка" id="83"/>
+					<ChildItems>
+						<InputField name="НалогПоверх" id="46">
+							<DataPath>Объект.НалогПоверх</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НалогПоверхКонтекстноеМеню" id="47"/>
+							<ExtendedTooltip name="НалогПоверхРасширеннаяПодсказка" id="48"/>
+						</InputField>
+						<InputField name="НалогПодз" id="49">
+							<DataPath>Объект.НалогПодз</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НалогПодзКонтекстноеМеню" id="50"/>
+							<ExtendedTooltip name="НалогПодзРасширеннаяПодсказка" id="51"/>
+						</InputField>
+						<InputField name="НалогВсего" id="52">
+							<DataPath>Объект.НалогВсего</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<ContextMenu name="НалогВсегоКонтекстноеМеню" id="53"/>
+							<ExtendedTooltip name="НалогВсегоРасширеннаяПодсказка" id="54"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ПериодРегистрации" id="16">
+			<DataPath>Объект.ПериодРегистрации</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПериодРегистрацииКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="ПериодРегистрацииРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="РанееНачислено" id="55">
+			<DataPath>Объект.РанееНачислено</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="РанееНачисленоКонтекстноеМеню" id="56"/>
+			<ExtendedTooltip name="РанееНачисленоРасширеннаяПодсказка" id="57"/>
+		</InputField>
+		<InputField name="СуммаПроводки" id="58">
+			<DataPath>Объект.СуммаПроводки</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="СуммаПроводкиКонтекстноеМеню" id="59"/>
+			<ExtendedTooltip name="СуммаПроводкиРасширеннаяПодсказка" id="60"/>
+		</InputField>
+		<InputField name="Ответственный" id="10">
+			<DataPath>Объект.Ответственный</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОтветственныйКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ОтветственныйРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="Комментарий" id="13">
+			<DataPath>Объект.Комментарий</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="КомментарийКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="15"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.НалогНаВоду</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

@@ -1,0 +1,963 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Списки электронных документов</v8:content>
+		</v8:item>
+	</Title>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаПолучитьОбновленияОбщее" id="275">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.ПолучитьОбновленияОбщее</CommandName>
+				<ExtendedTooltip name="ФормаПолучитьОбновленияОбщееРасширеннаяПодсказка" id="276"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа пользовательских настроек</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="2"/>
+		</UsualGroup>
+		<Pages name="ГруппаСтраницыФормы" id="55">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы формы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа страницы формы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<PagesRepresentation>TabsOnLeftHorizontal</PagesRepresentation>
+			<ExtendedTooltip name="ГруппаСтраницыФормыРасширеннаяПодсказка" id="56"/>
+			<ChildItems>
+				<Page name="ГруппаСтраницаВЧерновиках" id="57">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>В черновиках</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница в черновиках</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаВЧерновикахРасширеннаяПодсказка" id="58"/>
+					<ChildItems>
+						<Table name="СписокВЧерновиках" id="3">
+							<Representation>List</Representation>
+							<CommandBarLocation>None</CommandBarLocation>
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<InitialTreeView>ExpandTopLevel</InitialTreeView>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>СписокВЧерновиках</DataPath>
+							<RowPictureDataPath>СписокВЧерновиках.DefaultPicture</RowPictureDataPath>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="СписокВЧерновикахКонтекстноеМеню" id="4"/>
+							<AutoCommandBar name="СписокВЧерновикахКоманднаяПанель" id="5">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="СписокВЧерновикахРасширеннаяПодсказка" id="6"/>
+							<SearchStringAddition name="СписокВЧерновикахСтрокаПоиска" id="7">
+								<AdditionSource>
+									<Item>СписокВЧерновиках</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокВЧерновикахСтрокаПоискаКонтекстноеМеню" id="8"/>
+								<ExtendedTooltip name="СписокВЧерновикахСтрокаПоискаРасширеннаяПодсказка" id="9"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокВЧерновикахСостояниеПросмотра" id="10">
+								<AdditionSource>
+									<Item>СписокВЧерновиках</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокВЧерновикахСостояниеПросмотраКонтекстноеМеню" id="11"/>
+								<ExtendedTooltip name="СписокВЧерновикахСостояниеПросмотраРасширеннаяПодсказка" id="12"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокВЧерновикахУправлениеПоиском" id="13">
+								<AdditionSource>
+									<Item>СписокВЧерновиках</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокВЧерновикахУправлениеПоискомКонтекстноеМеню" id="14"/>
+								<ExtendedTooltip name="СписокВЧерновикахУправлениеПоискомРасширеннаяПодсказка" id="15"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="ОператорЭДО" id="25">
+									<DataPath>СписокВЧерновиках.ОператорЭДО</DataPath>
+									<DefaultItem>true</DefaultItem>
+									<ContextMenu name="ОператорЭДОКонтекстноеМеню" id="26"/>
+									<ExtendedTooltip name="ОператорЭДОРасширеннаяПодсказка" id="27"/>
+								</LabelField>
+								<LabelField name="Организация" id="16">
+									<DataPath>СписокВЧерновиках.Организация</DataPath>
+									<DefaultItem>true</DefaultItem>
+									<ContextMenu name="ОрганизацияКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="18"/>
+								</LabelField>
+								<LabelField name="НаправлениеЭД" id="28">
+									<DataPath>СписокВЧерновиках.НаправлениеЭД</DataPath>
+									<DefaultItem>true</DefaultItem>
+									<ContextMenu name="НаправлениеЭДКонтекстноеМеню" id="29"/>
+									<ExtendedTooltip name="НаправлениеЭДРасширеннаяПодсказка" id="30"/>
+								</LabelField>
+								<LabelField name="ВидЭД" id="31">
+									<DataPath>СписокВЧерновиках.ВидЭД</DataPath>
+									<DefaultItem>true</DefaultItem>
+									<ContextMenu name="ВидЭДКонтекстноеМеню" id="32"/>
+									<ExtendedTooltip name="ВидЭДРасширеннаяПодсказка" id="33"/>
+								</LabelField>
+								<LabelField name="СтатусЭД" id="40">
+									<DataPath>СписокВЧерновиках.СтатусЭД</DataPath>
+									<DefaultItem>true</DefaultItem>
+									<ContextMenu name="СтатусЭДКонтекстноеМеню" id="41"/>
+									<ExtendedTooltip name="СтатусЭДРасширеннаяПодсказка" id="42"/>
+								</LabelField>
+								<LabelField name="ДокументУчета" id="52">
+									<DataPath>СписокВЧерновиках.ДокументУчета</DataPath>
+									<DefaultItem>true</DefaultItem>
+									<ContextMenu name="ДокументУчетаКонтекстноеМеню" id="53"/>
+									<ExtendedTooltip name="ДокументУчетаРасширеннаяПодсказка" id="54"/>
+								</LabelField>
+								<LabelField name="Сторона1" id="277">
+									<DataPath>~СписокВЧерновиках.Сторона1</DataPath>
+									<ContextMenu name="Сторона1КонтекстноеМеню" id="278"/>
+									<ExtendedTooltip name="Сторона1РасширеннаяПодсказка" id="279"/>
+								</LabelField>
+								<LabelField name="Сторона2" id="280">
+									<DataPath>~СписокВЧерновиках.Сторона2</DataPath>
+									<ContextMenu name="Сторона2КонтекстноеМеню" id="281"/>
+									<ExtendedTooltip name="Сторона2РасширеннаяПодсказка" id="282"/>
+								</LabelField>
+								<LabelField name="Сторона3" id="283">
+									<DataPath>СписокВЧерновиках.Сторона3</DataPath>
+									<ContextMenu name="Сторона3КонтекстноеМеню" id="284"/>
+									<ExtendedTooltip name="Сторона3РасширеннаяПодсказка" id="285"/>
+								</LabelField>
+								<LabelField name="ТекстЭД" id="286">
+									<DataPath>СписокВЧерновиках.ТекстЭД</DataPath>
+									<ContextMenu name="ТекстЭДКонтекстноеМеню" id="287"/>
+									<ExtendedTooltip name="ТекстЭДРасширеннаяПодсказка" id="288"/>
+								</LabelField>
+								<LabelField name="УчетнаяЗаписьЭДО" id="289">
+									<DataPath>СписокВЧерновиках.УчетнаяЗаписьЭДО</DataPath>
+									<ContextMenu name="УчетнаяЗаписьЭДОКонтекстноеМеню" id="290"/>
+									<ExtendedTooltip name="УчетнаяЗаписьЭДОРасширеннаяПодсказка" id="291"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаОтправлено" id="59">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отправлено/Получено</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница в черновиках</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаОтправленоРасширеннаяПодсказка" id="60"/>
+					<ChildItems>
+						<Table name="СписокОтправлено" id="67">
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>СписокОтправлено</DataPath>
+							<RowPictureDataPath>СписокОтправлено.DefaultPicture</RowPictureDataPath>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="СписокОтправленоКонтекстноеМеню" id="68"/>
+							<AutoCommandBar name="СписокОтправленоКоманднаяПанель" id="69">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="СписокОтправленоРасширеннаяПодсказка" id="70"/>
+							<SearchStringAddition name="СписокОтправленоСтрокаПоиска" id="71">
+								<AdditionSource>
+									<Item>СписокОтправлено</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокОтправленоСтрокаПоискаКонтекстноеМеню" id="72"/>
+								<ExtendedTooltip name="СписокОтправленоСтрокаПоискаРасширеннаяПодсказка" id="73"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокОтправленоСостояниеПросмотра" id="74">
+								<AdditionSource>
+									<Item>СписокОтправлено</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокОтправленоСостояниеПросмотраКонтекстноеМеню" id="75"/>
+								<ExtendedTooltip name="СписокОтправленоСостояниеПросмотраРасширеннаяПодсказка" id="76"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокОтправленоУправлениеПоиском" id="77">
+								<AdditionSource>
+									<Item>СписокОтправлено</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокОтправленоУправлениеПоискомКонтекстноеМеню" id="78"/>
+								<ExtendedTooltip name="СписокОтправленоУправлениеПоискомРасширеннаяПодсказка" id="79"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СписокОтправленоОператорЭДО" id="89">
+									<DataPath>СписокОтправлено.ОператорЭДО</DataPath>
+									<ContextMenu name="СписокОтправленоОператорЭДОКонтекстноеМеню" id="90"/>
+									<ExtendedTooltip name="СписокОтправленоОператорЭДОРасширеннаяПодсказка" id="91"/>
+								</LabelField>
+								<LabelField name="СписокОтправленоОрганизация" id="80">
+									<DataPath>СписокОтправлено.Организация</DataPath>
+									<ContextMenu name="СписокОтправленоОрганизацияКонтекстноеМеню" id="81"/>
+									<ExtendedTooltip name="СписокОтправленоОрганизацияРасширеннаяПодсказка" id="82"/>
+								</LabelField>
+								<LabelField name="СписокОтправленоНаправлениеЭД" id="92">
+									<DataPath>СписокОтправлено.НаправлениеЭД</DataPath>
+									<ContextMenu name="СписокОтправленоНаправлениеЭДКонтекстноеМеню" id="93"/>
+									<ExtendedTooltip name="СписокОтправленоНаправлениеЭДРасширеннаяПодсказка" id="94"/>
+								</LabelField>
+								<LabelField name="СписокОтправленоВидЭД" id="95">
+									<DataPath>СписокОтправлено.ВидЭД</DataPath>
+									<ContextMenu name="СписокОтправленоВидЭДКонтекстноеМеню" id="96"/>
+									<ExtendedTooltip name="СписокОтправленоВидЭДРасширеннаяПодсказка" id="97"/>
+								</LabelField>
+								<LabelField name="СписокОтправленоДокументУчета" id="116">
+									<DataPath>СписокОтправлено.ДокументУчета</DataPath>
+									<ContextMenu name="СписокОтправленоДокументУчетаКонтекстноеМеню" id="117"/>
+									<ExtendedTooltip name="СписокОтправленоДокументУчетаРасширеннаяПодсказка" id="118"/>
+								</LabelField>
+								<LabelField name="СписокОтправленоСторона1" id="292">
+									<DataPath>~СписокОтправлено.Сторона1</DataPath>
+									<ContextMenu name="СписокОтправленоСторона1КонтекстноеМеню" id="293"/>
+									<ExtendedTooltip name="СписокОтправленоСторона1РасширеннаяПодсказка" id="294"/>
+								</LabelField>
+								<LabelField name="СписокОтправленоСторона2" id="295">
+									<DataPath>~СписокОтправлено.Сторона2</DataPath>
+									<ContextMenu name="СписокОтправленоСторона2КонтекстноеМеню" id="296"/>
+									<ExtendedTooltip name="СписокОтправленоСторона2РасширеннаяПодсказка" id="297"/>
+								</LabelField>
+								<LabelField name="СписокОтправленоСторона3" id="298">
+									<DataPath>СписокОтправлено.Сторона3</DataPath>
+									<ContextMenu name="СписокОтправленоСторона3КонтекстноеМеню" id="299"/>
+									<ExtendedTooltip name="СписокОтправленоСторона3РасширеннаяПодсказка" id="300"/>
+								</LabelField>
+								<LabelField name="СписокОтправленоТекстЭД" id="301">
+									<DataPath>СписокОтправлено.ТекстЭД</DataPath>
+									<ContextMenu name="СписокОтправленоТекстЭДКонтекстноеМеню" id="302"/>
+									<ExtendedTooltip name="СписокОтправленоТекстЭДРасширеннаяПодсказка" id="303"/>
+								</LabelField>
+								<LabelField name="СписокОтправленоУчетнаяЗаписьЭДО" id="304">
+									<DataPath>СписокОтправлено.УчетнаяЗаписьЭДО</DataPath>
+									<ContextMenu name="СписокОтправленоУчетнаяЗаписьЭДОКонтекстноеМеню" id="305"/>
+									<ExtendedTooltip name="СписокОтправленоУчетнаяЗаписьЭДОРасширеннаяПодсказка" id="306"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаПодписано" id="61">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подписано</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница в черновиках</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаПодписаноРасширеннаяПодсказка" id="62"/>
+					<ChildItems>
+						<Table name="СписокПодписано" id="119">
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>СписокПодписано</DataPath>
+							<RowPictureDataPath>СписокПодписано.DefaultPicture</RowPictureDataPath>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="СписокПодписаноКонтекстноеМеню" id="120"/>
+							<AutoCommandBar name="СписокПодписаноКоманднаяПанель" id="121">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="СписокПодписаноРасширеннаяПодсказка" id="122"/>
+							<SearchStringAddition name="СписокПодписаноСтрокаПоиска" id="123">
+								<AdditionSource>
+									<Item>СписокПодписано</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокПодписаноСтрокаПоискаКонтекстноеМеню" id="124"/>
+								<ExtendedTooltip name="СписокПодписаноСтрокаПоискаРасширеннаяПодсказка" id="125"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокПодписаноСостояниеПросмотра" id="126">
+								<AdditionSource>
+									<Item>СписокПодписано</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокПодписаноСостояниеПросмотраКонтекстноеМеню" id="127"/>
+								<ExtendedTooltip name="СписокПодписаноСостояниеПросмотраРасширеннаяПодсказка" id="128"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокПодписаноУправлениеПоиском" id="129">
+								<AdditionSource>
+									<Item>СписокПодписано</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокПодписаноУправлениеПоискомКонтекстноеМеню" id="130"/>
+								<ExtendedTooltip name="СписокПодписаноУправлениеПоискомРасширеннаяПодсказка" id="131"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СписокПодписаноОператорЭДО" id="141">
+									<DataPath>СписокПодписано.ОператорЭДО</DataPath>
+									<ContextMenu name="СписокПодписаноОператорЭДОКонтекстноеМеню" id="142"/>
+									<ExtendedTooltip name="СписокПодписаноОператорЭДОРасширеннаяПодсказка" id="143"/>
+								</LabelField>
+								<LabelField name="СписокПодписаноОрганизация" id="132">
+									<DataPath>СписокПодписано.Организация</DataPath>
+									<ContextMenu name="СписокПодписаноОрганизацияКонтекстноеМеню" id="133"/>
+									<ExtendedTooltip name="СписокПодписаноОрганизацияРасширеннаяПодсказка" id="134"/>
+								</LabelField>
+								<LabelField name="СписокПодписаноНаправлениеЭД" id="144">
+									<DataPath>СписокПодписано.НаправлениеЭД</DataPath>
+									<ContextMenu name="СписокПодписаноНаправлениеЭДКонтекстноеМеню" id="145"/>
+									<ExtendedTooltip name="СписокПодписаноНаправлениеЭДРасширеннаяПодсказка" id="146"/>
+								</LabelField>
+								<LabelField name="СписокПодписаноВидЭД" id="147">
+									<DataPath>СписокПодписано.ВидЭД</DataPath>
+									<ContextMenu name="СписокПодписаноВидЭДКонтекстноеМеню" id="148"/>
+									<ExtendedTooltip name="СписокПодписаноВидЭДРасширеннаяПодсказка" id="149"/>
+								</LabelField>
+								<LabelField name="СписокПодписаноДокументУчета" id="168">
+									<DataPath>СписокПодписано.ДокументУчета</DataPath>
+									<ContextMenu name="СписокПодписаноДокументУчетаКонтекстноеМеню" id="169"/>
+									<ExtendedTooltip name="СписокПодписаноДокументУчетаРасширеннаяПодсказка" id="170"/>
+								</LabelField>
+								<LabelField name="СписокПодписаноСторона1" id="307">
+									<DataPath>~СписокПодписано.Сторона1</DataPath>
+									<ContextMenu name="СписокПодписаноСторона1КонтекстноеМеню" id="308"/>
+									<ExtendedTooltip name="СписокПодписаноСторона1РасширеннаяПодсказка" id="309"/>
+								</LabelField>
+								<LabelField name="СписокПодписаноСторона2" id="310">
+									<DataPath>~СписокПодписано.Сторона2</DataPath>
+									<ContextMenu name="СписокПодписаноСторона2КонтекстноеМеню" id="311"/>
+									<ExtendedTooltip name="СписокПодписаноСторона2РасширеннаяПодсказка" id="312"/>
+								</LabelField>
+								<LabelField name="СписокПодписаноСторона3" id="313">
+									<DataPath>СписокПодписано.Сторона3</DataPath>
+									<ContextMenu name="СписокПодписаноСторона3КонтекстноеМеню" id="314"/>
+									<ExtendedTooltip name="СписокПодписаноСторона3РасширеннаяПодсказка" id="315"/>
+								</LabelField>
+								<LabelField name="СписокПодписаноТекстЭД" id="316">
+									<DataPath>СписокПодписано.ТекстЭД</DataPath>
+									<ContextMenu name="СписокПодписаноТекстЭДКонтекстноеМеню" id="317"/>
+									<ExtendedTooltip name="СписокПодписаноТекстЭДРасширеннаяПодсказка" id="318"/>
+								</LabelField>
+								<LabelField name="СписокПодписаноУчетнаяЗаписьЭДО" id="319">
+									<DataPath>СписокПодписано.УчетнаяЗаписьЭДО</DataPath>
+									<ContextMenu name="СписокПодписаноУчетнаяЗаписьЭДОКонтекстноеМеню" id="320"/>
+									<ExtendedTooltip name="СписокПодписаноУчетнаяЗаписьЭДОРасширеннаяПодсказка" id="321"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаОтказано" id="63">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отказано</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница в черновиках</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаОтказаноРасширеннаяПодсказка" id="64"/>
+					<ChildItems>
+						<Table name="СписокОтказано" id="171">
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>СписокОтказано</DataPath>
+							<RowPictureDataPath>СписокОтказано.DefaultPicture</RowPictureDataPath>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="СписокОтказаноКонтекстноеМеню" id="172"/>
+							<AutoCommandBar name="СписокОтказаноКоманднаяПанель" id="173">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="СписокОтказаноРасширеннаяПодсказка" id="174"/>
+							<SearchStringAddition name="СписокОтказаноСтрокаПоиска" id="175">
+								<AdditionSource>
+									<Item>СписокОтказано</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокОтказаноСтрокаПоискаКонтекстноеМеню" id="176"/>
+								<ExtendedTooltip name="СписокОтказаноСтрокаПоискаРасширеннаяПодсказка" id="177"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокОтказаноСостояниеПросмотра" id="178">
+								<AdditionSource>
+									<Item>СписокОтказано</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокОтказаноСостояниеПросмотраКонтекстноеМеню" id="179"/>
+								<ExtendedTooltip name="СписокОтказаноСостояниеПросмотраРасширеннаяПодсказка" id="180"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокОтказаноУправлениеПоиском" id="181">
+								<AdditionSource>
+									<Item>СписокОтказано</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокОтказаноУправлениеПоискомКонтекстноеМеню" id="182"/>
+								<ExtendedTooltip name="СписокОтказаноУправлениеПоискомРасширеннаяПодсказка" id="183"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СписокОтказаноОператорЭДО" id="193">
+									<DataPath>СписокОтказано.ОператорЭДО</DataPath>
+									<ContextMenu name="СписокОтказаноОператорЭДОКонтекстноеМеню" id="194"/>
+									<ExtendedTooltip name="СписокОтказаноОператорЭДОРасширеннаяПодсказка" id="195"/>
+								</LabelField>
+								<LabelField name="СписокОтказаноОрганизация" id="184">
+									<DataPath>СписокОтказано.Организация</DataPath>
+									<ContextMenu name="СписокОтказаноОрганизацияКонтекстноеМеню" id="185"/>
+									<ExtendedTooltip name="СписокОтказаноОрганизацияРасширеннаяПодсказка" id="186"/>
+								</LabelField>
+								<LabelField name="СписокОтказаноНаправлениеЭД" id="196">
+									<DataPath>СписокОтказано.НаправлениеЭД</DataPath>
+									<ContextMenu name="СписокОтказаноНаправлениеЭДКонтекстноеМеню" id="197"/>
+									<ExtendedTooltip name="СписокОтказаноНаправлениеЭДРасширеннаяПодсказка" id="198"/>
+								</LabelField>
+								<LabelField name="СписокОтказаноВидЭД" id="199">
+									<DataPath>СписокОтказано.ВидЭД</DataPath>
+									<ContextMenu name="СписокОтказаноВидЭДКонтекстноеМеню" id="200"/>
+									<ExtendedTooltip name="СписокОтказаноВидЭДРасширеннаяПодсказка" id="201"/>
+								</LabelField>
+								<LabelField name="СписокОтказаноДокументУчета" id="220">
+									<DataPath>СписокОтказано.ДокументУчета</DataPath>
+									<ContextMenu name="СписокОтказаноДокументУчетаКонтекстноеМеню" id="221"/>
+									<ExtendedTooltip name="СписокОтказаноДокументУчетаРасширеннаяПодсказка" id="222"/>
+								</LabelField>
+								<LabelField name="СписокОтказаноСторона1" id="322">
+									<DataPath>~СписокОтказано.Сторона1</DataPath>
+									<ContextMenu name="СписокОтказаноСторона1КонтекстноеМеню" id="323"/>
+									<ExtendedTooltip name="СписокОтказаноСторона1РасширеннаяПодсказка" id="324"/>
+								</LabelField>
+								<LabelField name="СписокОтказаноСторона2" id="325">
+									<DataPath>~СписокОтказано.Сторона2</DataPath>
+									<ContextMenu name="СписокОтказаноСторона2КонтекстноеМеню" id="326"/>
+									<ExtendedTooltip name="СписокОтказаноСторона2РасширеннаяПодсказка" id="327"/>
+								</LabelField>
+								<LabelField name="СписокОтказаноСторона3" id="328">
+									<DataPath>СписокОтказано.Сторона3</DataPath>
+									<ContextMenu name="СписокОтказаноСторона3КонтекстноеМеню" id="329"/>
+									<ExtendedTooltip name="СписокОтказаноСторона3РасширеннаяПодсказка" id="330"/>
+								</LabelField>
+								<LabelField name="СписокОтказаноТекстЭД" id="331">
+									<DataPath>СписокОтказано.ТекстЭД</DataPath>
+									<ContextMenu name="СписокОтказаноТекстЭДКонтекстноеМеню" id="332"/>
+									<ExtendedTooltip name="СписокОтказаноТекстЭДРасширеннаяПодсказка" id="333"/>
+								</LabelField>
+								<LabelField name="СписокОтказаноУчетнаяЗаписьЭДО" id="334">
+									<DataPath>СписокОтказано.УчетнаяЗаписьЭДО</DataPath>
+									<ContextMenu name="СписокОтказаноУчетнаяЗаписьЭДОКонтекстноеМеню" id="335"/>
+									<ExtendedTooltip name="СписокОтказаноУчетнаяЗаписьЭДОРасширеннаяПодсказка" id="336"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+				<Page name="ГруппаСтраницаУдалено" id="65">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Удалено</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа страница в черновиках</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаСтраницаУдаленоРасширеннаяПодсказка" id="66"/>
+					<ChildItems>
+						<Table name="СписокУдалено" id="223">
+							<UseAlternationRowColor>true</UseAlternationRowColor>
+							<EnableStartDrag>true</EnableStartDrag>
+							<FileDragMode>AsFile</FileDragMode>
+							<DataPath>СписокУдалено</DataPath>
+							<RowPictureDataPath>СписокУдалено.DefaultPicture</RowPictureDataPath>
+							<AutoRefresh>false</AutoRefresh>
+							<AutoRefreshPeriod>60</AutoRefreshPeriod>
+							<Period>
+								<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+								<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+								<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+							</Period>
+							<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+							<RestoreCurrentRow>false</RestoreCurrentRow>
+							<TopLevelParent xsi:nil="true"/>
+							<ShowRoot>true</ShowRoot>
+							<AllowRootChoice>false</AllowRootChoice>
+							<UpdateOnDataChange>Auto</UpdateOnDataChange>
+							<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+							<ContextMenu name="СписокУдаленоКонтекстноеМеню" id="224"/>
+							<AutoCommandBar name="СписокУдаленоКоманднаяПанель" id="225">
+								<Autofill>false</Autofill>
+							</AutoCommandBar>
+							<ExtendedTooltip name="СписокУдаленоРасширеннаяПодсказка" id="226"/>
+							<SearchStringAddition name="СписокУдаленоСтрокаПоиска" id="227">
+								<AdditionSource>
+									<Item>СписокУдалено</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокУдаленоСтрокаПоискаКонтекстноеМеню" id="228"/>
+								<ExtendedTooltip name="СписокУдаленоСтрокаПоискаРасширеннаяПодсказка" id="229"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="СписокУдаленоСостояниеПросмотра" id="230">
+								<AdditionSource>
+									<Item>СписокУдалено</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокУдаленоСостояниеПросмотраКонтекстноеМеню" id="231"/>
+								<ExtendedTooltip name="СписокУдаленоСостояниеПросмотраРасширеннаяПодсказка" id="232"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="СписокУдаленоУправлениеПоиском" id="233">
+								<AdditionSource>
+									<Item>СписокУдалено</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="СписокУдаленоУправлениеПоискомКонтекстноеМеню" id="234"/>
+								<ExtendedTooltip name="СписокУдаленоУправлениеПоискомРасширеннаяПодсказка" id="235"/>
+							</SearchControlAddition>
+							<ChildItems>
+								<LabelField name="СписокУдаленоОператорЭДО" id="245">
+									<DataPath>СписокУдалено.ОператорЭДО</DataPath>
+									<ContextMenu name="СписокУдаленоОператорЭДОКонтекстноеМеню" id="246"/>
+									<ExtendedTooltip name="СписокУдаленоОператорЭДОРасширеннаяПодсказка" id="247"/>
+								</LabelField>
+								<LabelField name="СписокУдаленоОрганизация" id="236">
+									<DataPath>СписокУдалено.Организация</DataPath>
+									<ContextMenu name="СписокУдаленоОрганизацияКонтекстноеМеню" id="237"/>
+									<ExtendedTooltip name="СписокУдаленоОрганизацияРасширеннаяПодсказка" id="238"/>
+								</LabelField>
+								<LabelField name="СписокУдаленоНаправлениеЭД" id="248">
+									<DataPath>СписокУдалено.НаправлениеЭД</DataPath>
+									<ContextMenu name="СписокУдаленоНаправлениеЭДКонтекстноеМеню" id="249"/>
+									<ExtendedTooltip name="СписокУдаленоНаправлениеЭДРасширеннаяПодсказка" id="250"/>
+								</LabelField>
+								<LabelField name="СписокУдаленоВидЭД" id="251">
+									<DataPath>СписокУдалено.ВидЭД</DataPath>
+									<ContextMenu name="СписокУдаленоВидЭДКонтекстноеМеню" id="252"/>
+									<ExtendedTooltip name="СписокУдаленоВидЭДРасширеннаяПодсказка" id="253"/>
+								</LabelField>
+								<LabelField name="СписокУдаленоДокументУчета" id="272">
+									<DataPath>СписокУдалено.ДокументУчета</DataPath>
+									<ContextMenu name="СписокУдаленоДокументУчетаКонтекстноеМеню" id="273"/>
+									<ExtendedTooltip name="СписокУдаленоДокументУчетаРасширеннаяПодсказка" id="274"/>
+								</LabelField>
+								<LabelField name="СписокУдаленоСторона1" id="337">
+									<DataPath>~СписокУдалено.Сторона1</DataPath>
+									<ContextMenu name="СписокУдаленоСторона1КонтекстноеМеню" id="338"/>
+									<ExtendedTooltip name="СписокУдаленоСторона1РасширеннаяПодсказка" id="339"/>
+								</LabelField>
+								<LabelField name="СписокУдаленоСторона2" id="340">
+									<DataPath>~СписокУдалено.Сторона2</DataPath>
+									<ContextMenu name="СписокУдаленоСторона2КонтекстноеМеню" id="341"/>
+									<ExtendedTooltip name="СписокУдаленоСторона2РасширеннаяПодсказка" id="342"/>
+								</LabelField>
+								<LabelField name="СписокУдаленоСторона3" id="343">
+									<DataPath>СписокУдалено.Сторона3</DataPath>
+									<ContextMenu name="СписокУдаленоСторона3КонтекстноеМеню" id="344"/>
+									<ExtendedTooltip name="СписокУдаленоСторона3РасширеннаяПодсказка" id="345"/>
+								</LabelField>
+								<LabelField name="СписокУдаленоТекстЭД" id="346">
+									<DataPath>СписокУдалено.ТекстЭД</DataPath>
+									<ContextMenu name="СписокУдаленоТекстЭДКонтекстноеМеню" id="347"/>
+									<ExtendedTooltip name="СписокУдаленоТекстЭДРасширеннаяПодсказка" id="348"/>
+								</LabelField>
+								<LabelField name="СписокУдаленоУчетнаяЗаписьЭДО" id="349">
+									<DataPath>СписокУдалено.УчетнаяЗаписьЭДО</DataPath>
+									<ContextMenu name="СписокУдаленоУчетнаяЗаписьЭДОКонтекстноеМеню" id="350"/>
+									<ExtendedTooltip name="СписокУдаленоУчетнаяЗаписьЭДОРасширеннаяПодсказка" id="351"/>
+								</LabelField>
+							</ChildItems>
+						</Table>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="СписокВЧерновиках" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список в черновиках</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>InformationRegister.uzbled_ЭлектронныеДокументы</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemGroup">
+							<dcsset:groupType>OrGroup</dcsset:groupType>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_EdocsСтатусыЭлектронныхДокументов.Drafts</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_DidoxСтатусыЭлектронныхДокументов.Created</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_NetDOCСтатусыЭлектронныхДокументов.Created</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_BDMСтатусыЭлектронныхДокументов.Uploaded</dcsset:right>
+							</dcsset:item>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="СписокОтправлено" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список отправлено</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>InformationRegister.uzbled_ЭлектронныеДокументы</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemGroup">
+							<dcsset:groupType>OrGroup</dcsset:groupType>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_EdocsСтатусыЭлектронныхДокументов.Sended</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_DidoxСтатусыЭлектронныхДокументов.Signed_Self</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_DidoxСтатусыЭлектронныхДокументов.Signed_Party</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_NetDOCСтатусыЭлектронныхДокументов.Sent</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_BDMСтатусыЭлектронныхДокументов.Sent_Recieved</dcsset:right>
+							</dcsset:item>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="СписокПодписано" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список подписано</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>InformationRegister.uzbled_ЭлектронныеДокументы</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemGroup">
+							<dcsset:groupType>OrGroup</dcsset:groupType>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_EdocsСтатусыЭлектронныхДокументов.Signed</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_DidoxСтатусыЭлектронныхДокументов.Signed</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_NetDOCСтатусыЭлектронныхДокументов.Recieved</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_BDMСтатусыЭлектронныхДокументов.Signed</dcsset:right>
+							</dcsset:item>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="СписокОтказано" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список отказано</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>InformationRegister.uzbled_ЭлектронныеДокументы</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemGroup">
+							<dcsset:groupType>OrGroup</dcsset:groupType>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_EdocsСтатусыЭлектронныхДокументов.Rejected</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_DidoxСтатусыЭлектронныхДокументов.Rejected</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_NetDOCСтатусыЭлектронныхДокументов.NotRecieved</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_BDMСтатусыЭлектронныхДокументов.Refused</dcsset:right>
+							</dcsset:item>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<Attribute name="СписокУдалено" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Список удалено</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>InformationRegister.uzbled_ЭлектронныеДокументы</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:item xsi:type="dcsset:FilterItemGroup">
+							<dcsset:groupType>OrGroup</dcsset:groupType>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_EdocsСтатусыЭлектронныхДокументов.Deleted</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_DidoxСтатусыЭлектронныхДокументов.Deleted</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_NetDOCСтатусыЭлектронныхДокументов.Deleted</dcsset:right>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:FilterItemComparison">
+								<dcsset:left xsi:type="dcscor:Field">СтатусЭД</dcsset:left>
+								<dcsset:comparisonType>Equal</dcsset:comparisonType>
+								<dcsset:right xsi:type="dcscor:DesignTimeValue">Перечисление.uzbled_Операторы_BDMСтатусыЭлектронныхДокументов.Trash</dcsset:right>
+							</dcsset:item>
+						</dcsset:item>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ПолучитьОбновленияОбщее" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить обновления</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Получить обновления общее</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПолучитьОбновленияОбщее</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>

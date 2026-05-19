@@ -1,0 +1,731 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Настройки журнала</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<CommandBarLocation>None</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаНастройкиИКоманды" id="117">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа настройки и команды</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа настройки и команды</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаНастройкиИКомандыРасширеннаяПодсказка" id="118"/>
+			<ChildItems>
+				<Pages name="ГруппаНастройки" id="21">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа настройки</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа настройки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<PagesRepresentation>TabsOnLeftHorizontal</PagesRepresentation>
+					<ExtendedTooltip name="ГруппаНастройкиРасширеннаяПодсказка" id="22"/>
+					<ChildItems>
+						<Page name="ГруппаОбщиеНастройки" id="23">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Общие настройки</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа общие настройки</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаОбщиеНастройкиРасширеннаяПодсказка" id="24"/>
+							<ChildItems>
+								<InputField name="ТекущаяУчетнаяЗапись" id="1">
+									<DataPath>Объект.ТекущаяУчетнаяЗапись</DataPath>
+									<ListChoiceMode>true</ListChoiceMode>
+									<ChooseType>false</ChooseType>
+									<ContextMenu name="ТекущаяУчетнаяЗаписьКонтекстноеМеню" id="2"/>
+									<ExtendedTooltip name="ТекущаяУчетнаяЗаписьРасширеннаяПодсказка" id="3"/>
+									<Events>
+										<Event name="StartChoice">ТекущаяУчетнаяЗаписьНачалоВыбора</Event>
+									</Events>
+								</InputField>
+								<CheckBoxField name="ОбновитьДанныеПриОткрытииФормы" id="4">
+									<DataPath>Объект.ОбновитьДанныеПриОткрытииФормы</DataPath>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="ОбновитьДанныеПриОткрытииФормыКонтекстноеМеню" id="5"/>
+									<ExtendedTooltip name="ОбновитьДанныеПриОткрытииФормыРасширеннаяПодсказка" id="6"/>
+								</CheckBoxField>
+								<RadioButtonField name="ВариантПолученияОбновлений" id="7">
+									<DataPath>Объект.ВариантПолученияОбновлений</DataPath>
+									<RadioButtonType>Tumbler</RadioButtonType>
+									<ChoiceList>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>по текущей учетной записи</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:decimal">1</Value>
+											</xr:Value>
+										</xr:Item>
+										<xr:Item>
+											<xr:Presentation/>
+											<xr:CheckState>0</xr:CheckState>
+											<xr:Value xsi:type="FormChoiceListDesTimeValue">
+												<Presentation>
+													<v8:item>
+														<v8:lang>ru</v8:lang>
+														<v8:content>по всем учетным записям</v8:content>
+													</v8:item>
+												</Presentation>
+												<Value xsi:type="xs:decimal">2</Value>
+											</xr:Value>
+										</xr:Item>
+									</ChoiceList>
+									<ContextMenu name="ВариантПолученияОбновленийКонтекстноеМеню" id="8"/>
+									<ExtendedTooltip name="ВариантПолученияОбновленийРасширеннаяПодсказка" id="9"/>
+								</RadioButtonField>
+								<InputField name="КоличествоДокументовНаСтранице" id="10">
+									<DataPath>Объект.КоличествоДокументовНаСтранице</DataPath>
+									<ContextMenu name="КоличествоДокументовНаСтраницеКонтекстноеМеню" id="11"/>
+									<ExtendedTooltip name="КоличествоДокументовНаСтраницеРасширеннаяПодсказка" id="12"/>
+									<Events>
+										<Event name="OnChange">КоличествоДокументовНаСтраницеПриИзменении</Event>
+									</Events>
+								</InputField>
+							</ChildItems>
+						</Page>
+						<Page name="ГруппаПолучениеОбновлений" id="25">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Получение обновлений</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа получение обновлений</v8:content>
+								</v8:item>
+							</ToolTip>
+							<ExtendedTooltip name="ГруппаПолучениеОбновленийРасширеннаяПодсказка" id="26"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаПериодСоздания" id="27">
+									<Visible>false</Visible>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа период создания</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа период создания</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПериодСозданияРасширеннаяПодсказка" id="28"/>
+									<ChildItems>
+										<InputField name="ПолучениеОбновлений_ПериодСозданияНачало" id="29">
+											<DataPath>Объект.ПолучениеОбновлений_ПериодСозданияНачало</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Период создания</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ПолучениеОбновлений_ПериодСозданияНачалоКонтекстноеМеню" id="30"/>
+											<ExtendedTooltip name="ПолучениеОбновлений_ПериодСозданияНачалоРасширеннаяПодсказка" id="31"/>
+											<Events>
+												<Event name="OnChange">ПараметрПриИзменении</Event>
+											</Events>
+										</InputField>
+										<LabelDecoration name="ДекорацияТиреПериодСоздания" id="32">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>–</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>-</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalAlign>Center</HorizontalAlign>
+											<ContextMenu name="ДекорацияТиреПериодСозданияКонтекстноеМеню" id="33"/>
+											<ExtendedTooltip name="ДекорацияТиреПериодСозданияРасширеннаяПодсказка" id="34"/>
+										</LabelDecoration>
+										<InputField name="ПолучениеОбновлений_ПериодСозданияКонец" id="35">
+											<DataPath>Объект.ПолучениеОбновлений_ПериодСозданияКонец</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ContextMenu name="ПолучениеОбновлений_ПериодСозданияКонецКонтекстноеМеню" id="36"/>
+											<ExtendedTooltip name="ПолучениеОбновлений_ПериодСозданияКонецРасширеннаяПодсказка" id="37"/>
+										</InputField>
+										<Button name="ВыбратьПериодСоздания" id="38">
+											<Type>UsualButton</Type>
+											<Representation>Picture</Representation>
+											<CommandName>Form.Command.ВыбратьПериодСоздания</CommandName>
+											<Picture>
+												<xr:Ref>StdPicture.InputFieldSelect</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ExtendedTooltip name="ВыбратьПериодСозданияРасширеннаяПодсказка" id="39"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаПериодПодписания" id="40">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа период подписания</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа период подписания</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПериодПодписанияРасширеннаяПодсказка" id="41"/>
+									<ChildItems>
+										<InputField name="ПолучениеОбновлений_ПериодПодписанияНачало" id="42">
+											<DataPath>Объект.ПолучениеОбновлений_ПериодПодписанияНачало</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Период подписания</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ПолучениеОбновлений_ПериодПодписанияНачалоКонтекстноеМеню" id="43"/>
+											<ExtendedTooltip name="ПолучениеОбновлений_ПериодПодписанияНачалоРасширеннаяПодсказка" id="44"/>
+											<Events>
+												<Event name="OnChange">ПараметрПриИзменении</Event>
+											</Events>
+										</InputField>
+										<LabelDecoration name="ДекорацияТиреПериодПодписания" id="45">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>–</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uz</v8:lang>
+													<v8:content>-</v8:content>
+												</v8:item>
+											</Title>
+											<HorizontalAlign>Center</HorizontalAlign>
+											<ContextMenu name="ДекорацияТиреПериодПодписанияКонтекстноеМеню" id="46"/>
+											<ExtendedTooltip name="ДекорацияТиреПериодПодписанияРасширеннаяПодсказка" id="47"/>
+										</LabelDecoration>
+										<InputField name="ПолучениеОбновлений_ПериодПодписанияКонец" id="48">
+											<DataPath>Объект.ПолучениеОбновлений_ПериодПодписанияКонец</DataPath>
+											<TitleLocation>None</TitleLocation>
+											<ContextMenu name="ПолучениеОбновлений_ПериодПодписанияКонецКонтекстноеМеню" id="49"/>
+											<ExtendedTooltip name="ПолучениеОбновлений_ПериодПодписанияКонецРасширеннаяПодсказка" id="50"/>
+										</InputField>
+										<Button name="ВыбратьПериодПодписания" id="51">
+											<Type>UsualButton</Type>
+											<Representation>Picture</Representation>
+											<CommandName>Form.Command.ВыбратьПериодПодписания</CommandName>
+											<Picture>
+												<xr:Ref>StdPicture.InputFieldSelect</xr:Ref>
+												<xr:LoadTransparent>true</xr:LoadTransparent>
+											</Picture>
+											<ExtendedTooltip name="ВыбратьПериодПодписанияРасширеннаяПодсказка" id="52"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаПолучениеОбновлений_НаправлениеЭД" id="124">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа получение обновлений направление ЭД</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа получение обновлений направление ЭД</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПолучениеОбновлений_НаправлениеЭДРасширеннаяПодсказка" id="125"/>
+									<ChildItems>
+										<InputField name="ПолучениеОбновлений_НаправлениеЭД" id="53">
+											<DataPath>Объект.ПолучениеОбновлений_НаправлениеЭД</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Направление ЭД</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ПолучениеОбновлений_НаправлениеЭДКонтекстноеМеню" id="54"/>
+											<ExtendedTooltip name="ПолучениеОбновлений_НаправлениеЭДРасширеннаяПодсказка" id="55"/>
+										</InputField>
+										<Button name="ОчиститьЗначениеОтбора_ПолучениеОбновлений_НаправлениеЭД" id="126">
+											<Type>UsualButton</Type>
+											<CommandName>Form.Command.ОчиститьЗначениеОтбора_ПолучениеОбновлений_НаправлениеЭД</CommandName>
+											<ExtendedTooltip name="ОчиститьЗначениеОтбора_ПолучениеОбновлений_НаправлениеЭДРасширеннаяПодсказка" id="127"/>
+										</Button>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаТипыДокументов" id="56">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа типы документов</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа типы документов</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаТипыДокументовРасширеннаяПодсказка" id="57"/>
+								</UsualGroup>
+								<UsualGroup name="ГруппаПолучениеОбновленийТипыСтатусыКонтрагенты" id="77">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа получение обновлений типы статусы контрагенты</v8:content>
+										</v8:item>
+									</Title>
+									<ToolTip>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа получение обновлений типы статусы контрагенты</v8:content>
+										</v8:item>
+									</ToolTip>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПолучениеОбновленийТипыСтатусыКонтрагентыРасширеннаяПодсказка" id="78"/>
+									<ChildItems>
+										<Table name="ПолучениеОбновлений_ТипыДокументов" id="58">
+											<TitleLocation>Top</TitleLocation>
+											<CommandBarLocation>Bottom</CommandBarLocation>
+											<Header>false</Header>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Объект.ПолучениеОбновлений_ТипыДокументов</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Типы Документов</v8:content>
+												</v8:item>
+											</Title>
+											<CommandSet>
+												<ExcludedCommand>CancelSearch</ExcludedCommand>
+												<ExcludedCommand>Change</ExcludedCommand>
+												<ExcludedCommand>Copy</ExcludedCommand>
+												<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+												<ExcludedCommand>Delete</ExcludedCommand>
+												<ExcludedCommand>EndEdit</ExcludedCommand>
+												<ExcludedCommand>Find</ExcludedCommand>
+												<ExcludedCommand>MoveDown</ExcludedCommand>
+												<ExcludedCommand>MoveUp</ExcludedCommand>
+												<ExcludedCommand>OutputList</ExcludedCommand>
+												<ExcludedCommand>SelectAll</ExcludedCommand>
+												<ExcludedCommand>ShowMultipleSelection</ExcludedCommand>
+												<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+												<ExcludedCommand>SortListAsc</ExcludedCommand>
+												<ExcludedCommand>SortListDesc</ExcludedCommand>
+											</CommandSet>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ПолучениеОбновлений_ТипыДокументовКонтекстноеМеню" id="59"/>
+											<AutoCommandBar name="ПолучениеОбновлений_ТипыДокументовКоманднаяПанель" id="60"/>
+											<ExtendedTooltip name="ПолучениеОбновлений_ТипыДокументовРасширеннаяПодсказка" id="61"/>
+											<SearchStringAddition name="ПолучениеОбновлений_ТипыДокументовСтрокаПоиска" id="62">
+												<AdditionSource>
+													<Item>ПолучениеОбновлений_ТипыДокументов</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПолучениеОбновлений_ТипыДокументовСтрокаПоискаКонтекстноеМеню" id="63"/>
+												<ExtendedTooltip name="ПолучениеОбновлений_ТипыДокументовСтрокаПоискаРасширеннаяПодсказка" id="64"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ПолучениеОбновлений_ТипыДокументовСостояниеПросмотра" id="65">
+												<AdditionSource>
+													<Item>ПолучениеОбновлений_ТипыДокументов</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПолучениеОбновлений_ТипыДокументовСостояниеПросмотраКонтекстноеМеню" id="66"/>
+												<ExtendedTooltip name="ПолучениеОбновлений_ТипыДокументовСостояниеПросмотраРасширеннаяПодсказка" id="67"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ПолучениеОбновлений_ТипыДокументовУправлениеПоиском" id="68">
+												<AdditionSource>
+													<Item>ПолучениеОбновлений_ТипыДокументов</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ПолучениеОбновлений_ТипыДокументовУправлениеПоискомКонтекстноеМеню" id="69"/>
+												<ExtendedTooltip name="ПолучениеОбновлений_ТипыДокументовУправлениеПоискомРасширеннаяПодсказка" id="70"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<LabelField name="ПолучениеОбновлений_ТипыДокументовНомерСтроки" id="71">
+													<DataPath>Объект.ПолучениеОбновлений_ТипыДокументов.LineNumber</DataPath>
+													<Visible>false</Visible>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПолучениеОбновлений_ТипыДокументовНомерСтрокиКонтекстноеМеню" id="72"/>
+													<ExtendedTooltip name="ПолучениеОбновлений_ТипыДокументовНомерСтрокиРасширеннаяПодсказка" id="73"/>
+												</LabelField>
+												<InputField name="ПолучениеОбновлений_ТипыДокументовТипДокумента" id="74">
+													<DataPath>Объект.ПолучениеОбновлений_ТипыДокументов.ТипДокумента</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПолучениеОбновлений_ТипыДокументовТипДокументаКонтекстноеМеню" id="75"/>
+													<ExtendedTooltip name="ПолучениеОбновлений_ТипыДокументовТипДокументаРасширеннаяПодсказка" id="76"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+										<Table name="ПолучениеОбновлений_СтатусыДокументов" id="79">
+											<TitleLocation>Top</TitleLocation>
+											<CommandBarLocation>Bottom</CommandBarLocation>
+											<Header>false</Header>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Объект.ПолучениеОбновлений_СтатусыДокументов</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Статусы</v8:content>
+												</v8:item>
+											</Title>
+											<CommandSet>
+												<ExcludedCommand>CancelSearch</ExcludedCommand>
+												<ExcludedCommand>Change</ExcludedCommand>
+												<ExcludedCommand>Copy</ExcludedCommand>
+												<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+												<ExcludedCommand>Delete</ExcludedCommand>
+												<ExcludedCommand>EndEdit</ExcludedCommand>
+												<ExcludedCommand>Find</ExcludedCommand>
+												<ExcludedCommand>MoveDown</ExcludedCommand>
+												<ExcludedCommand>MoveUp</ExcludedCommand>
+												<ExcludedCommand>OutputList</ExcludedCommand>
+												<ExcludedCommand>SelectAll</ExcludedCommand>
+												<ExcludedCommand>ShowMultipleSelection</ExcludedCommand>
+												<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+												<ExcludedCommand>SortListAsc</ExcludedCommand>
+												<ExcludedCommand>SortListDesc</ExcludedCommand>
+											</CommandSet>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ПолучениеОбновлений_СтатусыДокументовКонтекстноеМеню" id="80"/>
+											<AutoCommandBar name="ПолучениеОбновлений_СтатусыДокументовКоманднаяПанель" id="81"/>
+											<ExtendedTooltip name="ПолучениеОбновлений_СтатусыДокументовРасширеннаяПодсказка" id="82"/>
+											<SearchStringAddition name="ПолучениеОбновлений_СтатусыДокументовСтрокаПоиска" id="83">
+												<AdditionSource>
+													<Item>ПолучениеОбновлений_СтатусыДокументов</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПолучениеОбновлений_СтатусыДокументовСтрокаПоискаКонтекстноеМеню" id="84"/>
+												<ExtendedTooltip name="ПолучениеОбновлений_СтатусыДокументовСтрокаПоискаРасширеннаяПодсказка" id="85"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ПолучениеОбновлений_СтатусыДокументовСостояниеПросмотра" id="86">
+												<AdditionSource>
+													<Item>ПолучениеОбновлений_СтатусыДокументов</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПолучениеОбновлений_СтатусыДокументовСостояниеПросмотраКонтекстноеМеню" id="87"/>
+												<ExtendedTooltip name="ПолучениеОбновлений_СтатусыДокументовСостояниеПросмотраРасширеннаяПодсказка" id="88"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ПолучениеОбновлений_СтатусыДокументовУправлениеПоиском" id="89">
+												<AdditionSource>
+													<Item>ПолучениеОбновлений_СтатусыДокументов</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ПолучениеОбновлений_СтатусыДокументовУправлениеПоискомКонтекстноеМеню" id="90"/>
+												<ExtendedTooltip name="ПолучениеОбновлений_СтатусыДокументовУправлениеПоискомРасширеннаяПодсказка" id="91"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<LabelField name="ПолучениеОбновлений_СтатусыДокументовНомерСтроки" id="92">
+													<DataPath>Объект.ПолучениеОбновлений_СтатусыДокументов.LineNumber</DataPath>
+													<Visible>false</Visible>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПолучениеОбновлений_СтатусыДокументовНомерСтрокиКонтекстноеМеню" id="93"/>
+													<ExtendedTooltip name="ПолучениеОбновлений_СтатусыДокументовНомерСтрокиРасширеннаяПодсказка" id="94"/>
+												</LabelField>
+												<InputField name="ПолучениеОбновлений_СтатусыДокументовСтатус" id="95">
+													<DataPath>Объект.ПолучениеОбновлений_СтатусыДокументов.Статус</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПолучениеОбновлений_СтатусыДокументовСтатусКонтекстноеМеню" id="96"/>
+													<ExtendedTooltip name="ПолучениеОбновлений_СтатусыДокументовСтатусРасширеннаяПодсказка" id="97"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+										<Table name="ПолучениеОбновлений_Контрагенты" id="98">
+											<TitleLocation>Top</TitleLocation>
+											<CommandBarLocation>Bottom</CommandBarLocation>
+											<Header>false</Header>
+											<EnableStartDrag>true</EnableStartDrag>
+											<EnableDrag>true</EnableDrag>
+											<FileDragMode>AsFile</FileDragMode>
+											<DataPath>Объект.ПолучениеОбновлений_Контрагенты</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Контрагенты</v8:content>
+												</v8:item>
+											</Title>
+											<CommandSet>
+												<ExcludedCommand>CancelSearch</ExcludedCommand>
+												<ExcludedCommand>Change</ExcludedCommand>
+												<ExcludedCommand>Copy</ExcludedCommand>
+												<ExcludedCommand>CopyToClipboard</ExcludedCommand>
+												<ExcludedCommand>Delete</ExcludedCommand>
+												<ExcludedCommand>EndEdit</ExcludedCommand>
+												<ExcludedCommand>Find</ExcludedCommand>
+												<ExcludedCommand>MoveDown</ExcludedCommand>
+												<ExcludedCommand>MoveUp</ExcludedCommand>
+												<ExcludedCommand>OutputList</ExcludedCommand>
+												<ExcludedCommand>SelectAll</ExcludedCommand>
+												<ExcludedCommand>ShowMultipleSelection</ExcludedCommand>
+												<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+												<ExcludedCommand>SortListAsc</ExcludedCommand>
+												<ExcludedCommand>SortListDesc</ExcludedCommand>
+											</CommandSet>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ПолучениеОбновлений_КонтрагентыКонтекстноеМеню" id="99"/>
+											<AutoCommandBar name="ПолучениеОбновлений_КонтрагентыКоманднаяПанель" id="100"/>
+											<ExtendedTooltip name="ПолучениеОбновлений_КонтрагентыРасширеннаяПодсказка" id="101"/>
+											<SearchStringAddition name="ПолучениеОбновлений_КонтрагентыСтрокаПоиска" id="102">
+												<AdditionSource>
+													<Item>ПолучениеОбновлений_Контрагенты</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПолучениеОбновлений_КонтрагентыСтрокаПоискаКонтекстноеМеню" id="103"/>
+												<ExtendedTooltip name="ПолучениеОбновлений_КонтрагентыСтрокаПоискаРасширеннаяПодсказка" id="104"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ПолучениеОбновлений_КонтрагентыСостояниеПросмотра" id="105">
+												<AdditionSource>
+													<Item>ПолучениеОбновлений_Контрагенты</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПолучениеОбновлений_КонтрагентыСостояниеПросмотраКонтекстноеМеню" id="106"/>
+												<ExtendedTooltip name="ПолучениеОбновлений_КонтрагентыСостояниеПросмотраРасширеннаяПодсказка" id="107"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ПолучениеОбновлений_КонтрагентыУправлениеПоиском" id="108">
+												<AdditionSource>
+													<Item>ПолучениеОбновлений_Контрагенты</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ПолучениеОбновлений_КонтрагентыУправлениеПоискомКонтекстноеМеню" id="109"/>
+												<ExtendedTooltip name="ПолучениеОбновлений_КонтрагентыУправлениеПоискомРасширеннаяПодсказка" id="110"/>
+											</SearchControlAddition>
+											<ChildItems>
+												<LabelField name="ПолучениеОбновлений_КонтрагентыНомерСтроки" id="111">
+													<DataPath>Объект.ПолучениеОбновлений_Контрагенты.LineNumber</DataPath>
+													<Visible>false</Visible>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПолучениеОбновлений_КонтрагентыНомерСтрокиКонтекстноеМеню" id="112"/>
+													<ExtendedTooltip name="ПолучениеОбновлений_КонтрагентыНомерСтрокиРасширеннаяПодсказка" id="113"/>
+												</LabelField>
+												<InputField name="ПолучениеОбновлений_КонтрагентыКонтрагент" id="114">
+													<DataPath>Объект.ПолучениеОбновлений_Контрагенты.Контрагент</DataPath>
+													<EditMode>EnterOnInput</EditMode>
+													<ContextMenu name="ПолучениеОбновлений_КонтрагентыКонтрагентКонтекстноеМеню" id="115"/>
+													<ExtendedTooltip name="ПолучениеОбновлений_КонтрагентыКонтрагентРасширеннаяПодсказка" id="116"/>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</Page>
+					</ChildItems>
+				</Pages>
+				<UsualGroup name="ГруппаКоманды" id="15">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа команды</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа команды</v8:content>
+						</v8:item>
+					</ToolTip>
+					<Group>Horizontal</Group>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаКомандыРасширеннаяПодсказка" id="16"/>
+					<ChildItems>
+						<LabelDecoration name="ДекорацияКомандыПустая" id="121">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<HorizontalStretch>true</HorizontalStretch>
+							<ContextMenu name="ДекорацияКомандыПустаяКонтекстноеМеню" id="122"/>
+							<ExtendedTooltip name="ДекорацияКомандыПустаяРасширеннаяПодсказка" id="123"/>
+						</LabelDecoration>
+						<UsualGroup name="ГруппаКомандыПрименитьОтменить" id="119">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа команды применить отменить</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа команды применить отменить</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>Horizontal</Group>
+							<Representation>None</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ГруппаКомандыПрименитьОтменитьРасширеннаяПодсказка" id="120"/>
+							<ChildItems>
+								<Button name="Отменить" id="19">
+									<Type>UsualButton</Type>
+									<CommandName>Form.Command.Отменить</CommandName>
+									<ExtendedTooltip name="ОтменитьРасширеннаяПодсказка" id="20"/>
+								</Button>
+								<Button name="Применить" id="17">
+									<Type>UsualButton</Type>
+									<DefaultButton>true</DefaultButton>
+									<CommandName>Form.Command.Применить</CommandName>
+									<ExtendedTooltip name="ПрименитьРасширеннаяПодсказка" id="18"/>
+								</Button>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</UsualGroup>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.uzbled_АРМ</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Применить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Применить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Применить</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="Отменить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отменить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Отменить</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ВыбратьПериодСоздания" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать период создания</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать период создания</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыбратьПериодСоздания</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ВыбратьПериодПодписания" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать период подписания</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать период подписания</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВыбратьПериодПодписания</Action>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="ОчиститьЗначениеОтбора_ПолучениеОбновлений_НаправлениеЭД" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить значение отбора получение обновлений направление ЭД</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Очистить значение отбора получение обновлений направление ЭД</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>StdPicture.InputFieldClear</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>ОчиститьЗначениеОтбора_ПолучениеОбновлений_НаправлениеЭД</Action>
+			<Representation>Picture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+</Form>
